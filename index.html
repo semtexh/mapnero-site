@@ -731,6 +731,12 @@ footer {
   .tiers-grid { grid-template-columns: 1fr; }
   .nav-dl { display: none; }
 }
+.mapnero-faq h2 { margin-bottom: 24px; }
+.mapnero-faq dl { max-width: 760px; }
+.mapnero-faq dt { color: var(--text); font-weight: 700; margin-top: 20px; }
+.mapnero-faq dd { color: var(--muted); margin: 4px 0 0; }
+.mapnero-faq a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+.mapnero-faq .faq-languages { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 24px; }
 </style>
 <link rel="stylesheet" href="assets/site-modern.css?v=20261030-download-guides">
 <style>.demo-entry{max-width:1200px;margin:0 auto;padding:40px 24px 72px;display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;border-top:1px solid #dce3dc}.demo-entry h2{color:#172720;font-size:clamp(1.8rem,3.5vw,2.6rem);letter-spacing:-.04em;line-height:1.15;margin:12px 0 18px}.demo-entry p{color:#52615b;line-height:1.7;max-width:520px}.demo-entry-actions{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:24px}.demo-entry-actions>a:not(.btn-primary){color:#355e47;font-weight:700}.demo-entry-screens{height:230px;overflow:hidden;display:flex;justify-content:center;gap:18px;background:#eaf0e9;border:1px solid #dce3dc;border-radius:16px;padding:24px 20px 0}.demo-entry-screens img{height:300px;width:auto;max-width:46%;object-fit:cover;object-position:top;border-radius:12px;box-shadow:0 8px 20px #17272015}.demo-entry-screens img+img{margin-top:24px}@media(max-width:640px){.demo-entry{grid-template-columns:1fr;gap:28px;padding:32px 24px 48px}.demo-entry-screens{height:190px}.demo-entry-actions .btn-primary{width:100%;justify-content:center}}</style>
@@ -785,8 +791,8 @@ footer {
   <div class="hero-content">
     <div class="hero-badge">MAPNERO / FIELD GIS</div>
     <h1>One map.<br>Many ways.</h1>
-    <p class="hero-sub">Open GeoPDF and supported GeoTIFF maps. Record GPS tracks and collect field data offline.</p>
-    <p class="hero-download-note">Free download. Optional paid plans add features.</p>
+    <p class="hero-sub"><strong>Import your own GeoPDF and supported GeoTIFF maps with no map-count limit on Free.</strong> Open them offline, record GPS tracks and collect field data.</p>
+    <p class="hero-download-note">Downloaded basemap regions have separate plan limits.</p>
     <div class="hero-actions">
       <a href="https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&amp;ct=website_home&amp;mt=8" class="btn-primary" target="_blank" rel="noopener noreferrer">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -977,6 +983,24 @@ footer {
     </div>
   </div>
 </div>
+
+<div class="gold-divider"></div>
+
+<section id="faq" class="section mapnero-faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Common questions about MapNero</h2>
+  <dl>
+    <dt>Is MapNero free?</dt>
+    <dd>Yes. Free includes imports of your own supported maps with no map-count limit, plus GPS track recording, field points, and distance and area measurement. <a href="#pricing">Compare Free and paid plans</a>.</dd>
+    <dt>Does MapNero work offline?</dt>
+    <dd>Yes. Import your maps before leaving coverage, then reopen them offline. Your GPS position appears when your device has a location fix. Online searches, new downloads and team sync need a connection. <a href="offline-gps-tracks.html">Learn to record GPS tracks offline</a>.</dd>
+    <dt>What map files can I open?</dt>
+    <dd>Start with a supported GeoPDF or GeoTIFF. Multi-page PDF import on Apple platforms requires Pro. Try a <a href="geopdf-maps.html#practice-map">free GeoPDF sample</a> or read the <a href="geotiff-maps.html">GeoTIFF guide</a>.</dd>
+  </dl>
+  <nav class="faq-languages" aria-label="MapNero questions in other languages">
+    <a href="start-pt-br.html#faq" lang="pt-BR" hreflang="pt-BR">Perguntas em português (Brasil)</a>
+    <a href="start-id.html#faq" lang="id" hreflang="id">Tanya jawab dalam Bahasa Indonesia</a>
+  </nav>
+</section>
 
 <div class="gold-divider"></div>
 

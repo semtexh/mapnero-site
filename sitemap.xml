@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.mapnero.com/</loc></url>
+  <url><loc>https://www.mapnero.com/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.mapnero.com/guides.html</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://www.mapnero.com/demo.html</loc></url>
   <url><loc>https://www.mapnero.com/support.html</loc></url>
@@ -38,9 +38,9 @@
   <url><loc>https://www.mapnero.com/route-builder-es.html</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://www.mapnero.com/route-builder-pt-br.html</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://www.mapnero.com/route-builder-id.html</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://www.mapnero.com/start.html</loc></url>
-  <url><loc>https://www.mapnero.com/start-id.html</loc></url>
-  <url><loc>https://www.mapnero.com/start-pt-br.html</loc></url>
+  <url><loc>https://www.mapnero.com/start.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.mapnero.com/start-id.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.mapnero.com/start-pt-br.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.mapnero.com/geopdf-maps-de.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://www.mapnero.com/forestry-surveys.html</loc><lastmod>2026-11-21</lastmod></url>
 <url><loc>https://www.mapnero.com/forestry-surveys-pt-br.html</loc></url>
