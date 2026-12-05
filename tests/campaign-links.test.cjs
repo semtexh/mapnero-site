@@ -98,3 +98,39 @@ test('language changes preserve a known source through download introduction and
     assert.equal(rewriteHref('start.html', localized), 'https://www.mapnero.com/start.html?mn_campaign=instagram_profile');
   }
 });
+
+test('Avenza comparison links retain the campaign through locale changes and both stores', () => {
+  const { readFileSync } = require('node:fs');
+  const { join } = require('node:path');
+  const paths = [
+    ['avenza-alternative.html', 'geopdf-maps.html', 'start.html', ''],
+    ['avenza-alternative-es.html', 'geopdf-maps-es.html', 'start-es.html', 'es'],
+    ['avenza-alternative-id.html', 'geopdf-maps-id.html', 'start-id.html', 'id'],
+    ['avenza-alternative-pt-br.html', 'geopdf-maps-pt-br.html', 'start-pt-br.html', 'pt_BR']
+  ];
+  for (const [comparison, guide, start, locale] of paths) {
+    for (const filename of [comparison, guide, start]) {
+      const html = readFileSync(join(__dirname, '..', filename), 'utf8');
+      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-avenza" defer/);
+    }
+    const campaign = 'instagram_profile';
+    const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
+    assert.equal(new URL(viaGuide).searchParams.get('mn_campaign'), campaign);
+    const viaLocale = rewriteHref(comparison, 'https://www.mapnero.com/avenza-alternative.html?mn_campaign=' + campaign);
+    assert.equal(viaLocale, viaGuide);
+    const download = new URL(rewriteHref(start + '#download', viaLocale));
+    assert.equal(download.hash, '#download');
+    assert.equal(download.searchParams.get('mn_campaign'), campaign);
+    const localPlay = locale ? play + '&hl=' + locale : play;
+    for (const page of [viaLocale, download.href]) {
+      const trackedPlay = new URL(rewriteHref(localPlay, page));
+      assert.equal(trackedPlay.searchParams.get('hl'), locale || null);
+      assert.equal(trackedPlay.searchParams.get('utm_campaign'), campaign);
+      assert.equal(trackedPlay.searchParams.get('utm_source'), 'instagram');
+      assert.equal(new URL(rewriteHref(apple, page)).searchParams.get('ct'), campaign);
+    }
+    assert.equal(rewriteHref(localPlay, 'https://www.mapnero.com/' + comparison), localPlay);
+    const pdf = 'downloads/mapnero-practice-map.pdf';
+    assert.equal(rewriteHref(pdf, viaLocale), pdf);
+  }
+});
