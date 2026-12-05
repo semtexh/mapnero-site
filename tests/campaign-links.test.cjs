@@ -111,7 +111,7 @@ test('Avenza comparison links retain the campaign through locale changes and bot
   for (const [comparison, guide, start, locale] of paths) {
     for (const filename of [comparison, guide, start]) {
       const html = readFileSync(join(__dirname, '..', filename), 'utf8');
-      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id|filegdb-guide|filegdb-locales)" defer/);
+      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id|filegdb-guide|filegdb-locales|saashub)" defer/);
     }
     const campaign = 'instagram_profile';
     const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
@@ -278,4 +278,15 @@ test('File Geodatabase sample guide retains the visit source through both stores
     assert.equal(localized.searchParams.get('utm_campaign'), 'github_readme');
     assert.equal(rewriteHref(sample, page), sample);
   }
+});
+
+test('SaaSHub practice link identifies the two store handoffs and leaves the PDF untouched', () => {
+  const guide = 'https://www.mapnero.com/geopdf-maps.html?mn_campaign=saashub_profile#practice-map';
+  const appleTarget = new URL(rewriteHref(apple, guide));
+  const playTarget = new URL(rewriteHref(play, guide));
+  assert.equal(appleTarget.searchParams.get('ct'), 'saashub_profile');
+  assert.equal(appleTarget.searchParams.get('pt'), '128311453');
+  assert.equal(playTarget.searchParams.get('utm_source'), 'saashub');
+  assert.equal(playTarget.searchParams.get('utm_campaign'), 'saashub_profile');
+  assert.equal(rewriteHref('downloads/mapnero-practice-map.pdf', guide), 'downloads/mapnero-practice-map.pdf');
 });
