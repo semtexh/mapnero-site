@@ -16,7 +16,7 @@ MapNero is free to download on iPhone, iPad, Android and Mac. Use a small exampl
 
 ## GeoPDF classroom exercise
 
-Use two PDFs of the same fictional map to see which one contains a geographic reference. Import the GeoPDF in MapNero Free, check the reference coordinates, then reopen the map offline. Each ZIP includes a printable worksheet and an optional GPX track.
+Use two PDFs of the same fictional map to see which one contains a geographic reference. Import the GeoPDF in MapNero Free, check the reference coordinates, then reopen the map offline. Each ZIP includes a printable worksheet and an optional GPX track. For a desktop class, [compare both files with GDAL](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#desktop-geopdf-check).
 
 | Language | Download | Import steps and reference coordinates |
 | --- | --- | --- |

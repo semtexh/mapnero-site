@@ -209,6 +209,13 @@ Map Nero dot com has the guides. Access varies by plan.</p><h3>Check map positio
         <summary>Check the expected result</summary>
         <p>Both PDFs show the grid. The GeoPDF reports WGS 84 and geographic placement. The imported GeoPDF should reopen offline. The sample represents a fictional island near 0° N, 0° E, so your phone’s location may be outside the map.</p>
       </details>
+      <details id="desktop-geopdf-check">
+        <summary>Compare the two PDFs on a computer with GDAL</summary>
+        <p>Extract the classroom ZIP. In the extracted folder, run these two commands with a GDAL installation that can read PDFs.</p>
+        <p style="overflow-wrap:anywhere"><code>gdalinfo mapnero-practice-map.pdf</code><br>
+        <code>gdalinfo mapnero-practice-map-plain.pdf</code></p>
+        <p>Both files open as PDFs. In the GeoPDF output, find the WGS 84 coordinate system and the geographic extent. The plain PDF reports page dimensions without a coordinate system. A file’s printed grid does not tell you which result to expect.</p>
+      </details>
     </section>
 
     <section id="import-steps" class="section" aria-labelledby="steps-title">

@@ -98,6 +98,13 @@
           <li>C noktası 0,0138° K, 0,0144° D</li>
         </ul>
       </details>
+      <details id="desktop-geopdf-check">
+        <summary>İki PDF’yi bilgisayarda GDAL ile karşılaştır</summary>
+        <p>Alıştırma ZIP’ini çıkar. PDF okuyabilen bir GDAL kurulumunda, dosyaların bulunduğu klasörde bu iki komutu çalıştır.</p>
+        <p style="overflow-wrap:anywhere"><code>gdalinfo mapnero-practice-map.pdf</code><br>
+        <code>gdalinfo mapnero-practice-map-plain.pdf</code></p>
+        <p>İki dosya da PDF olarak açılır. GeoPDF çıktısında WGS 84 koordinat sistemini ve coğrafi kapsamı bul. Normal PDF’nin çıktısında sayfa boyutları görünür, koordinat sistemi bulunmaz. Sayfanın üzerindeki basılı koordinat ağı bu farkı göstermez.</p>
+      </details>
     </section>
     <section id="import-steps" class="section">
       <h2>GeoPDF’yi cihazına aktar</h2>
