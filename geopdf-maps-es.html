@@ -202,7 +202,11 @@
 
     <section class="section faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Preguntas sobre mapas PDF</h2>
-      <details><summary>¿Por qué el mapa aparece en blanco?</summary><p>Comprueba que la importación haya terminado y que la vista esté dentro de los límites geográficos del mapa. La falta de una descarga del mapa base es un problema distinto de la importación de un PDF local.</p></details>
+      <details id="blank-map"><summary>¿Por qué el mapa aparece en blanco?</summary>
+        <p>Abre el PDF desde la biblioteca y comprueba si aparece el mapa. Si solo falta el fondo, revisa si descargaste esa zona del mapa base.</p>
+        <p>Si <strong>Locate</strong> muestra <strong>Location Outside</strong>, compara un punto conocido con las coordenadas que debería tener. Puede que tu posición GPS esté fuera de la zona del mapa.</p>
+        <p>Si el mapa no tiene una ubicación geográfica, <a href="#check-your-pdf">compara tu archivo con el GeoPDF de práctica</a>. Ambos tipos de PDF pueden mostrar una cuadrícula de coordenadas.</p>
+      </details>
       <details><summary>¿Puedo usar una foto?</summary><p>La guía de Apple explica cómo georreferenciar una imagen manualmente con Core o un plan superior. Se necesitan al menos tres puntos de control bien distribuidos, no alineados y con coordenadas conocidas. Lee la <a href="guides.html?lang=es#apple/photo-georeference">guía para georreferenciar fotos</a> antes de empezar.</p></details>
       <details><summary>¿Qué hago si un PDF importado anteriormente está desplazado?</summary><p>Primero contrasta el mapa con una posición conocida y conserva el archivo original y tus registros guardados. Las guías explican cómo volver a importar un PDF antiguo para procesarlo con el lector de georreferenciación actual. Revisa esos pasos antes de sustituir una copia importada.</p></details>
       <details><summary>¿Puedo usar un mapa en papel escaneado o deformado?</summary><p>Guardar un escaneo como PDF no le añade coordenadas geográficas. La georreferenciación manual de imágenes permite alinear puntos conocidos, pero no corrige las deformaciones locales ni los pliegues del papel. Comprueba otros lugares reconocibles repartidos por el mapa que no hayas usado como puntos de control. Un buen ajuste en los puntos elegidos no demuestra precisión en el resto del mapa. Trata un mapa deformado como una referencia aproximada.</p></details>

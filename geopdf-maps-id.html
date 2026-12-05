@@ -200,7 +200,11 @@
 
     <section class="section faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Pertanyaan tentang peta PDF</h2>
-      <details><summary>Mengapa peta kosong?</summary><p>Pastikan impor file selesai dan tampilan berada di dalam batas geografis peta. Peta dasar yang belum diunduh berbeda dari masalah impor PDF lokal.</p></details>
+      <details id="blank-map"><summary>Mengapa peta kosong?</summary>
+        <p>Buka PDF dari Pustaka dan periksa apakah petanya terlihat. Jika hanya latar belakang yang kosong, periksa apakah area peta dasar itu sudah diunduh.</p>
+        <p>Jika <strong>Locate</strong> menampilkan <strong>Location Outside</strong>, cocokkan satu titik yang Anda kenal dengan koordinatnya. Posisi GPS Anda mungkin berada di luar area peta.</p>
+        <p>Jika peta tidak memiliki posisi geografis, <a href="#check-your-pdf">bandingkan file Anda dengan GeoPDF latihan</a>. Kedua jenis PDF bisa menampilkan kisi koordinat.</p>
+      </details>
       <details><summary>Bisakah saya menggunakan foto?</summary><p>Panduan Apple menjelaskan georeferensi gambar secara manual dengan Core atau paket yang lebih tinggi. Diperlukan minimal tiga titik kontrol yang tersebar, tidak segaris dan memiliki koordinat yang diketahui. Baca <a href="guides.html?lang=en#apple/photo-georeference">panduan georeferensi foto (Inggris)</a> sebelum memulai.</p></details>
       <details><summary>Bagaimana jika posisi PDF yang diimpor sebelumnya tidak tepat?</summary><p>Bandingkan peta dengan lokasi yang Anda kenal dan simpan file asli serta catatan Anda. Panduan impor menjelaskan cara mengimpor ulang PDF lama agar diproses dengan pembaca georeferensi saat ini. Periksa langkah tersebut sebelum mengganti salinan yang telah diimpor.</p></details>
       <details><summary>Bisakah saya memakai peta kertas hasil pindai yang terdistorsi?</summary><p>Menyimpan hasil pindai sebagai PDF tidak menambahkan koordinat geografis. Georeferensi gambar secara manual dapat menyelaraskan titik yang diketahui, tetapi tidak meluruskan distorsi setempat atau lipatan kertas. Periksa lokasi lain yang dapat dikenali di berbagai bagian peta, selain titik yang dipakai sebagai titik kontrol. Kecocokan pada titik yang dipilih tidak membuktikan ketepatan di bagian lain. Perlakukan peta yang terdistorsi sebagai acuan perkiraan.</p></details>

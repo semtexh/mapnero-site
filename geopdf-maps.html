@@ -249,7 +249,11 @@ Map Nero dot com has the guides. Access varies by plan.</p><h3>Check map positio
 
     <section class="section faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Questions about PDF maps</h2>
-      <details><summary>Why is the map blank?</summary><p>Check that the file finished importing and that the view is within its geographic bounds. A missing basemap download is a separate issue from a local PDF import.</p></details>
+      <details id="blank-map"><summary>Why is the map blank?</summary>
+        <p>Open the PDF from the Library and check whether the map itself appears. If only the background is blank, check whether you downloaded that basemap region.</p>
+        <p>If <strong>Locate</strong> shows <strong>Location Outside</strong>, compare a known point on the map with its expected coordinates. Your GPS position may simply be outside the map area.</p>
+        <p>If the map has no geographic placement, <a href="#check-your-pdf">compare your file with the practice GeoPDF</a>. A printed coordinate grid can appear on either kind of PDF.</p>
+      </details>
       <details><summary>Can I use a photo instead?</summary><p>The Apple guide includes manual image referencing with Core or higher. It requires at least three well-spaced, non-collinear control points with known coordinates. Read the <a href="guides.html?lang=en#apple/photo-georeference">photo referencing guide</a> before starting.</p></details>
       <details><summary>What should I do with an older misaligned PDF import?</summary><p>Compare the map against a known position first and retain the original file and your saved records. The import guides describe reimporting an older PDF so the current georeference parser runs. Check those steps before replacing an imported copy.</p></details>
       <details><summary>Can I use a scanned or warped paper map?</summary><p>Saving a scan as a PDF does not give it geographic coordinates. Manual image referencing can align known points, but it does not straighten local bends or folds in the paper. Check other landmarks across the map that you did not use as control points. A good fit at the selected points does not prove accuracy elsewhere. Treat a distorted map as approximate.</p></details>
