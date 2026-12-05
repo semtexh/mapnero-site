@@ -24,6 +24,7 @@
   });
   const routes = new Set([
     "/best-free-offline-geopdf-apps.html",
+    "/measure-map-distance-es.html",
     "/apps-geopdf-gratis-pt-br.html",
     "/apps-geopdf-gratis-es.html",
     "/aplikasi-geopdf-gratis-id.html",

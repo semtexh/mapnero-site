@@ -10,7 +10,6 @@
   const locales = window.MAPNERO_GUIDE_LOCALES || [];
   const guides = window.MAPNERO_GUIDES || {};
   const platformIds = ["apple", "android", "web"];
-  const playStoreLocales = new Map([["es", "es"], ["pt", "pt_BR"]]);
   // The encrypted Web GIS offline reopening implementation is intentionally
   // not enabled for public production users yet. Keep its detailed guide out
   // of the public navigation until the production key and rollout acceptance
@@ -192,9 +191,8 @@
 
   function renderStoreLanguage() {
     const url = new URL(elements.googlePlay.href);
-    const playLocale = playStoreLocales.get(locale);
-    if (playLocale) url.searchParams.set("hl", playLocale);
-    else url.searchParams.delete("hl");
+    if (locale === "en") url.searchParams.delete("hl");
+    else url.searchParams.set("hl", locale === "pt" ? "pt_BR" : locale);
     elements.googlePlay.href = url.href;
   }
 

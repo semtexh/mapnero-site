@@ -242,3 +242,18 @@ test('Indonesian GeoPDF comparison passes the incoming source to the guide and b
   assert.equal(new URL(rewriteHref(apple, start)).searchParams.get('ct'), campaign);
   assert.equal(new URL(rewriteHref(play, start)).searchParams.get('utm_campaign'), campaign);
 });
+
+test('Spanish measurement guide keeps the source and language through the store links', () => {
+  const spanish = new URL(rewriteHref('measure-map-distance-es.html', 'https://www.mapnero.com/guides.html?lang=es&mn_campaign=github_readme'));
+  assert.equal(spanish.pathname, '/measure-map-distance-es.html');
+  assert.equal(spanish.searchParams.get('mn_campaign'), 'github_readme');
+  const store = new URL(rewriteHref(play + '&hl=es', spanish.href));
+  assert.equal(store.searchParams.get('hl'), 'es');
+  assert.equal(store.searchParams.get('utm_campaign'), 'github_readme');
+  assert.equal(store.searchParams.get('utm_source'), 'github');
+  assert.equal(new URL(rewriteHref(apple, spanish.href)).searchParams.get('ct'), 'github_readme');
+  const steps = new URL(rewriteHref('guides.html?lang=es#android/measure-cogo-buffer', spanish.href));
+  assert.equal(steps.searchParams.get('lang'), 'es');
+  assert.equal(steps.searchParams.get('mn_campaign'), 'github_readme');
+  assert.equal(steps.hash, '#android/measure-cogo-buffer');
+});

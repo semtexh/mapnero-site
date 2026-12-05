@@ -53,12 +53,12 @@ for (const topic of ['import-map', 'quick-start', 'measure-cogo-buffer', 'locati
 const source = fs.readFileSync(path.join(root, 'assets/guides.js'), 'utf8');
 test('guide language switches preserve Google Play campaign attribution', () => {
   const renderStoreLanguage = source.slice(source.indexOf('  function renderStoreLanguage()'), source.indexOf('  function renderUI()'));
-  const mapping = source.match(/  const playStoreLocales = .*;/)[0];
   const googlePlay = {href: 'https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&utm_source=youtube&utm_campaign=youtube_profile'};
   const context = {URL, elements: {googlePlay}, locale: 'pt'};
   vm.createContext(context);
-  vm.runInContext(mapping + renderStoreLanguage, context);
-  for (const [locale, expected] of [['pt', 'pt_BR'], ['es', 'es'], ['en', null]]) {
+  vm.runInContext(renderStoreLanguage, context);
+  for (const locale of ['tr', 'ar', 'de', 'es', 'fr', 'hi', 'it', 'pt', 'ru', 'uk', 'ur', 'en']) {
+    const expected = locale === 'en' ? null : locale === 'pt' ? 'pt_BR' : locale;
     context.locale = locale;
     vm.runInContext('renderStoreLanguage()', context);
     const query = new URL(googlePlay.href).searchParams;
