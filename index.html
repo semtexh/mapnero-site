@@ -736,6 +736,10 @@ footer {
 .mapnero-faq dt { color: var(--text); font-weight: 700; margin-top: 20px; }
 .mapnero-faq dd { color: var(--muted); margin: 4px 0 0; }
 .mapnero-faq a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+.hero-download-languages { flex-basis: 100%; color: var(--muted); }
+.hero-download-languages summary { width: fit-content; cursor: pointer; color: var(--gold); padding-block: .625rem; }
+.hero-download-language-links { display: flex; flex-wrap: wrap; gap: 0 .875rem; }
+.hero-download-language-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); text-decoration: underline; text-underline-offset: .2em; }
 .mapnero-faq .faq-languages { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 24px; }
 </style>
 <link rel="stylesheet" href="assets/site-modern.css?v=20261030-download-guides">
@@ -799,6 +803,24 @@ footer {
         Download on App Store
       </a>
       <a href="https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&amp;utm_source=mapnero_website&amp;utm_campaign=website_home" class="btn-primary" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
+      <details class="hero-download-languages">
+        <summary>Download in your language</summary>
+        <div class="hero-download-language-links">
+          <a href="start.html#download" lang="en" hreflang="en" dir="auto">English</a>
+          <a href="start-tr.html#download" lang="tr" hreflang="tr" dir="auto">Türkçe</a>
+          <a href="start-ar.html#download" lang="ar" hreflang="ar" dir="auto">العربية</a>
+          <a href="start-de.html#download" lang="de" hreflang="de" dir="auto">Deutsch</a>
+          <a href="start-es.html#download" lang="es" hreflang="es" dir="auto">Español</a>
+          <a href="start-fr.html#download" lang="fr" hreflang="fr" dir="auto">Français</a>
+          <a href="start-hi.html#download" lang="hi" hreflang="hi" dir="auto">हिन्दी</a>
+          <a href="start-it.html#download" lang="it" hreflang="it" dir="auto">Italiano</a>
+          <a href="start-pt-br.html#download" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a>
+          <a href="start-ru.html#download" lang="ru" hreflang="ru" dir="auto">Русский</a>
+          <a href="start-uk.html#download" lang="uk" hreflang="uk" dir="auto">Українська</a>
+          <a href="start-ur.html#download" lang="ur" hreflang="ur" dir="auto">اردو</a>
+          <a href="start-id.html#download" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a>
+        </div>
+      </details>
       <a href="geopdf-maps.html#practice-map" class="btn-outline">Try a free GeoPDF</a>
       <a href="https://app.mapnero.com" class="btn-outline" target="_blank" rel="noopener noreferrer">Open Web App ↗</a>
       <a href="demo.html#field-game" class="hero-team-link">Explore the interactive demo →</a>
@@ -1097,6 +1119,6 @@ document.querySelectorAll('.feature-card, .tier-card').forEach((el, i) => {
 });
 </script>
 <link rel="stylesheet" href="assets/vendor/maplibre/maplibre-gl.css">
-<script src="assets/campaign-links.js?v=20261110-github" defer></script>
+<script src="assets/campaign-links.js?v=20261205-locales" defer></script>
 </body>
 </html>
