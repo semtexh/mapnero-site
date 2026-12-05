@@ -34,14 +34,18 @@ https://www.mapnero.com/geopdf-maps.html#classroom-exercise
 """
 
 
-def build():
-    entries = [("START-HERE.txt", INSTRUCTIONS.encode("utf-8"))]
-    entries.extend((name, (DOWNLOADS / name).read_bytes()) for name in FILES)
-    with ZipFile(DOWNLOADS / "mapnero-geopdf-practice-pack.zip", "w") as archive:
+def write_pack(filename, entries):
+    with ZipFile(DOWNLOADS / filename, "w") as archive:
         for name, contents in entries:
             entry = ZipInfo(name, date_time=(2026, 12, 5, 0, 0, 0))
             entry.external_attr = 0o100644 << 16
             archive.writestr(entry, contents, compress_type=ZIP_DEFLATED)
+
+
+def build():
+    entries = [("START-HERE.txt", INSTRUCTIONS.encode("utf-8"))]
+    entries.extend((name, (DOWNLOADS / name).read_bytes()) for name in FILES)
+    write_pack("mapnero-geopdf-practice-pack.zip", entries)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,139 @@
+"""Create printable MapNero classroom worksheets and localized practice ZIPs."""
+
+from xml.sax.saxutils import escape
+
+from reportlab import rl_config
+from reportlab.lib import colors
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+
+from build_geopdf_practice_pack import DOWNLOADS, write_pack
+
+SITE = "https://www.mapnero.com"
+FILES = (
+    "mapnero-practice-map.pdf",
+    "mapnero-practice-map-plain.pdf",
+    "mapnero-practice-track.gpx",
+)
+COPY = {
+    "es": {
+        "title": "Práctica de GeoPDF en clase",
+        "intro": "Compara dos PDF del mismo mapa ficticio. Localiza dos puntos y comprueba si puedes volver a abrir el mapa sin internet.",
+        "files": ("Descargar GeoPDF", "Descargar PDF sin georreferencia"),
+        "steps": (
+            ("Compara los dos PDF", "Ábrelos en un lector de PDF y busca la cuadrícula impresa. ¿Puedes saber solo por la cuadrícula cuál contiene la referencia geográfica?"),
+            ("Importa el GeoPDF y comprueba dos puntos", "Abre el GeoPDF en MapNero Free para iPhone o Android. Localiza A y C en el mapa y anota en la tabla su latitud y longitud en grados decimales (WGS 84)."),
+            ("Vuelve a abrirlo sin internet", "Activa el modo avión y comprueba que el wifi esté apagado. Cierra el mapa, vuelve a abrirlo desde la biblioteca y revisa los mismos puntos."),
+        ),
+        "columns": ("Punto", "Latitud (°N)", "Longitud (°E)"),
+        "reflection": "¿Qué detalles del mapa pudiste seguir viendo sin internet?",
+        "note": "La isla y el recorrido son ficticios. Utiliza los archivos para practicar. Es normal que tu posición GPS quede fuera del mapa.",
+        "answers": "Ver las coordenadas de referencia",
+        "guide": "Consultar los pasos de importación",
+        "download": "Descargar MapNero Free",
+        "start_file": "LEEME.txt",
+        "unzip": "Extrae el ZIP y abre la ficha de clase en PDF. El archivo GPX es opcional y une los puntos A, B y C.",
+    },
+    "id": {
+        "title": "Latihan GeoPDF di kelas",
+        "intro": "Bandingkan dua file PDF dari peta fiktif yang sama. Temukan dua titik, lalu periksa apakah peta bisa dibuka kembali tanpa internet.",
+        "files": ("Unduh GeoPDF", "Unduh PDF tanpa referensi geografis"),
+        "steps": (
+            ("Bandingkan kedua PDF", "Buka keduanya di pembaca PDF. Temukan kisi koordinat yang tercetak. Bisakah Anda menentukan file mana yang menyimpan referensi geografis hanya dari kisi itu?"),
+            ("Impor GeoPDF dan periksa dua titik", "Buka GeoPDF di MapNero Free untuk iPhone atau Android. Temukan A dan C, lalu catat lintang dan bujurnya dalam derajat desimal (WGS 84) pada tabel."),
+            ("Buka kembali peta tanpa internet", "Aktifkan mode pesawat dan pastikan Wi-Fi mati. Tutup peta, buka kembali dari Library, lalu periksa titik yang sama."),
+        ),
+        "columns": ("Titik", "Lintang (°LU)", "Bujur (°BT)"),
+        "reflection": "Detail peta apa yang masih terlihat tanpa internet?",
+        "note": "Pulau dan jejak ini fiktif. Gunakan file untuk latihan. Posisi GPS Anda biasanya berada di luar cakupan peta contoh.",
+        "answers": "Lihat koordinat referensi",
+        "guide": "Lihat langkah impor",
+        "download": "Unduh MapNero Free",
+        "start_file": "BACA-DULU.txt",
+        "unzip": "Ekstrak ZIP, lalu buka lembar latihan PDF. File GPX bersifat opsional dan menghubungkan titik A, B, dan C.",
+    },
+}
+INK = colors.HexColor("#132333")
+MUTED = colors.HexColor("#3C5263")
+LINE = colors.HexColor("#CCD6DE")
+PAPER = colors.HexColor("#F0F4F6")
+STYLE = {
+    "title": ParagraphStyle("Title", fontName="Helvetica-Bold", fontSize=27, leading=33, textColor=INK, spaceAfter=8),
+    "body": ParagraphStyle("Body", fontName="Helvetica", fontSize=11.5, leading=16.5, textColor=INK, spaceAfter=10),
+    "step": ParagraphStyle("Step", fontName="Helvetica-Bold", fontSize=14, leading=18, textColor=INK, spaceAfter=4),
+    "small": ParagraphStyle("Small", fontName="Helvetica", fontSize=10, leading=14, textColor=MUTED, spaceAfter=7),
+}
+
+
+def link(label, url):
+    return f'<link href="{escape(url)}" color="#785000"><u>{escape(label)}</u></link>'
+
+
+def frame(canvas, document):
+    width, height = document.pagesize
+    canvas.setFillColor(INK)
+    canvas.roundRect(48, height - 78, width - 96, 37, 8, fill=1, stroke=0)
+    canvas.setFont("Helvetica-Bold", 17)
+    canvas.setFillColor(colors.white)
+    canvas.drawString(63, height - 65, "Map")
+    canvas.setFillColor(colors.HexColor("#F6BA4B"))
+    canvas.drawString(63 + canvas.stringWidth("Map", "Helvetica-Bold", 17), height - 65, "Nero")
+    canvas.setFillColor(MUTED)
+    canvas.setFont("Helvetica", 9)
+    canvas.drawString(48, 30, "mapnero.com")
+
+
+def make_worksheet(locale, text, filename):
+    root = f"{SITE}/geopdf-maps-{locale}.html"
+    document = SimpleDocTemplate(
+        str(DOWNLOADS / filename), pagesize=A4, topMargin=101, bottomMargin=48,
+        leftMargin=48, rightMargin=48, title=text["title"], author="The Nero Labs", invariant=True,
+    )
+    content = [Paragraph(escape(text["title"]), STYLE["title"]), Paragraph(escape(text["intro"]), STYLE["body"])]
+    files = " &nbsp; | &nbsp; ".join(link(label, f"{SITE}/downloads/{name}") for label, name in zip(text["files"], FILES[:2]))
+    content.extend((Paragraph(files, STYLE["small"]), Spacer(1, 10)))
+    for index, (title, paragraph) in enumerate(text["steps"], 1):
+        content.extend((Paragraph(f"{index}. {escape(title)}", STYLE["step"]), Paragraph(escape(paragraph), STYLE["body"])))
+    columns = [88, (document.width - 88) / 2, (document.width - 88) / 2]
+    table = Table([text["columns"], ("A", "", ""), ("C", "", "")], colWidths=columns, rowHeights=(28, 31, 31), hAlign="LEFT")
+    table.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, 0), PAPER),
+        ("TEXTCOLOR", (0, 0), (-1, -1), INK),
+        ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 11),
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("GRID", (0, 0), (-1, -1), 0.6, LINE),
+    ]))
+    reflection = Table([("",), ("",)], colWidths=[document.width], rowHeights=(19, 19), hAlign="LEFT")
+    reflection.setStyle(TableStyle([("LINEBELOW", (0, 0), (-1, -1), 0.6, LINE)]))
+    references = " &nbsp; | &nbsp; ".join((
+        link(text["answers"], root + "#reference-points"),
+        link(text["guide"], root + "#import-steps"),
+        link(text["download"], f"{SITE}/start-{locale}.html#download"),
+    ))
+    content.extend((
+        Spacer(1, 5), table, Spacer(1, 16), Paragraph(escape(text["reflection"]), STYLE["step"]),
+        reflection, Spacer(1, 16), Paragraph(escape(text["note"]), STYLE["small"]),
+        Paragraph(references, STYLE["small"]),
+    ))
+    document.build(content, onFirstPage=frame)
+
+
+def build():
+    rl_config.useA85 = 0
+    for locale, text in COPY.items():
+        worksheet = f"mapnero-geopdf-classroom-handout-{locale}.pdf"
+        make_worksheet(locale, text, worksheet)
+        instructions = "\n\n".join((
+            text["title"], text["unzip"], worksheet,
+            f"{SITE}/geopdf-maps-{locale}.html#classroom-exercise",
+            f"{SITE}/start-{locale}.html#download",
+        )) + "\n"
+        entries = [(text["start_file"], instructions.encode("utf-8"))]
+        entries.extend((name, (DOWNLOADS / name).read_bytes()) for name in (worksheet, *FILES))
+        write_pack(f"mapnero-geopdf-practice-pack-{locale}.zip", entries)
+
+
+if __name__ == "__main__":
+    build()
