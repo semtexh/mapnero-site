@@ -23,6 +23,17 @@
     "/avenza-alternative-es.html",
     "/avenza-alternative-id.html",
     "/avenza-alternative-pt-br.html",
+    "/start-ar.html",
+    "/start-de.html",
+    "/start-fr.html",
+    "/start-hi.html",
+    "/start-it.html",
+    "/start-ru.html",
+    "/start-tr.html",
+    "/start-uk.html",
+    "/start-ur.html",
+    "/geopdf-maps-de.html",
+    "/geopdf-maps-tr.html",
     "/start-es.html",
     "/forestry-surveys-pt-br.html", "/forestry-surveys-id.html", "/forestry-surveys.html", "/start-id.html", "/start-pt-br.html", "/start.html", "/watch-geopdf-fieldwork.html", "/", "/buffer-map.html", "/geofence-alerts-es.html", "/geofence-alerts-pt-br.html", "/geofence-alerts.html", "/geopdf-maps-es.html", "/geopdf-maps-fr.html", "/geopdf-maps-id.html", "/geopdf-maps-pt-br.html", "/geopdf-maps.html", "/geotiff-maps-es.html", "/geotiff-maps-id.html", "/geotiff-maps-pt-br.html", "/geotiff-maps.html", "/guides.html", "/route-builder.html", "/route-builder-id.html", "/route-builder-es.html", "/route-builder-pt-br.html", "/save-field-point-id.html", "/index.html", "/measure-map-distance.html", "/offline-gps-tracks-es.html", "/offline-gps-tracks-id.html", "/offline-gps-tracks-pt-br.html", "/offline-gps-tracks.html", "/qgis-mobile-fieldwork-es.html", "/qgis-mobile-fieldwork-id.html", "/qgis-mobile-fieldwork-pt-br.html", "/qgis-mobile-fieldwork.html", "/save-field-point-es.html", "/save-field-point-pt-br.html", "/save-field-point.html"]);
   function rewriteHref(href, pageUrl) {

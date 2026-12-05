@@ -134,3 +134,28 @@ test('Avenza comparison links retain the campaign through locale changes and bot
     assert.equal(rewriteHref(pdf, viaLocale), pdf);
   }
 });
+
+test('all localized download pages keep a known campaign when a reader switches languages', () => {
+  const source = 'https://www.mapnero.com/start.html?mn_campaign=instagram_profile';
+  for (const locale of ['ar', 'de', 'es', 'fr', 'hi', 'id', 'it', 'pt-br', 'ru', 'tr', 'uk', 'ur']) {
+    const localized = new URL(rewriteHref(`start-${locale}.html`, source), source);
+    assert.equal(localized.searchParams.get('mn_campaign'), 'instagram_profile', locale);
+    assert.equal(new URL(rewriteHref(apple, localized.href)).searchParams.get('ct'), 'instagram_profile', locale);
+    const playLocale = locale === 'pt-br' ? 'pt_BR' : locale;
+    const playLink = new URL(rewriteHref(play + '&hl=' + playLocale, localized.href));
+    assert.equal(playLink.searchParams.get('hl'), playLocale, locale);
+    assert.equal(playLink.searchParams.get('utm_source'), 'instagram', locale);
+    assert.equal(playLink.searchParams.get('utm_campaign'), 'instagram_profile', locale);
+  }
+});
+
+test('German and Turkish GeoPDF links retain a known campaign and the heading anchor', () => {
+  const source = 'https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme';
+  for (const locale of ['de', 'tr']) {
+    const localized = new URL(rewriteHref(`geopdf-maps-${locale}.html#practice-map`, source), source);
+    assert.equal(localized.searchParams.get('mn_campaign'), 'github_readme');
+    assert.equal(localized.hash, '#practice-map');
+    assert.equal(new URL(rewriteHref(apple, localized.href)).searchParams.get('ct'), 'github_readme');
+    assert.equal(new URL(rewriteHref(`start-${locale}.html`, localized.href)).searchParams.get('mn_campaign'), 'github_readme');
+  }
+});
