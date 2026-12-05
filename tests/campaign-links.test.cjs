@@ -111,7 +111,7 @@ test('Avenza comparison links retain the campaign through locale changes and bot
   for (const [comparison, guide, start, locale] of paths) {
     for (const filename of [comparison, guide, start]) {
       const html = readFileSync(join(__dirname, '..', filename), 'utf8');
-      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf)" defer/);
+      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br)" defer/);
     }
     const campaign = 'instagram_profile';
     const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
@@ -186,4 +186,29 @@ test('free GeoPDF comparison hands off its campaign and preserves an incoming so
   const otherApp = 'https://apps.apple.com/us/app/mapcheck-offline-geotif-pdf/id6761805550';
   assert.equal(rewriteHref(otherApp, viaComparison), otherApp);
   assert.equal(rewriteHref('downloads/mapnero-practice-map.pdf', viaComparison), 'downloads/mapnero-practice-map.pdf');
+});
+
+test('Brazilian GeoPDF comparison attributes direct downloads and preserves incoming campaigns', () => {
+  const { readFileSync } = require('node:fs');
+  const { join } = require('node:path');
+  const root = 'https://www.mapnero.com/';
+  const comparison = 'apps-geopdf-gratis-pt-br.html';
+  const campaign = 'best_free_geopdf_apps_pt_br';
+  const html = readFileSync(join(__dirname, '..', comparison), 'utf8');
+  assert.match(html, /ct=best_free_geopdf_apps_pt_br/);
+  assert.match(html, /hl=pt_BR&amp;utm_source=mapnero_website&amp;utm_campaign=best_free_geopdf_apps_pt_br/);
+  assert.match(html, /href="geopdf-maps-pt-br\.html\?mn_campaign=best_free_geopdf_apps_pt_br#import-steps"/);
+
+  const fromSocial = rewriteHref(comparison, root + 'geopdf-maps-pt-br.html?mn_campaign=pt_geopdf_x');
+  assert.equal(new URL(fromSocial).searchParams.get('mn_campaign'), 'pt_geopdf_x');
+  assert.equal(new URL(rewriteHref(apple, fromSocial)).searchParams.get('ct'), 'pt_geopdf_x');
+  assert.equal(new URL(rewriteHref(play, fromSocial)).searchParams.get('utm_campaign'), 'pt_geopdf_x');
+  const start = root + 'start-pt-br.html?mn_campaign=' + campaign;
+  assert.equal(new URL(rewriteHref(apple, start)).searchParams.get('ct'), campaign);
+  assert.equal(new URL(rewriteHref(play, start)).searchParams.get('utm_campaign'), campaign);
+  const guide = root + 'geopdf-maps-pt-br.html?mn_campaign=' + campaign;
+  const route = new URL(rewriteHref(apple, guide));
+  assert.equal(route.searchParams.get('ct'), campaign);
+  const competitor = 'https://apps.apple.com/br/app/mapcheck-offline-geotif-pdf/id6761805550';
+  assert.equal(rewriteHref(competitor, fromSocial), competitor);
 });
