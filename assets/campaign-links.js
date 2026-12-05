@@ -16,9 +16,11 @@
     pt_geopdf_x: 'x',
     desktop_qr: 'qr',
     github_readme: 'github',
+    best_free_geopdf_apps: 'mapnero_website',
     forestry_guide: 'mapnero_website'
   });
   const routes = new Set([
+    "/best-free-offline-geopdf-apps.html",
     "/avenza-alternative.html",
     "/avenza-alternative-es.html",
     "/avenza-alternative-id.html",
