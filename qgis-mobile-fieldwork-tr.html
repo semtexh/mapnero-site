@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QGIS Verilerini Telefona Aktarma Rehberi | MapNero</title>
+  <meta name="description" content="QGIS’ten GeoJSON dışa aktar, ücretsiz örnek katmanı telefonda aç ve MapNero ile QGIS arasında koordinatları ve öznitelikleri kontrol et.">
+  <link rel="canonical" href="https://www.mapnero.com/qgis-mobile-fieldwork-tr.html">
+  <link rel="alternate" hreflang="en" href="https://www.mapnero.com/qgis-mobile-fieldwork.html">
+  <link rel="alternate" hreflang="tr" href="https://www.mapnero.com/qgis-mobile-fieldwork-tr.html">
+  <link rel="alternate" hreflang="es" href="https://www.mapnero.com/qgis-mobile-fieldwork-es.html">
+  <link rel="alternate" hreflang="id" href="https://www.mapnero.com/qgis-mobile-fieldwork-id.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.mapnero.com/qgis-mobile-fieldwork-pt-br.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.mapnero.com/qgis-mobile-fieldwork.html">
+  <link rel="icon" href="image.png" type="image/png">
+  <link rel="stylesheet" href="assets/geopdf-landing.css">
+  <link rel="stylesheet" href="assets/brand-theme.css?v=20261120">
+</head>
+<body class="mn-site mn-landing">
+  <a class="skip" href="#main">İçeriğe geç</a>
+  <header class="wrap nav">
+    <a class="brand" href="/" aria-label="MapNero ana sayfa"><img src="image.png?v=20261120" width="42" height="42" alt=""><span>Map<span class="gold">Nero</span></span></a>
+    <nav aria-label="Ana menü"><a href="guides.html?lang=tr">Kullanım rehberleri</a><a href="geopdf-maps-tr.html">GeoPDF rehberi</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div class="intro">
+        <h1>QGIS verilerini telefona aktar</h1>
+        <p class="lead">Bir katmanı QGIS’ten dışa aktar, MapNero’da aç ve konumu, kayıt sayısını ve öznitelikleri kontrol et. Tüm projeyi taşımadan önce küçük bir dosyayla başla.</p>
+        <div class="actions">
+          <a class="button" href="#sample-files">Ücretsiz örnek GeoJSON’u dene</a>
+          <a class="button outline" href="https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&amp;ct=qgis_mobile_fieldwork_tr&amp;mt=8">App Store’dan indir</a>
+          <a class="button outline" href="https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&amp;hl=tr&amp;utm_source=mapnero_website&amp;utm_campaign=qgis_mobile_fieldwork_tr">Google Play’den indir</a>
+        </div>
+      </div>
+      <figure class="phone"><img src="assets/guides/screenshots/apple/tr/mobile-export.png" width="1179" height="2556" alt="MapNero’da iPhone için Türkçe dışa aktarma ekranı"><figcaption>iPhone’da dışa aktarma ekranı. Biçim seçenekleri platforma ve pakete göre değişebilir.</figcaption></figure>
+    </section>
+    <section id="sample-files" class="section">
+      <h2>Üç örnek noktayla başla</h2>
+      <p>Dosyalar aynı üç örnek noktayı WGS 84 (EPSG:4326) koordinatlarıyla içerir. GeoJSON’u Free ile içe aktarabilirsin. GeoPackage ve Shapefile içe aktarmak için Core veya üstü gerekir.</p>
+      <div class="actions">
+        <a class="button" href="assets/field-guides/qgis-three-points/QGIS-GeoJSON-3points.geojson" download>GeoJSON’u indir</a>
+        <a class="button outline" href="assets/field-guides/qgis-three-points/QGIS-GeoPackage-3points.gpkg" download>GeoPackage’i indir</a>
+        <a class="button outline" href="assets/field-guides/qgis-three-points/QGIS-Shapefile-3points.zip" download>Shapefile ZIP’i indir</a>
+      </div>
+      <p>Dosyayı QGIS ve MapNero’da aç. Üç noktanın da göründüğünü, <code>ref_id</code> ve <code>name</code> alanlarının eşleştiğini kontrol et. Shapefile’ı içe aktarırken ZIP’i açmadan kullan.</p>
+      <p class="small">Örnek noktalar alıştırma için oluşturuldu. Dosyalar Android test sürümünde kontrol edildi.</p>
+      <div class="guide-links"><a href="guides.html?lang=tr#apple/import-map">iPhone ve iPad içe aktarma adımları</a><a href="guides.html?lang=tr#android/import-map">Android içe aktarma adımları</a></div>
+    </section>
+    <section id="export-geojson" class="section">
+      <h2>QGIS’ten bir katmanı GeoJSON olarak dışa aktar</h2>
+      <ol>
+        <li>Katmanlar panelinde bir vektör katmanına sağ tıkla ve <strong>Dışa Aktar → Detayları Farklı Kaydet…</strong> seçeneğini aç. İngilizce arayüzde bu seçenek <strong>Export → Save Features As…</strong> olarak görünür.</li>
+        <li>Biçim olarak GeoJSON’u seç. Dosyaya <code>.geojson</code> uzantısı ver ve çıktı koordinat sistemini <strong>EPSG:4326 (WGS 84)</strong> seç. Kaynak katmanın koordinat sistemi belirsizse önce QGIS’te doğru sistemi doğrula.</li>
+        <li>Dosyayı telefona kaydet ve MapNero’da içe aktar. Varsa uyarıları ve atlanan kayıtları incele. Noktalardan birini bilinen bir konumla karşılaştır.</li>
+      </ol>
+      <p class="small"><a href="https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/create_layers.html#creating-new-layers-from-an-existing-layer">QGIS’in dışa aktarma belgesi (İngilizce)</a></p>
+    </section>
+    <section id="steps" class="section">
+      <h2>MapNero’dan QGIS’e aktarımı kontrol et</h2>
+      <p>Kayıtların bir kopyasını uygun biçimde dışa aktar. QGIS’te açıp koordinat sistemini, geometriyi, kayıt sayısını ve kullandığın alanları karşılaştır. Sembolleri, stilleri ve ekleri de ayrı kontrol et. Sonucu doğrulayana kadar kaynak dosyaları sakla.</p>
+      <p>Free dışa aktarma biçimleri arasında KML, GPX, CSV ve KMZ yer alır. Mobil rehberlerde SHP, GPKG, DXF ve QGIS paketi dışa aktarma Pro veya üstü olarak listelenir.</p>
+      <div class="guide-links"><a href="guides.html?lang=tr#apple/mobile-export">Apple dışa aktarma rehberi</a><a href="guides.html?lang=tr#android/mobile-export">Android dışa aktarma rehberi</a><a href="file-geodatabase-tr.html">File Geodatabase (.gdb.zip) örneği</a></div>
+    </section>
+    <nav class="section guide-links" aria-label="Rehberin diğer dilleri">
+      <a href="qgis-mobile-fieldwork.html" lang="en" hreflang="en">English</a>
+      <a href="qgis-mobile-fieldwork-es.html" lang="es" hreflang="es">Español</a>
+      <a href="qgis-mobile-fieldwork-pt-br.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="qgis-mobile-fieldwork-id.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+    </nav>
+  </main>
+  <footer class="wrap"><a href="/">MapNero</a><a href="start-tr.html">İndirme sayfası</a><a href="support.html">Destek</a></footer>
+</body>
+</html>
