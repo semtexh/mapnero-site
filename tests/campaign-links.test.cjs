@@ -111,7 +111,7 @@ test('Avenza comparison links retain the campaign through locale changes and bot
   for (const [comparison, guide, start, locale] of paths) {
     for (const filename of [comparison, guide, start]) {
       const html = readFileSync(join(__dirname, '..', filename), 'utf8');
-      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id|filegdb-guide|filegdb-locales|saashub)" defer/);
+      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id|filegdb-guide|filegdb-locales|saashub|demo-practice)" defer/);
     }
     const campaign = 'instagram_profile';
     const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
@@ -289,4 +289,19 @@ test('SaaSHub practice link identifies the two store handoffs and leaves the PDF
   assert.equal(playTarget.searchParams.get('utm_source'), 'saashub');
   assert.equal(playTarget.searchParams.get('utm_campaign'), 'saashub_profile');
   assert.equal(rewriteHref('downloads/mapnero-practice-map.pdf', guide), 'downloads/mapnero-practice-map.pdf');
+});
+
+test('source survives the interactive demo and its practice guide', () => {
+  const campaign = 'youtube_profile';
+  const demo = new URL(rewriteHref('demo.html#field-game', page));
+  assert.equal(demo.hash, '#field-game');
+  assert.equal(demo.searchParams.get('mn_campaign'), campaign);
+  const practiceLink = 'geopdf-maps.html?mn_campaign=website_demo_practice#practice-map';
+  const practice = new URL(rewriteHref(practiceLink, demo.href));
+  assert.equal(practice.hash, '#practice-map');
+  assert.equal(practice.searchParams.get('mn_campaign'), campaign);
+  const untaggedDemo = 'https://www.mapnero.com/demo.html';
+  assert.equal(rewriteHref(practiceLink, untaggedDemo), practiceLink);
+  assert.equal(new URL(rewriteHref(apple, practice.href)).searchParams.get('ct'), campaign);
+  assert.equal(new URL(rewriteHref(play, practice.href)).searchParams.get('utm_campaign'), campaign);
 });
