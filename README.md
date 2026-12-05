@@ -14,6 +14,11 @@ MapNero is free to download on iPhone, iPad, Android and Mac. Use a small exampl
 - [Get it on Google Play](https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&utm_source=github&utm_campaign=github_readme)
 - [Get the free GeoPDF practice map and import steps](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#practice-map)
 
+### Real maps to try
+
+- [Ottawa topographic GeoTIFF](https://www.mapnero.com/geotiff-maps.html?mn_campaign=github_readme#ottawa-sample) · [Instructions en français](https://www.mapnero.com/geopdf-maps-fr.html?mn_campaign=github_readme#ottawa-geotiff)
+- [Lake Eğirdir satellite GeoPDF and GeoTIFF with Turkish instructions](https://www.mapnero.com/geopdf-maps-tr.html?mn_campaign=github_readme#egirdir-ornek-harita)
+
 ## GeoPDF classroom exercise
 
 Use two PDFs of the same fictional map to see which one contains a geographic reference. Import the GeoPDF in MapNero Free, check the reference coordinates, then reopen the map offline. Each ZIP includes a printable worksheet and an optional GPX track. For a desktop class, [compare both files with GDAL](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#desktop-geopdf-check).
