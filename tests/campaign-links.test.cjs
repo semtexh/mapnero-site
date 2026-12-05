@@ -111,7 +111,7 @@ test('Avenza comparison links retain the campaign through locale changes and bot
   for (const [comparison, guide, start, locale] of paths) {
     for (const filename of [comparison, guide, start]) {
       const html = readFileSync(join(__dirname, '..', filename), 'utf8');
-      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br)" defer/);
+      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales)" defer/);
     }
     const campaign = 'instagram_profile';
     const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
@@ -211,4 +211,19 @@ test('Brazilian GeoPDF comparison attributes direct downloads and preserves inco
   assert.equal(route.searchParams.get('ct'), campaign);
   const competitor = 'https://apps.apple.com/br/app/mapcheck-offline-geotif-pdf/id6761805550';
   assert.equal(rewriteHref(competitor, fromSocial), competitor);
+});
+
+test('Spanish GeoPDF comparison leads to the localized guide and retains the source on both stores', () => {
+  const root = 'https://www.mapnero.com/';
+  const campaign = 'best_free_geopdf_apps_es';
+  const comparison = new URL(rewriteHref('apps-geopdf-gratis-es.html', root + '?mn_campaign=github_readme'));
+  assert.equal(comparison.searchParams.get('mn_campaign'), 'github_readme');
+  const target = new URL(rewriteHref('geopdf-maps-es.html?mn_campaign=' + campaign + '#import-steps', comparison.href));
+  assert.equal(target.pathname, '/geopdf-maps-es.html');
+  assert.equal(target.hash, '#import-steps');
+  assert.equal(new URL(rewriteHref(apple, target.href)).searchParams.get('ct'), 'github_readme');
+  assert.equal(new URL(rewriteHref(play, target.href)).searchParams.get('utm_campaign'), 'github_readme');
+  const direct = root + 'start-es.html?mn_campaign=' + campaign;
+  assert.equal(new URL(rewriteHref(apple, direct)).searchParams.get('ct'), campaign);
+  assert.equal(new URL(rewriteHref(play, direct)).searchParams.get('utm_campaign'), campaign);
 });
