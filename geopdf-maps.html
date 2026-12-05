@@ -80,6 +80,7 @@
     <section id="practice-map" class="section" aria-labelledby="practice-title">
       <p class="eyebrow">TRY A SMALL FILE FIRST</p>
       <h2 id="practice-title">No GeoPDF ready? Use our practice map.</h2>
+      <p><a href="#classroom-exercise">Use both sample PDFs in a class exercise.</a></p>
       <details class="practice-short">
         <summary>Watch the 11-second practice map preview</summary>
         <figure class="map-position-player" style="max-width:260px;margin:20px 0">
@@ -168,6 +169,20 @@ Map Nero dot com has the guides. Access varies by plan.</p><h3>Check map positio
       </div>
       <p>On a computer with GDAL and PDF read support, run <code>gdalinfo</code> on each file. The georeferenced sample reports WGS 84 and geographic placement. The plain sample reports page dimensions without a coordinate system. For your own map, check the page you intend to use. <a href="https://gdal.org/en/stable/drivers/raster/pdf.html">GDAL’s PDF driver documentation</a> explains how multipage maps are handled.</p>
       <p>On your phone, <a href="#import-steps">import the georeferenced sample first</a> and compare its printed reference points with the map coordinates. Then check your own file against known landmarks. If MapNero shows <strong>Location Outside</strong>, your phone may simply be outside the map bounds. Check the map placement separately.</p>
+    </section>
+
+    <section id="classroom-exercise" class="section" aria-labelledby="classroom-title">
+      <h2 id="classroom-title">Which PDF can a map app place?</h2>
+      <p>Use the two fictional Practice Island files. The activity uses MapNero Free on iPhone or Android. <a href="start.html#download">Get the free app</a>.</p>
+      <ol>
+        <li>Open the <a href="downloads/mapnero-practice-map.pdf" download>GeoPDF</a> and the <a href="downloads/mapnero-practice-map-plain.pdf" download>plain PDF</a> in a PDF reader. Find the printed coordinate grid on both. Can you tell from the grid which file stores a geographic reference?</li>
+        <li><a href="#import-steps">Import the GeoPDF</a> and compare points A and C against the <a href="#reference-points">expected coordinates</a>. Record both positions in decimal degrees. If you have GDAL, <a href="#check-your-pdf">inspect the two files</a> and record which one reports a coordinate system.</li>
+        <li>Disconnect from Wi-Fi and mobile data. Close the map, reopen it from the app’s Library and check the same points again. Record what you could still see offline.</li>
+      </ol>
+      <details>
+        <summary>Check the expected result</summary>
+        <p>Both PDFs show the grid. The GeoPDF reports WGS 84 and geographic placement. The imported GeoPDF should reopen offline. The sample represents a fictional island near 0° N, 0° E, so your phone’s location may be outside the map.</p>
+      </details>
     </section>
 
     <section id="import-steps" class="section" aria-labelledby="steps-title">
