@@ -13,3 +13,28 @@
   .desktop-transfer{display:block;margin-top:14px}
   .desktop-transfer img{display:block;margin-top:12px;max-width:100%;height:auto}
 }
+
+.guide-language {
+  padding: 0;
+  border: 0;
+  max-inline-size: 100%;
+}
+
+.guide-language summary {
+  color: var(--gold);
+}
+
+.guide-language ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide-language li a {
+  display: inline-block;
+  padding-block: 4px;
+  text-decoration: underline;
+}
