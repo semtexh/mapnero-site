@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telefonda File Geodatabase Aç | MapNero</title>
+  <meta name="description" content="Örnek File Geodatabase (.gdb.zip) arşivini indir. MapNero’da nokta, çizgi ve poligon katmanlarını ve özniteliklerini kontrol et.">
+  <link rel="canonical" href="https://www.mapnero.com/file-geodatabase-tr.html">
+  <link rel="alternate" hreflang="en" href="https://www.mapnero.com/file-geodatabase.html">
+  <link rel="alternate" hreflang="tr" href="https://www.mapnero.com/file-geodatabase-tr.html">
+  <link rel="alternate" hreflang="es" href="https://www.mapnero.com/file-geodatabase-es.html">
+  <link rel="alternate" hreflang="id" href="https://www.mapnero.com/file-geodatabase-id.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.mapnero.com/file-geodatabase-pt-br.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.mapnero.com/file-geodatabase.html">
+  <link rel="icon" href="image.png" type="image/png">
+  <link rel="stylesheet" href="assets/geopdf-landing.css">
+  <link rel="stylesheet" href="assets/brand-theme.css?v=20261120">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Telefonda File Geodatabase Aç | MapNero">
+  <meta property="og:description" content="Kendi saha verilerini aktarmadan önce nokta, çizgi ve poligon içeren küçük bir .gdb.zip arşivini dene.">
+  <meta property="og:url" content="https://www.mapnero.com/file-geodatabase-tr.html">
+  <meta property="og:image" content="https://www.mapnero.com/image.png">
+</head>
+<body class="mn-site mn-landing">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="MapNero ana sayfası"><img src="image.png?v=20261120" width="42" height="42" alt=""><span>Map<span class="gold">Nero</span></span></a>
+  <nav aria-label="Ana menü"><a href="guides.html?lang=tr">Kullanım rehberleri</a><a href="start-tr.html#download">MapNero’yu indir</a></nav>
+</header>
+<main id="main" class="wrap">
+  <section class="section" aria-labelledby="intro-title">
+    <h1 id="intro-title">Telefonda File Geodatabase aç</h1>
+    <p class="lead">Kendi CBS katmanlarını sahaya götürmeden önce küçük bir Esri File Geodatabase arşivini dene.</p>
+    <div class="actions">
+      <a class="button" href="downloads/mapnero-practice-island.gdb.zip" download>Örnek .gdb.zip arşivini indir</a>
+      <a class="button outline" href="https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&amp;ct=file_gdb_guide_tr&amp;mt=8">App Store</a>
+      <a class="button outline" href="https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&amp;hl=tr&amp;utm_source=mapnero_website&amp;utm_campaign=file_gdb_guide_tr">Google Play</a>
+    </div>
+    <p class="small">Örnek ücretsiz indirilebilir. File Geodatabase arşivlerini MapNero’ya aktarmak için Pro veya Team gerekir.</p>
+    <nav class="guide-links" aria-label="Rehber dili">
+      <a href="file-geodatabase.html" lang="en" hreflang="en">English</a>
+      <a href="file-geodatabase-tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a>
+      <a href="file-geodatabase-es.html" lang="es" hreflang="es">Español</a>
+      <a href="file-geodatabase-id.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="file-geodatabase-pt-br.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+    </nav>
+  </section>
+  <section id="import" class="section" aria-labelledby="import-title">
+    <h2 id="import-title">Arşivi içe aktar ve katmanları kontrol et</h2>
+    <ol>
+      <li>İndirdiğin dosyayı <code>mapnero-practice-island.gdb.zip</code> olarak sakla. Arşivde bir <code>.gdb</code> klasörü var.</li>
+      <li>MapNero’da File Geodatabase içe aktarma seçeneğinden arşivi aç. Üç katmanı seç ve kaydet.</li>
+      <li><strong>SurveyPoints</strong> öznitelik tablosunu aç. <code>record_id</code> değeri A olan kaydı bul ve aşağıdaki değerlerle karşılaştır. Çizgilerin ve poligonların da göründüğünü kontrol et.</li>
+    </ol>
+    <p>Kurgusal kayıtlar <a href="geopdf-maps-tr.html#practice-map">örnek GeoPDF</a> ile aynı alanı kapsıyor. Bunları içe aktarma alıştırması için kullan.</p>
+  </section>
+  <section id="expected" class="section" aria-labelledby="expected-title">
+    <h2 id="expected-title">Örnekteki katmanlar</h2>
+    <ul>
+      <li><strong>SurveyPoints</strong> dört nokta içerir. A noktasında <code>status</code> değeri <code>checked</code>, <code>visits</code> değeri <code>2</code>.</li>
+      <li><strong>SurveyRoutes</strong> iki çizgi içerir.</li>
+      <li><strong>SurveyZones</strong> iki poligon içerir.</li>
+    </ul>
+    <p>Üç katman da WGS 84 (EPSG:4326) kullanır. Örnek, ekvator ile başlangıç meridyeni yakınında. Telefonunun konumu genellikle bu alanın dışında kalır.</p>
+    <p>Bilgisayarda GDAL kullanıyorsan <code style="overflow-wrap:anywhere">ogrinfo -ro -al -so mapnero-practice-island.gdb.zip</code> komutuyla katmanları ve kayıt sayılarını listeleyebilirsin. Ayrıntılar için <a href="https://gdal.org/en/stable/drivers/vector/openfilegdb.html">OpenFileGDB belgelerine bak</a>.</p>
+  </section>
+</main>
+<footer class="wrap"><a href="/">MapNero</a><a href="guides.html?lang=tr">Kullanım rehberleri</a><a href="support.html">Destek</a></footer>
+<script src="assets/campaign-links.js?v=20261205-filegdb-locales" defer></script>
+</body>
+</html>

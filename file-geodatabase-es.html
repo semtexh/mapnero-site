@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abre una geodatabase de archivos en el móvil | MapNero</title>
+  <meta name="description" content="Descarga una geodatabase de archivos (.gdb.zip) de ejemplo y comprueba las capas de puntos, líneas y polígonos y sus atributos en MapNero.">
+  <link rel="canonical" href="https://www.mapnero.com/file-geodatabase-es.html">
+  <link rel="alternate" hreflang="en" href="https://www.mapnero.com/file-geodatabase.html">
+  <link rel="alternate" hreflang="tr" href="https://www.mapnero.com/file-geodatabase-tr.html">
+  <link rel="alternate" hreflang="es" href="https://www.mapnero.com/file-geodatabase-es.html">
+  <link rel="alternate" hreflang="id" href="https://www.mapnero.com/file-geodatabase-id.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.mapnero.com/file-geodatabase-pt-br.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.mapnero.com/file-geodatabase.html">
+  <link rel="icon" href="image.png" type="image/png">
+  <link rel="stylesheet" href="assets/geopdf-landing.css">
+  <link rel="stylesheet" href="assets/brand-theme.css?v=20261120">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abre una geodatabase de archivos en el móvil | MapNero">
+  <meta property="og:description" content="Prueba un archivo .gdb.zip con puntos, líneas y polígonos antes de importar tus datos de campo.">
+  <meta property="og:url" content="https://www.mapnero.com/file-geodatabase-es.html">
+  <meta property="og:image" content="https://www.mapnero.com/image.png">
+</head>
+<body class="mn-site mn-landing">
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="Inicio de MapNero"><img src="image.png?v=20261120" width="42" height="42" alt=""><span>Map<span class="gold">Nero</span></span></a>
+  <nav aria-label="Navegación principal"><a href="guides.html?lang=es">Guías de uso</a><a href="start-es.html#download">Descargar MapNero</a></nav>
+</header>
+<main id="main" class="wrap">
+  <section class="section" aria-labelledby="intro-title">
+    <h1 id="intro-title">Abre una geodatabase de archivos en el móvil</h1>
+    <p class="lead">Prueba un archivo pequeño de Esri File Geodatabase antes de llevar tus propias capas SIG al campo.</p>
+    <div class="actions">
+      <a class="button" href="downloads/mapnero-practice-island.gdb.zip" download>Descargar el ejemplo .gdb.zip</a>
+      <a class="button outline" href="https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&amp;ct=file_gdb_guide_es&amp;mt=8">App Store</a>
+      <a class="button outline" href="https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&amp;hl=es&amp;utm_source=mapnero_website&amp;utm_campaign=file_gdb_guide_es">Google Play</a>
+    </div>
+    <p class="small">La descarga del ejemplo es gratuita. Para importar geodatabases de archivos en MapNero necesitas Pro o Team.</p>
+    <nav class="guide-links" aria-label="Idioma de la guía">
+      <a href="file-geodatabase.html" lang="en" hreflang="en">English</a>
+      <a href="file-geodatabase-tr.html" lang="tr" hreflang="tr">Türkçe</a>
+      <a href="file-geodatabase-es.html" lang="es" hreflang="es" aria-current="page">Español</a>
+      <a href="file-geodatabase-id.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="file-geodatabase-pt-br.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+    </nav>
+  </section>
+  <section id="import" class="section" aria-labelledby="import-title">
+    <h2 id="import-title">Importa el archivo y comprueba las capas</h2>
+    <ol>
+      <li>Conserva el archivo con el nombre <code>mapnero-practice-island.gdb.zip</code>. Contiene una carpeta <code>.gdb</code>.</li>
+      <li>En MapNero, abre la opción de importar File Geodatabase y selecciona el archivo. Selecciona las tres capas y guarda la importación.</li>
+      <li>Abre la tabla de atributos de <strong>SurveyPoints</strong>. Busca el registro con <code>record_id</code> A y compara sus valores con los de abajo. Comprueba que también aparezcan las líneas y los polígonos.</li>
+    </ol>
+    <p>Los elementos ficticios cubren la misma zona que el <a href="geopdf-maps-es.html#practice-map">GeoPDF de práctica</a>. Úsalos para practicar la importación.</p>
+  </section>
+  <section id="expected" class="section" aria-labelledby="expected-title">
+    <h2 id="expected-title">Qué contiene el ejemplo</h2>
+    <ul>
+      <li><strong>SurveyPoints</strong> contiene cuatro puntos. En el punto A, <code>status</code> es <code>checked</code> y <code>visits</code> es <code>2</code>.</li>
+      <li><strong>SurveyRoutes</strong> contiene dos líneas.</li>
+      <li><strong>SurveyZones</strong> contiene dos polígonos.</li>
+    </ul>
+    <p>Las tres capas usan WGS 84 (EPSG:4326). Los datos están cerca de 0° N, 0° E. Por eso, la ubicación de tu teléfono normalmente queda fuera de la zona del ejemplo.</p>
+    <p>En un ordenador con GDAL, ejecuta <code style="overflow-wrap:anywhere">ogrinfo -ro -al -so mapnero-practice-island.gdb.zip</code> para ver las capas y la cantidad de elementos. Consulta la <a href="https://gdal.org/en/stable/drivers/vector/openfilegdb.html">documentación de OpenFileGDB</a>.</p>
+  </section>
+</main>
+<footer class="wrap"><a href="/">MapNero</a><a href="guides.html?lang=es">Guías de uso</a><a href="support.html">Soporte</a></footer>
+<script src="assets/campaign-links.js?v=20261205-filegdb-locales" defer></script>
+</body>
+</html>

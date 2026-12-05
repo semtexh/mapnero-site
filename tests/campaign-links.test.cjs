@@ -111,7 +111,7 @@ test('Avenza comparison links retain the campaign through locale changes and bot
   for (const [comparison, guide, start, locale] of paths) {
     for (const filename of [comparison, guide, start]) {
       const html = readFileSync(join(__dirname, '..', filename), 'utf8');
-      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id|filegdb-guide)" defer/);
+      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id|filegdb-guide|filegdb-locales)" defer/);
     }
     const campaign = 'instagram_profile';
     const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
@@ -267,4 +267,15 @@ test('File Geodatabase sample guide retains the visit source through both stores
   assert.equal(new URL(rewriteHref(play, guide)).searchParams.get('utm_campaign'), 'github_readme');
   const sample = 'downloads/mapnero-practice-island.gdb.zip';
   assert.equal(rewriteHref(sample, guide), sample);
+
+  for (const [suffix, language] of [['tr', 'tr'], ['es', 'es'], ['id', 'id'], ['pt-br', 'pt_BR']]) {
+    const page = new URL(rewriteHref('file-geodatabase-' + suffix + '.html', guide));
+    assert.equal(page.searchParams.get('mn_campaign'), 'github_readme');
+    const shop = new URL(play);
+    shop.searchParams.set('hl', language);
+    const localized = new URL(rewriteHref(shop.href, page));
+    assert.equal(localized.searchParams.get('hl'), language);
+    assert.equal(localized.searchParams.get('utm_campaign'), 'github_readme');
+    assert.equal(rewriteHref(sample, page), sample);
+  }
 });

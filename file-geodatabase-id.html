@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buka File Geodatabase di ponsel | MapNero</title>
+  <meta name="description" content="Unduh contoh File Geodatabase (.gdb.zip) untuk memeriksa layer titik, garis, poligon, dan atributnya di MapNero.">
+  <link rel="canonical" href="https://www.mapnero.com/file-geodatabase-id.html">
+  <link rel="alternate" hreflang="en" href="https://www.mapnero.com/file-geodatabase.html">
+  <link rel="alternate" hreflang="tr" href="https://www.mapnero.com/file-geodatabase-tr.html">
+  <link rel="alternate" hreflang="es" href="https://www.mapnero.com/file-geodatabase-es.html">
+  <link rel="alternate" hreflang="id" href="https://www.mapnero.com/file-geodatabase-id.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.mapnero.com/file-geodatabase-pt-br.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.mapnero.com/file-geodatabase.html">
+  <link rel="icon" href="image.png" type="image/png">
+  <link rel="stylesheet" href="assets/geopdf-landing.css">
+  <link rel="stylesheet" href="assets/brand-theme.css?v=20261120">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Buka File Geodatabase di ponsel | MapNero">
+  <meta property="og:description" content="Coba arsip .gdb.zip yang berisi titik, garis, dan poligon sebelum mengimpor data lapangan.">
+  <meta property="og:url" content="https://www.mapnero.com/file-geodatabase-id.html">
+  <meta property="og:image" content="https://www.mapnero.com/image.png">
+</head>
+<body class="mn-site mn-landing">
+<a class="skip" href="#main">Ke isi halaman</a>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="Beranda MapNero"><img src="image.png?v=20261120" width="42" height="42" alt=""><span>Map<span class="gold">Nero</span></span></a>
+  <nav aria-label="Navigasi utama"><a href="guides.html?lang=id">Panduan penggunaan</a><a href="start-id.html#download">Unduh MapNero</a></nav>
+</header>
+<main id="main" class="wrap">
+  <section class="section" aria-labelledby="intro-title">
+    <h1 id="intro-title">Buka File Geodatabase di ponsel</h1>
+    <p class="lead">Coba arsip Esri File Geodatabase berukuran kecil sebelum membawa layer GIS Anda sendiri ke lapangan.</p>
+    <div class="actions">
+      <a class="button" href="downloads/mapnero-practice-island.gdb.zip" download>Unduh contoh .gdb.zip</a>
+      <a class="button outline" href="https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&amp;ct=file_gdb_guide_id&amp;mt=8">App Store</a>
+      <a class="button outline" href="https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&amp;hl=id&amp;utm_source=mapnero_website&amp;utm_campaign=file_gdb_guide_id">Google Play</a>
+    </div>
+    <p class="small">Contoh ini dapat diunduh gratis. Untuk mengimpor arsip File Geodatabase ke MapNero, gunakan paket Pro atau Team.</p>
+    <nav class="guide-links" aria-label="Bahasa panduan">
+      <a href="file-geodatabase.html" lang="en" hreflang="en">English</a>
+      <a href="file-geodatabase-tr.html" lang="tr" hreflang="tr">Türkçe</a>
+      <a href="file-geodatabase-es.html" lang="es" hreflang="es">Español</a>
+      <a href="file-geodatabase-id.html" lang="id" hreflang="id" aria-current="page">Bahasa Indonesia</a>
+      <a href="file-geodatabase-pt-br.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+    </nav>
+  </section>
+  <section id="import" class="section" aria-labelledby="import-title">
+    <h2 id="import-title">Impor arsip dan periksa layer</h2>
+    <ol>
+      <li>Simpan file dengan nama <code>mapnero-practice-island.gdb.zip</code>. Arsip ini berisi satu folder <code>.gdb</code>.</li>
+      <li>Di MapNero, buka opsi impor File Geodatabase dan pilih arsip. Pilih ketiga layer dan simpan hasil impor.</li>
+      <li>Buka tabel atribut <strong>SurveyPoints</strong>. Temukan data dengan <code>record_id</code> A dan cocokkan nilainya dengan contoh di bawah. Pastikan garis dan poligon juga muncul.</li>
+    </ol>
+    <p>Data fiktif ini berada di area yang sama dengan <a href="geopdf-maps-id.html#practice-map">GeoPDF latihan</a>. Gunakan untuk berlatih mengimpor.</p>
+  </section>
+  <section id="expected" class="section" aria-labelledby="expected-title">
+    <h2 id="expected-title">Isi arsip contoh</h2>
+    <ul>
+      <li><strong>SurveyPoints</strong> berisi empat titik. Pada titik A, <code>status</code> bernilai <code>checked</code> dan <code>visits</code> bernilai <code>2</code>.</li>
+      <li><strong>SurveyRoutes</strong> berisi dua garis.</li>
+      <li><strong>SurveyZones</strong> berisi dua poligon.</li>
+    </ul>
+    <p>Ketiga layer memakai WGS 84 (EPSG:4326). Data berada di dekat 0° LU, 0° BT. Lokasi ponsel Anda biasanya berada di luar area contoh.</p>
+    <p>Jika menggunakan GDAL di komputer, jalankan <code style="overflow-wrap:anywhere">ogrinfo -ro -al -so mapnero-practice-island.gdb.zip</code> untuk melihat layer dan jumlah fiturnya. Lihat <a href="https://gdal.org/en/stable/drivers/vector/openfilegdb.html">dokumentasi OpenFileGDB</a>.</p>
+  </section>
+</main>
+<footer class="wrap"><a href="/">MapNero</a><a href="guides.html?lang=id">Panduan penggunaan</a><a href="support.html">Dukungan</a></footer>
+<script src="assets/campaign-links.js?v=20261205-filegdb-locales" defer></script>
+</body>
+</html>
