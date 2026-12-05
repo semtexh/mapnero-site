@@ -53,6 +53,24 @@ COPY = {
         "start_file": "BACA-DULU.txt",
         "unzip": "Ekstrak ZIP, lalu buka lembar latihan PDF. File GPX bersifat opsional dan menghubungkan titik A, B, dan C.",
     },
+    "pt-br": {
+        "title": "Atividade de GeoPDF em sala de aula",
+        "intro": "Compare dois PDFs do mesmo mapa fictício. Confira as coordenadas de dois pontos e veja se o mapa abre sem internet.",
+        "files": ("Baixar o GeoPDF", "Baixar o PDF sem georreferenciamento"),
+        "steps": (
+            ("Compare os dois PDFs", "Abra os arquivos em um leitor de PDF e localize a grade de coordenadas. Só pela grade, você consegue dizer qual arquivo guarda o georreferenciamento?"),
+            ("Importe o GeoPDF e confira dois pontos", "Abra o GeoPDF no MapNero Free para iPhone ou Android. Localize A e C no mapa e anote a latitude e a longitude em graus decimais (WGS 84)."),
+            ("Reabra o mapa sem internet", "Ative o modo avião e confira se o Wi-Fi está desligado. Feche o mapa, reabra pela biblioteca e confira os mesmos pontos."),
+        ),
+        "columns": ("Ponto", "Latitude (°N)", "Longitude (°E)"),
+        "reflection": "Quais detalhes do mapa continuaram visíveis sem internet?",
+        "note": "A ilha e o trajeto são fictícios. Use os arquivos para praticar. É normal que a posição do GPS apareça fora da área do mapa.",
+        "answers": "Ver coordenadas de referência",
+        "guide": "Consultar os passos de importação",
+        "download": "Baixar o MapNero Free",
+        "start_file": "LEIA-ME.txt",
+        "unzip": "Extraia o ZIP e abra a ficha em PDF. O trajeto GPX é opcional e liga os pontos A, B e C.",
+    },
 }
 INK = colors.HexColor("#132333")
 MUTED = colors.HexColor("#3C5263")

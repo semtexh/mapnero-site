@@ -22,6 +22,7 @@ Use two PDFs of the same fictional map to see which one contains a geographic re
 | --- | --- | --- |
 | English | [Practice pack (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack.zip) | [Classroom guide](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#classroom-exercise) |
 | Español | [Paquete de práctica (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-es.zip) | [Guía para clase](https://www.mapnero.com/geopdf-maps-es.html?mn_campaign=github_readme#classroom-exercise) |
+| Português (Brasil) | [Pacote de atividades (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-pt-br.zip) | [Atividade para sala de aula](https://www.mapnero.com/geopdf-maps-pt-br.html?mn_campaign=github_readme#classroom-exercise) |
 | Bahasa Indonesia | [Paket latihan (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-id.zip) | [Panduan untuk kelas](https://www.mapnero.com/geopdf-maps-id.html?mn_campaign=github_readme#classroom-exercise) |
 
 This repository hosts the MapNero public website, guides, and community feature spotlights. Explore the guides for current feature availability and platform or plan requirements.
