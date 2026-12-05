@@ -111,7 +111,7 @@ test('Avenza comparison links retain the campaign through locale changes and bot
   for (const [comparison, guide, start, locale] of paths) {
     for (const filename of [comparison, guide, start]) {
       const html = readFileSync(join(__dirname, '..', filename), 'utf8');
-      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison)" defer/);
+      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf)" defer/);
     }
     const campaign = 'instagram_profile';
     const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
@@ -149,9 +149,9 @@ test('all localized download pages keep a known campaign when a reader switches 
   }
 });
 
-test('German and Turkish GeoPDF links retain a known campaign and the heading anchor', () => {
+test('German, Turkish and Arabic GeoPDF links retain a known campaign and the heading anchor', () => {
   const source = 'https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme';
-  for (const locale of ['de', 'tr']) {
+  for (const locale of ['de', 'tr', 'ar']) {
     const localized = new URL(rewriteHref(`geopdf-maps-${locale}.html#practice-map`, source), source);
     assert.equal(localized.searchParams.get('mn_campaign'), 'github_readme');
     assert.equal(localized.hash, '#practice-map');
