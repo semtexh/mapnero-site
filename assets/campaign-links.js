@@ -19,12 +19,14 @@
     best_free_geopdf_apps: 'mapnero_website',
     best_free_geopdf_apps_pt_br: 'mapnero_website',
     best_free_geopdf_apps_es: 'mapnero_website',
+    best_free_geopdf_apps_id: 'mapnero_website',
     forestry_guide: 'mapnero_website'
   });
   const routes = new Set([
     "/best-free-offline-geopdf-apps.html",
     "/apps-geopdf-gratis-pt-br.html",
     "/apps-geopdf-gratis-es.html",
+    "/aplikasi-geopdf-gratis-id.html",
     "/avenza-alternative.html",
     "/avenza-alternative-es.html",
     "/avenza-alternative-id.html",

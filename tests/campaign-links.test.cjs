@@ -111,7 +111,7 @@ test('Avenza comparison links retain the campaign through locale changes and bot
   for (const [comparison, guide, start, locale] of paths) {
     for (const filename of [comparison, guide, start]) {
       const html = readFileSync(join(__dirname, '..', filename), 'utf8');
-      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales)" defer/);
+      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id)" defer/);
     }
     const campaign = 'instagram_profile';
     const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
@@ -226,4 +226,19 @@ test('Spanish GeoPDF comparison leads to the localized guide and retains the sou
   const direct = root + 'start-es.html?mn_campaign=' + campaign;
   assert.equal(new URL(rewriteHref(apple, direct)).searchParams.get('ct'), campaign);
   assert.equal(new URL(rewriteHref(play, direct)).searchParams.get('utm_campaign'), campaign);
+});
+
+test('Indonesian GeoPDF comparison passes the incoming source to the guide and both stores', () => {
+  const root = 'https://www.mapnero.com/';
+  const campaign = 'best_free_geopdf_apps_id';
+  const name = 'aplikasi-geopdf-gratis-id.html';
+  const tagged = rewriteHref(name, root + 'geopdf-maps-id.html?mn_campaign=reddit_profile');
+  const guide = new URL(rewriteHref('geopdf-maps-id.html?mn_campaign=' + campaign + '#find-real-map', tagged));
+  assert.equal(guide.hash, '#find-real-map');
+  assert.equal(guide.searchParams.get('mn_campaign'), 'reddit_profile');
+  assert.equal(new URL(rewriteHref(apple, guide.href)).searchParams.get('ct'), 'reddit_profile');
+  assert.equal(new URL(rewriteHref(play, guide.href)).searchParams.get('utm_source'), 'reddit');
+  const start = root + 'start-id.html?mn_campaign=' + campaign;
+  assert.equal(new URL(rewriteHref(apple, start)).searchParams.get('ct'), campaign);
+  assert.equal(new URL(rewriteHref(play, start)).searchParams.get('utm_campaign'), campaign);
 });
