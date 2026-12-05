@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open a File Geodatabase on Your Phone | MapNero</title>
+  <meta name="description" content="Download a small File Geodatabase (.gdb.zip) to practise checking point, line and polygon layers and their attributes in MapNero.">
+  <link rel="canonical" href="https://www.mapnero.com/file-geodatabase.html">
+  <link rel="icon" href="image.png" type="image/png">
+  <link rel="stylesheet" href="assets/geopdf-landing.css">
+  <link rel="stylesheet" href="assets/brand-theme.css?v=20261120">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Open a File Geodatabase on Your Phone | MapNero">
+  <meta property="og:description" content="Try a small .gdb.zip archive with points, routes and polygons before importing your field data.">
+  <meta property="og:url" content="https://www.mapnero.com/file-geodatabase.html">
+  <meta property="og:image" content="https://www.mapnero.com/image.png">
+</head>
+<body class="mn-site mn-landing">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="MapNero home"><img src="image.png?v=20261120" width="42" height="42" alt=""><span>Map<span class="gold">Nero</span></span></a>
+  <nav aria-label="Main navigation"><a href="guides.html">User guides</a><a href="start.html#download">Get MapNero</a></nav>
+</header>
+<main id="main" class="wrap">
+  <section class="section" aria-labelledby="intro-title">
+    <h1 id="intro-title">Open a File Geodatabase on your phone</h1>
+    <p class="lead">Try a small Esri File Geodatabase archive before you bring your own GIS layers into the field.</p>
+    <div class="actions">
+      <a class="button" href="downloads/mapnero-practice-island.gdb.zip" download>Download the sample .gdb.zip</a>
+      <a class="button outline" href="https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&amp;ct=file_gdb_guide&amp;mt=8">App Store</a>
+      <a class="button outline" href="https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&amp;utm_source=mapnero_website&amp;utm_campaign=file_gdb_guide">Google Play</a>
+    </div>
+    <p class="small">The sample is free to download. Importing File Geodatabase archives in MapNero requires Pro or Team.</p>
+  </section>
+  <section id="import" class="section" aria-labelledby="import-title">
+    <h2 id="import-title">Import the archive and check the layers</h2>
+    <ol>
+      <li>Keep the downloaded file as <code>mapnero-practice-island.gdb.zip</code>. It contains one <code>.gdb</code> folder.</li>
+      <li>In MapNero, use the File Geodatabase import option and select the archive. Select the three layers and save the import.</li>
+      <li>Open the attribute table for <strong>SurveyPoints</strong>. Find <code>record_id</code> A and compare its values below. Check that the routes and polygons also appear.</li>
+    </ol>
+    <p>The features are synthetic and share the area of the <a href="geopdf-maps.html#practice-map">Practice Island GeoPDF</a>. Use them for import practice.</p>
+  </section>
+  <section id="expected" class="section" aria-labelledby="expected-title">
+    <h2 id="expected-title">What the sample contains</h2>
+    <ul>
+      <li><strong>SurveyPoints</strong> contains four points. Point A has <code>status</code> set to <code>checked</code> and <code>visits</code> set to <code>2</code>.</li>
+      <li><strong>SurveyRoutes</strong> contains two lines.</li>
+      <li><strong>SurveyZones</strong> contains two polygons.</li>
+    </ul>
+    <p>All three layers use WGS 84 (EPSG:4326). The data sit near 0° N, 0° E, so your phone’s location will usually be outside the sample area.</p>
+    <p>On a computer with GDAL, run <code style="overflow-wrap:anywhere">ogrinfo -ro -al -so mapnero-practice-island.gdb.zip</code> to list the layers and feature counts. See the <a href="https://gdal.org/en/stable/drivers/vector/openfilegdb.html">OpenFileGDB documentation</a>.</p>
+  </section>
+</main>
+<footer class="wrap"><a href="/">MapNero</a><a href="guides.html">User guides</a><a href="support.html">Support</a></footer>
+<script src="assets/campaign-links.js?v=20261205-filegdb-guide" defer></script>
+</body>
+</html>

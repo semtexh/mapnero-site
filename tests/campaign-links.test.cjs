@@ -111,7 +111,7 @@ test('Avenza comparison links retain the campaign through locale changes and bot
   for (const [comparison, guide, start, locale] of paths) {
     for (const filename of [comparison, guide, start]) {
       const html = readFileSync(join(__dirname, '..', filename), 'utf8');
-      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id)" defer/);
+      assert.match(html, /src="assets\/campaign-links\.js\?v=20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id|filegdb-guide)" defer/);
     }
     const campaign = 'instagram_profile';
     const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
@@ -256,4 +256,15 @@ test('Spanish measurement guide keeps the source and language through the store 
   assert.equal(steps.searchParams.get('lang'), 'es');
   assert.equal(steps.searchParams.get('mn_campaign'), 'github_readme');
   assert.equal(steps.hash, '#android/measure-cogo-buffer');
+});
+
+test('File Geodatabase sample guide retains the visit source through both stores', () => {
+  const start = 'https://www.mapnero.com/start.html?mn_campaign=github_readme';
+  const guide = new URL(rewriteHref('file-geodatabase.html', start));
+  assert.equal(guide.pathname, '/file-geodatabase.html');
+  assert.equal(guide.searchParams.get('mn_campaign'), 'github_readme');
+  assert.equal(new URL(rewriteHref(apple, guide)).searchParams.get('ct'), 'github_readme');
+  assert.equal(new URL(rewriteHref(play, guide)).searchParams.get('utm_campaign'), 'github_readme');
+  const sample = 'downloads/mapnero-practice-island.gdb.zip';
+  assert.equal(rewriteHref(sample, guide), sample);
 });
