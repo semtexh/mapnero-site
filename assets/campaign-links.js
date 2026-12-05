@@ -7,6 +7,7 @@
     pinterest_profile: 'pinterest',
     x_profile: 'x',
     linkedin_profile: 'linkedin',
+    linkedin_egirdir_tr: 'linkedin',
     saashub_profile: 'saashub',
     facebook_profile: 'facebook',
     reddit_profile: 'reddit',
