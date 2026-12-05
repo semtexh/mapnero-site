@@ -23,6 +23,7 @@
     best_free_geopdf_apps_pt_br: 'mapnero_website',
     best_free_geopdf_apps_es: 'mapnero_website',
     best_free_geopdf_apps_id: 'mapnero_website',
+    best_free_geopdf_apps_tr: 'mapnero_website',
     forestry_guide: 'mapnero_website'
   });
   const routes = new Set([
