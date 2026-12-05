@@ -1,11 +1,14 @@
 """Create printable MapNero classroom worksheets and localized practice ZIPs."""
 
+from copy import copy
 from xml.sax.saxutils import escape
 
 from reportlab import rl_config
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 from build_geopdf_practice_pack import DOWNLOADS, write_pack
@@ -71,6 +74,24 @@ COPY = {
         "start_file": "LEIA-ME.txt",
         "unzip": "Extraia o ZIP e abra a ficha em PDF. O trajeto GPX é opcional e liga os pontos A, B e C.",
     },
+    "tr": {
+        "title": "Sınıfta GeoPDF alıştırması",
+        "intro": "Aynı kurgusal haritanın iki PDF dosyasını karşılaştır. İki noktanın koordinatlarını kontrol et ve haritanın internetsiz açılıp açılmadığını dene.",
+        "files": ("GeoPDF’yi indir", "Normal PDF’yi indir"),
+        "steps": (
+            ("İki PDF’yi karşılaştır", "Dosyaları bir PDF okuyucuda aç ve basılı koordinat ağını bul. Yalnızca koordinat ağına bakarak hangi dosyanın coğrafi referans içerdiğini anlayabilir misin?"),
+            ("GeoPDF’yi aktar ve iki noktayı kontrol et", "GeoPDF’yi iPhone veya Android’de MapNero Free ile aç. A ve C noktalarını bul. WGS 84 enlem ve boylam değerlerini ondalık derece olarak tabloya yaz."),
+            ("Haritayı internetsiz yeniden aç", "Uçak modunu aç ve Wi-Fi’nin kapalı olduğunu kontrol et. Haritayı kapat, kütüphaneden yeniden aç ve aynı noktaları incele."),
+        ),
+        "columns": ("Nokta", "Enlem (°K)", "Boylam (°D)"),
+        "reflection": "İnternet kapalıyken haritanın hangi ayrıntılarını görebildin?",
+        "note": "Ada ve iz kurgusaldır. Dosyaları alıştırma için kullan. GPS konumunun örnek haritanın dışında kalması normaldir.",
+        "answers": "Referans koordinatlarına bak",
+        "guide": "İçe aktarma adımlarını gör",
+        "download": "MapNero Free’yi indir",
+        "start_file": "ONCE-OKU.txt",
+        "unzip": "ZIP dosyasını çıkar ve PDF alıştırma föyünü aç. İsteğe bağlı GPX izi A, B ve C noktalarından geçer.",
+    },
 }
 INK = colors.HexColor("#132333")
 MUTED = colors.HexColor("#3C5263")
@@ -103,22 +124,29 @@ def frame(canvas, document):
 
 
 def make_worksheet(locale, text, filename):
+    styles = STYLE
+    if locale == "tr":
+        pdfmetrics.registerFont(TTFont("Vera", "Vera.ttf"))
+        pdfmetrics.registerFont(TTFont("Vera-Bold", "VeraBd.ttf"))
+        styles = {name: copy(style) for name, style in STYLE.items()}
+        for style in styles.values():
+            style.fontName = "Vera-Bold" if style.fontName == "Helvetica-Bold" else "Vera"
     root = f"{SITE}/geopdf-maps-{locale}.html"
     document = SimpleDocTemplate(
         str(DOWNLOADS / filename), pagesize=A4, topMargin=101, bottomMargin=48,
         leftMargin=48, rightMargin=48, title=text["title"], author="The Nero Labs", invariant=True,
     )
-    content = [Paragraph(escape(text["title"]), STYLE["title"]), Paragraph(escape(text["intro"]), STYLE["body"])]
+    content = [Paragraph(escape(text["title"]), styles["title"]), Paragraph(escape(text["intro"]), styles["body"])]
     files = " &nbsp; | &nbsp; ".join(link(label, f"{SITE}/downloads/{name}") for label, name in zip(text["files"], FILES[:2]))
-    content.extend((Paragraph(files, STYLE["small"]), Spacer(1, 10)))
+    content.extend((Paragraph(files, styles["small"]), Spacer(1, 10)))
     for index, (title, paragraph) in enumerate(text["steps"], 1):
-        content.extend((Paragraph(f"{index}. {escape(title)}", STYLE["step"]), Paragraph(escape(paragraph), STYLE["body"])))
+        content.extend((Paragraph(f"{index}. {escape(title)}", styles["step"]), Paragraph(escape(paragraph), styles["body"])))
     columns = [88, (document.width - 88) / 2, (document.width - 88) / 2]
     table = Table([text["columns"], ("A", "", ""), ("C", "", "")], colWidths=columns, rowHeights=(28, 31, 31), hAlign="LEFT")
     table.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (-1, 0), PAPER),
         ("TEXTCOLOR", (0, 0), (-1, -1), INK),
-        ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
+        ("FONTNAME", (0, 0), (-1, 0), styles["step"].fontName),
         ("LEFTPADDING", (0, 0), (-1, -1), 11),
         ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
         ("GRID", (0, 0), (-1, -1), 0.6, LINE),
@@ -131,9 +159,9 @@ def make_worksheet(locale, text, filename):
         link(text["download"], f"{SITE}/start-{locale}.html#download"),
     ))
     content.extend((
-        Spacer(1, 5), table, Spacer(1, 16), Paragraph(escape(text["reflection"]), STYLE["step"]),
-        reflection, Spacer(1, 16), Paragraph(escape(text["note"]), STYLE["small"]),
-        Paragraph(references, STYLE["small"]),
+        Spacer(1, 5), table, Spacer(1, 16), Paragraph(escape(text["reflection"]), styles["step"]),
+        reflection, Spacer(1, 16), Paragraph(escape(text["note"]), styles["small"]),
+        Paragraph(references, styles["small"]),
     ))
     document.build(content, onFirstPage=frame)
 
