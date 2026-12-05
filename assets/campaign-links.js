@@ -45,6 +45,7 @@
     "/geopdf-maps-tr.html",
     "/geopdf-maps-ar.html",
     "/start-es.html",
+    "/press.html",
     "/file-geodatabase.html",
     "/file-geodatabase-tr.html",
     "/file-geodatabase-es.html",
