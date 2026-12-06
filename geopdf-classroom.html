@@ -9,6 +9,16 @@
   <link rel="icon" href="image.png?v=20261120" type="image/png">
   <link rel="stylesheet" href="assets/geopdf-landing.css?v=20261110-phone-qr">
   <link rel="stylesheet" href="assets/brand-theme.css?v=20261120">
+  <style>
+    @media (max-width: 420px) {
+      .classroom-downloads table { table-layout: fixed; }
+      .classroom-downloads th, .classroom-downloads td { overflow-wrap: anywhere; white-space: normal; }
+      .classroom-downloads th:nth-child(1) { width: 32%; }
+      .classroom-downloads th:nth-child(2) { width: 14%; }
+      .classroom-downloads th:nth-child(3) { width: 22%; }
+      .classroom-downloads th:nth-child(4) { width: 32%; }
+    }
+  </style>
 </head>
 <body class="mn-site mn-landing">
   <a href="#main" class="skip">Skip to content</a>
@@ -21,7 +31,7 @@
       <h1 id="classroom-title">A free GeoPDF exercise for your class</h1>
       <p class="lead">Give learners two PDFs of the same fictional island. Import the GeoPDF, compare three known reference points and reopen it in airplane mode. Then open the plain PDF and compare what happens.</p>
       <p>Choose a language for the instructions. Each ZIP contains both maps, an optional GPX track and printable quick starts for iPhone and Android. The labels on the practice map are in English.</p>
-      <div class="reference-points">
+      <div class="reference-points classroom-downloads">
         <table>
           <caption>GeoPDF practice files by language</caption>
           <thead><tr><th scope="col">Language</th><th scope="col">Pack</th><th scope="col">Guide</th><th scope="col">Print sheets</th></tr></thead>
