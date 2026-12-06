@@ -19,6 +19,7 @@
     practice_hook_c: 'youtube',
     pt_geopdf_x: 'x',
     danau_toba_x: 'x',
+    danau_toba_qgis_id: 'mapnero_website',
     bogota_geotiff_x: 'x',
     desktop_qr: 'qr',
     github_readme: 'github',
