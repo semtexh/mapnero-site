@@ -305,3 +305,11 @@ test('source survives the interactive demo and its practice guide', () => {
   assert.equal(new URL(rewriteHref(apple, practice.href)).searchParams.get('ct'), campaign);
   assert.equal(new URL(rewriteHref(play, practice.href)).searchParams.get('utm_campaign'), campaign);
 });
+
+test('GeoPDF classroom traffic reaches both store buttons from the download page', () => {
+  const source = 'https://www.mapnero.com/geopdf-classroom.html?mn_campaign=geopdf_classroom';
+  const start = rewriteHref('start.html#download', source);
+  assert.equal(new URL(start).hash, '#download');
+  assert.equal(new URL(rewriteHref(apple, start)).searchParams.get('ct'), 'geopdf_classroom');
+  assert.equal(new URL(rewriteHref(play, start)).searchParams.get('utm_campaign'), 'geopdf_classroom');
+});

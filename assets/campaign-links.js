@@ -22,6 +22,7 @@
     desktop_qr: 'qr',
     github_readme: 'github',
     first_map_pdf: 'mapnero_website',
+    geopdf_classroom: 'mapnero_website',
     website_demo_practice: 'mapnero_website',
     avenza_alternative: 'mapnero_website',
     avenza_alternative_tr: 'mapnero_website',
