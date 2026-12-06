@@ -21,6 +21,7 @@
     bogota_geotiff_x: 'x',
     desktop_qr: 'qr',
     github_readme: 'github',
+    first_map_pdf: 'mapnero_website',
     website_demo_practice: 'mapnero_website',
     best_free_geopdf_apps: 'mapnero_website',
     best_free_geopdf_apps_pt_br: 'mapnero_website',

@@ -37,7 +37,7 @@ endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.mapnero.com/start-id.html#download)
+/S /URI /Type /Action /URI (https://www.mapnero.com/start-id.html?mn_campaign=first_map_pdf#download)
 >> /Border [ 0 0 0 ] /Rect [ 32 60 279 92 ] /Subtype /Link /Type /Annot
 >>
 endobj
@@ -353,7 +353,7 @@ endobj
 endobj
 18 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261206125253+03'00') /Creator (anonymous) /Keywords () /ModDate (D:20261206125253+03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (anonymous) /CreationDate (D:20261206130230+03'00') /Creator (anonymous) /Keywords () /ModDate (D:20261206130230+03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (unspecified) /Title (MapNero \267 Panduan cepat untuk iPhone) /Trapped /False
 >>
 endobj
@@ -378,24 +378,24 @@ xref
 0000076043 00000 n 
 0000125832 00000 n 
 0000132719 00000 n 
-0000132894 00000 n 
-0000133080 00000 n 
-0000133468 00000 n 
-0000134216 00000 n 
-0000161782 00000 n 
-0000162040 00000 n 
-0000163212 00000 n 
-0000163956 00000 n 
-0000194021 00000 n 
-0000194267 00000 n 
-0000195397 00000 n 
-0000195467 00000 n 
-0000195760 00000 n 
-0000195820 00000 n 
+0000132920 00000 n 
+0000133106 00000 n 
+0000133494 00000 n 
+0000134242 00000 n 
+0000161808 00000 n 
+0000162066 00000 n 
+0000163238 00000 n 
+0000163982 00000 n 
+0000194047 00000 n 
+0000194293 00000 n 
+0000195423 00000 n 
+0000195493 00000 n 
+0000195786 00000 n 
+0000195846 00000 n 
 trailer
 <<
 /ID 
-[<7535da69cfc1ee437f749e7cb37e2145><7535da69cfc1ee437f749e7cb37e2145>]
+[<9ca8e97a25e9cee32b7c0eb1cea88c0d><9ca8e97a25e9cee32b7c0eb1cea88c0d>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 18 0 R
@@ -403,5 +403,5 @@ trailer
 /Size 21
 >>
 startxref
-197486
+197512
 %%EOF

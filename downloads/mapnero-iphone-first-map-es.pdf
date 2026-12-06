@@ -37,7 +37,7 @@ endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.mapnero.com/start-es.html#download)
+/S /URI /Type /Action /URI (https://www.mapnero.com/start-es.html?mn_campaign=first_map_pdf#download)
 >> /Border [ 0 0 0 ] /Rect [ 32 60 279 92 ] /Subtype /Link /Type /Annot
 >>
 endobj
@@ -360,7 +360,7 @@ endobj
 endobj
 18 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261206125253+03'00') /Creator (anonymous) /Keywords () /ModDate (D:20261206125253+03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (anonymous) /CreationDate (D:20261206130230+03'00') /Creator (anonymous) /Keywords () /ModDate (D:20261206130230+03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (unspecified) /Title (MapNero \267 Gu\355a r\341pida para iPhone) /Trapped /False
 >>
 endobj
@@ -385,24 +385,24 @@ xref
 0000076043 00000 n 
 0000125832 00000 n 
 0000132719 00000 n 
-0000132894 00000 n 
-0000133080 00000 n 
-0000133468 00000 n 
-0000134228 00000 n 
-0000162044 00000 n 
-0000162302 00000 n 
-0000163488 00000 n 
-0000164242 00000 n 
-0000194485 00000 n 
-0000194731 00000 n 
-0000195871 00000 n 
-0000195941 00000 n 
-0000196237 00000 n 
-0000196297 00000 n 
+0000132920 00000 n 
+0000133106 00000 n 
+0000133494 00000 n 
+0000134254 00000 n 
+0000162070 00000 n 
+0000162328 00000 n 
+0000163514 00000 n 
+0000164268 00000 n 
+0000194511 00000 n 
+0000194757 00000 n 
+0000195897 00000 n 
+0000195967 00000 n 
+0000196263 00000 n 
+0000196323 00000 n 
 trailer
 <<
 /ID 
-[<3fed5cefeaa72d1e877fd8d9aeffb289><3fed5cefeaa72d1e877fd8d9aeffb289>]
+[<9c30712f653119e463de9c06d150b97f><9c30712f653119e463de9c06d150b97f>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 18 0 R
@@ -410,5 +410,5 @@ trailer
 /Size 21
 >>
 startxref
-198024
+198050
 %%EOF
