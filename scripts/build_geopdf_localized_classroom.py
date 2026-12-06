@@ -186,6 +186,7 @@ def make_worksheet(locale, text, filename):
 
 # Include only device sheets available in the language of the practice pack.
 QUICK_STARTS = {
+    "fr": ("iphone", "android"),
     "tr": ("iphone", "android"),
     "es": ("iphone", "android"),
     "id": ("iphone", "android"),
