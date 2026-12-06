@@ -9,6 +9,7 @@
     linkedin_profile: 'linkedin',
     linkedin_egirdir_tr: 'linkedin',
     saashub_profile: 'saashub',
+    product_hunt_launch: 'product_hunt',
     facebook_profile: 'facebook',
     reddit_profile: 'reddit',
     yt_practice_20261105: 'youtube',
