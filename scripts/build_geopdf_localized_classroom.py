@@ -20,6 +20,24 @@ FILES = (
     "mapnero-practice-track.gpx",
 )
 COPY = {
+    "fr": {
+        "title": "Exercice GeoPDF en classe",
+        "intro": "Comparez deux PDF de la même carte fictive. Relevez les coordonnées de deux points, puis rouvrez la carte sans connexion.",
+        "files": ("Télécharger le GeoPDF", "Télécharger le PDF simple"),
+        "steps": (
+            ("Comparez les deux PDF", "Ouvrez les fichiers dans un lecteur PDF. Repérez le quadrillage sur chaque carte. Le quadrillage suffit-il à reconnaître le PDF qui contient le géoréférencement ?"),
+            ("Importez le GeoPDF et vérifiez deux points", "Ouvrez le GeoPDF dans MapNero Free sur iPhone, iPad ou Android. Notez la latitude et la longitude des points A et C en degrés décimaux (WGS 84)."),
+            ("Rouvrez la carte sans connexion", "Activez le mode avion et coupez le Wi-Fi. Fermez la carte, rouvrez-la depuis la bibliothèque, puis vérifiez les mêmes points."),
+        ),
+        "columns": ("Point", "Latitude (°N)", "Longitude (°E)"),
+        "reflection": "Quels détails sont encore visibles sans connexion ?",
+        "note": "La carte et le tracé sont fictifs. Votre position GPS peut se trouver hors de la carte. Les repères de la carte sont en anglais.",
+        "answers": "Voir les coordonnées de référence",
+        "guide": "Voir les étapes d’importation",
+        "download": "Télécharger MapNero Free",
+        "start_file": "LISEZ-MOI.txt",
+        "unzip": "Décompressez le ZIP et ouvrez la fiche PDF. Le tracé GPX facultatif relie les points A, B et C.",
+    },
     "es": {
         "title": "Práctica de GeoPDF en clase",
         "intro": "Compara dos PDF del mismo mapa ficticio. Localiza dos puntos y comprueba si puedes volver a abrir el mapa sin internet.",
