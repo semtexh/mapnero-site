@@ -24,15 +24,15 @@ MapNero is free to download on iPhone, iPad, Android and Mac. Use a small exampl
 
 ## GeoPDF classroom exercise
 
-Use two PDFs of the same fictional map to see which one contains a geographic reference. Import the GeoPDF in MapNero Free, check the reference coordinates, then reopen the map offline. Each ZIP includes a printable worksheet and an optional GPX track. For a desktop class, [compare both files with GDAL](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#desktop-geopdf-check).
+Use two PDFs of the same fictional map to see which one contains a geographic reference. Import the GeoPDF in MapNero Free, check the reference coordinates, then reopen the map offline. Each ZIP includes a printable worksheet and an optional GPX track. Where listed, the ZIP also includes a one-page device guide with QR codes for the practice map and app download. For a desktop class, [compare both files with GDAL](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#desktop-geopdf-check).
 
-| Language | Download | Import steps and reference coordinates |
-| --- | --- | --- |
-| English | [Practice pack (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack.zip) | [Classroom guide](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#classroom-exercise) |
-| Français | [Dossier d’exercice (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-fr.zip) | [Exercice et coordonnées](https://www.mapnero.com/geopdf-maps-fr.html?mn_campaign=github_readme#classroom-exercise) |
-| Español | [Paquete de práctica (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-es.zip) | [Guía para clase](https://www.mapnero.com/geopdf-maps-es.html?mn_campaign=github_readme#classroom-exercise) |
-| Português (Brasil) | [Pacote de atividades (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-pt-br.zip) | [Atividade para sala de aula](https://www.mapnero.com/geopdf-maps-pt-br.html?mn_campaign=github_readme#classroom-exercise) |
-| Bahasa Indonesia | [Paket latihan (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-id.zip) | [Panduan untuk kelas](https://www.mapnero.com/geopdf-maps-id.html?mn_campaign=github_readme#classroom-exercise) |
-| Türkçe | [Alıştırma paketi (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-tr.zip) | [Sınıf alıştırması](https://www.mapnero.com/geopdf-maps-tr.html?mn_campaign=github_readme#classroom-exercise) |
+| Language | Download | Import steps and reference coordinates | Printable quick starts (PDF) |
+| --- | --- | --- | --- |
+| English | [Practice pack (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack.zip) | [Classroom guide](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#classroom-exercise) | [iPhone](https://www.mapnero.com/downloads/mapnero-iphone-first-map-en.pdf) · [Android](https://www.mapnero.com/downloads/mapnero-android-first-map-en.pdf) |
+| Français | [Dossier d’exercice (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-fr.zip) | [Exercice et coordonnées](https://www.mapnero.com/geopdf-maps-fr.html?mn_campaign=github_readme#classroom-exercise) | — |
+| Español | [Paquete de práctica (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-es.zip) | [Guía para clase](https://www.mapnero.com/geopdf-maps-es.html?mn_campaign=github_readme#classroom-exercise) | [iPhone](https://www.mapnero.com/downloads/mapnero-iphone-first-map-es.pdf) |
+| Português (Brasil) | [Pacote de atividades (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-pt-br.zip) | [Atividade para sala de aula](https://www.mapnero.com/geopdf-maps-pt-br.html?mn_campaign=github_readme#classroom-exercise) | [iPhone](https://www.mapnero.com/downloads/mapnero-iphone-first-map-pt-br.pdf) · [Android](https://www.mapnero.com/downloads/mapnero-android-first-map-pt-br.pdf) |
+| Bahasa Indonesia | [Paket latihan (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-id.zip) | [Panduan untuk kelas](https://www.mapnero.com/geopdf-maps-id.html?mn_campaign=github_readme#classroom-exercise) | [iPhone](https://www.mapnero.com/downloads/mapnero-iphone-first-map-id.pdf) · [Android](https://www.mapnero.com/downloads/mapnero-android-first-map-id.pdf) |
+| Türkçe | [Alıştırma paketi (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-tr.zip) | [Sınıf alıştırması](https://www.mapnero.com/geopdf-maps-tr.html?mn_campaign=github_readme#classroom-exercise) | [iPhone](https://www.mapnero.com/downloads/mapnero-iphone-first-map-tr.pdf) |
 
 This repository hosts the MapNero public website, guides, and community feature spotlights. Explore the guides for current feature availability and platform or plan requirements.
