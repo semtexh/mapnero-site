@@ -29,6 +29,8 @@
   });
   const routes = new Set([
     "/best-free-offline-geopdf-apps.html",
+    "/ucretsiz-geopdf-uygulamalari.html",
+    "/qgis-mobile-fieldwork-tr.html",
     "/measure-map-distance-es.html",
     "/apps-geopdf-gratis-pt-br.html",
     "/apps-geopdf-gratis-es.html",
