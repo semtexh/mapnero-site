@@ -46,6 +46,8 @@
   });
   const routes = new Set([
     "/slope-angle.html",
+    "/slope-angle-tr.html",
+    "/slope-angle-id.html",
     "/best-free-offline-geopdf-apps.html",
     "/ucretsiz-geopdf-uygulamalari.html",
     "/qgis-mobile-fieldwork-tr.html",
