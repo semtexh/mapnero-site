@@ -28,6 +28,7 @@ Use two PDFs of the same fictional map to see which one contains a geographic re
 | Language | Download | Import steps and reference coordinates |
 | --- | --- | --- |
 | English | [Practice pack (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack.zip) | [Classroom guide](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#classroom-exercise) |
+| Français | [GeoPDF](https://www.mapnero.com/downloads/mapnero-practice-map.pdf) · [PDF simple](https://www.mapnero.com/downloads/mapnero-practice-map-plain.pdf) | [Exercice et coordonnées](https://www.mapnero.com/geopdf-maps-fr.html?mn_campaign=github_readme#classroom-exercise) |
 | Español | [Paquete de práctica (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-es.zip) | [Guía para clase](https://www.mapnero.com/geopdf-maps-es.html?mn_campaign=github_readme#classroom-exercise) |
 | Português (Brasil) | [Pacote de atividades (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-pt-br.zip) | [Atividade para sala de aula](https://www.mapnero.com/geopdf-maps-pt-br.html?mn_campaign=github_readme#classroom-exercise) |
 | Bahasa Indonesia | [Paket latihan (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-id.zip) | [Panduan untuk kelas](https://www.mapnero.com/geopdf-maps-id.html?mn_campaign=github_readme#classroom-exercise) |
