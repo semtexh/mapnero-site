@@ -62,6 +62,8 @@
     "/start-ur.html",
     "/start-ja.html",
     "/start-ko.html",
+    "/start-pl.html",
+    "/start-el.html",
     "/geopdf-maps-de.html",
     "/geopdf-maps-tr.html",
     "/geopdf-maps-ar.html",
