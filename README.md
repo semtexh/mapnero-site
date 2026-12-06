@@ -21,6 +21,7 @@ MapNero is free to download on iPhone, iPad, Android and Mac. Use a small exampl
 - [Danau Toba: contoh GeoPDF dan GeoTIFF dengan panduan Bahasa Indonesia](https://www.mapnero.com/geopdf-maps-id.html?mn_campaign=github_readme#danau-toba)
 - [Bogotá: ejemplo GeoTIFF de Sentinel-2 con guía en español](https://www.mapnero.com/geotiff-maps-es.html?mn_campaign=github_readme#bogota-geotiff)
 - [Rio de Janeiro: ortofoto GeoTIFF do IBGE e guia em português](https://www.mapnero.com/geotiff-maps-pt-br.html?mn_campaign=github_readme#baixar-geotiff)
+- [Lyon : orthophoto GeoTIFF de l’IGN et guide en français](https://www.mapnero.com/geopdf-maps-fr.html?mn_campaign=github_readme#lyon-geotiff)
 
 ## GeoPDF classroom exercise
 
