@@ -184,18 +184,31 @@ def make_worksheet(locale, text, filename):
     document.build(content, onFirstPage=frame)
 
 
+# Include only device sheets available in the language of the practice pack.
+QUICK_STARTS = {
+    "tr": ("iphone",),
+    "es": ("iphone",),
+    "id": ("iphone", "android"),
+    "pt-br": ("iphone", "android"),
+}
+
+
 def build():
     rl_config.useA85 = 0
     for locale, text in COPY.items():
         worksheet = f"mapnero-geopdf-classroom-handout-{locale}.pdf"
         make_worksheet(locale, text, worksheet)
+        quick_starts = tuple(
+            f"mapnero-{device}-first-map-{locale}.pdf"
+            for device in QUICK_STARTS.get(locale, ())
+        )
         instructions = "\n\n".join((
-            text["title"], text["unzip"], worksheet,
+            text["title"], text["unzip"], "\n".join((worksheet, *quick_starts)),
             f"{SITE}/geopdf-maps-{locale}.html#classroom-exercise",
             f"{SITE}/start-{locale}.html#download",
         )) + "\n"
         entries = [(text["start_file"], instructions.encode("utf-8"))]
-        entries.extend((name, (DOWNLOADS / name).read_bytes()) for name in (worksheet, *FILES))
+        entries.extend((name, (DOWNLOADS / name).read_bytes()) for name in (worksheet, *quick_starts, *FILES))
         write_pack(f"mapnero-geopdf-practice-pack-{locale}.zip", entries)
 
 

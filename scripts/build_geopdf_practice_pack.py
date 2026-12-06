@@ -6,6 +6,8 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 DOWNLOADS = Path(__file__).resolve().parent.parent / "downloads"
 FILES = (
     "mapnero-geopdf-classroom-handout.pdf",
+    "mapnero-iphone-first-map-en.pdf",
+    "mapnero-android-first-map-en.pdf",
     "mapnero-practice-map.pdf",
     "mapnero-practice-map-plain.pdf",
     "mapnero-practice-track.gpx",
@@ -16,7 +18,8 @@ INSTRUCTIONS = """MapNero GeoPDF classroom practice
 Extract this ZIP before opening the files. The practice uses a fictional island.
 
 1. Open the classroom handout and compare the GeoPDF with the plain PDF.
-2. Import mapnero-practice-map.pdf in MapNero Free for iPhone or Android.
+2. Use the included quick-start sheet for iPhone or Android to import
+   mapnero-practice-map.pdf in MapNero Free.
 3. Compare the printed reference coordinates and reopen the map offline.
 4. Use the optional GPX file to compare its path with points A, B and C.
 
