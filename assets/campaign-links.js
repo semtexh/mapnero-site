@@ -60,6 +60,7 @@
     "/start-tr.html",
     "/start-uk.html",
     "/start-ur.html",
+    "/geopdf-classroom.html",
     "/start-ja.html",
     "/start-ko.html",
     "/start-pl.html",
