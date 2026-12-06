@@ -1,0 +1,208 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:05.186
+Panduan ini memakai data
+contoh di MapNero 2.2.8.
+
+2
+00:00:05.186 --> 00:00:06.290
+Buka Settings.
+
+3
+00:00:06.290 --> 00:00:08.499
+Buka Usage Mode, lalu pilih Forestry.
+
+4
+00:00:08.499 --> 00:00:12.180
+Kembali ke pustaka,
+lalu ketuk pohon hijau.
+
+5
+00:00:15.839 --> 00:00:19.404
+Di Working layer, pilih layer
+yang berisi pin petak Anda.
+
+6
+00:00:19.404 --> 00:00:21.186
+Di sini, namanya Forestry Practice.
+
+7
+00:00:21.186 --> 00:00:24.038
+Petak adalah sebuah titik di peta.
+
+8
+00:00:24.038 --> 00:00:27.959
+Kunjungan adalah catatan pengukuran
+tersimpan yang ditautkan ke titik itu.
+
+9
+00:00:28.753 --> 00:00:31.899
+Ketuk New survey record, lalu pilih petak.
+
+10
+00:00:31.899 --> 00:00:34.651
+Formulir Forestry Plot
+Survey akan terbuka.
+
+11
+00:00:34.651 --> 00:00:38.976
+Pilih Fixed-area plot,
+lalu masukkan luas 50 m².
+
+12
+00:00:38.976 --> 00:00:40.549
+Tambahkan Species tally.
+
+13
+00:00:40.549 --> 00:00:43.331
+Isi Source total stems
+dengan 6, lalu masukkan
+
+14
+00:00:43.331 --> 00:00:46.053
+kode layer yang diamati
+dan kode jenis pohon.
+
+15
+00:00:49.143 --> 00:00:54.260
+Pilih metode Fixed-area plot,
+lalu isi Total stems dengan 6.
+
+16
+00:00:54.260 --> 00:01:00.952
+Hasilnya 1.200 batang/ha:
+6 kali 10.000, dibagi 50.
+
+17
+00:01:00.952 --> 00:01:03.707
+Biarkan pengukuran yang
+tidak dilakukan kosong.
+
+18
+00:01:03.707 --> 00:01:06.463
+Isi konteks survei di Survey setup.
+
+19
+00:01:06.463 --> 00:01:11.973
+Di Details, tetapkan layer yang diamati
+ke tampilan pelaporan yang akan digunakan.
+
+20
+00:01:15.151 --> 00:01:19.972
+Ketuk Save. Buka kembali pin petak yang
+sama, lalu pilih Linked survey records.
+
+21
+00:01:19.972 --> 00:01:21.578
+Pilih kunjungan tersimpan.
+
+22
+00:01:21.578 --> 00:01:24.224
+Di Density preview,
+pilih layer yang diamati,
+
+23
+00:01:24.224 --> 00:01:26.399
+tampilan pelaporan, dan kolom jumlah.
+
+24
+00:01:26.399 --> 00:01:28.800
+Jalankan Density preview. Periksa jumlah
+
+25
+00:01:28.800 --> 00:01:31.621
+batang, luas petak, dan
+kerapatan bersama-sama.
+
+26
+00:01:36.438 --> 00:01:38.953
+Untuk kunjungan prisma
+terpisah, pilih Prism.
+
+27
+00:01:38.953 --> 00:01:45.419
+Masukkan faktor luas bidang dasar, BAF,
+sebesar 4 dan Prism IN count sebanyak 7.
+
+28
+00:01:45.419 --> 00:01:48.292
+Hasilnya 28 m²/ha.
+
+29
+00:01:48.292 --> 00:01:51.166
+Kerapatan petak luas tetap
+dinyatakan dalam batang per hektare.
+
+30
+00:01:51.166 --> 00:01:54.758
+Luas bidang dasar prisma dinyatakan
+dalam meter persegi per hektare.
+
+31
+00:01:57.861 --> 00:02:01.475
+Kembali ke menu pohon hijau,
+lalu buka Calculations.
+
+32
+00:02:01.475 --> 00:02:05.892
+Pilih Stem totals, pilih petak,
+lalu buka Plot survey summary.
+
+33
+00:02:05.892 --> 00:02:09.105
+Pilih kunjungan tersimpan dan
+tampilan pelaporan yang dimaksud.
+
+34
+00:02:09.105 --> 00:02:12.452
+Jalankan Calculate summary.
+Satu petak dalam contoh
+
+35
+00:02:12.452 --> 00:02:15.931
+ini hanya memberi rata-rata,
+bukan batas kepercayaan.
+
+36
+00:02:18.543 --> 00:02:22.702
+Untuk menyimpan laporan, buka
+Reports dari menu pohon hijau.
+
+37
+00:02:22.702 --> 00:02:25.727
+Pilih petak, lalu buka
+Plot survey summary.
+
+38
+00:02:25.727 --> 00:02:29.130
+Pilih kunjungan tersimpan, tampilan
+pelaporan, dan metode ringkasan.
+
+39
+00:02:29.130 --> 00:02:34.423
+Periksa ringkasan. Pilih HTML report,
+lalu ketuk Save report in MapNero.
+
+40
+00:02:36.987 --> 00:02:41.409
+Nanti, kembali ke Reports dan buka Saved
+reports untuk layer kerja yang sama.
+
+41
+00:02:41.409 --> 00:02:44.131
+Temukan salinan tersimpan,
+lalu ketuk Open report.
+
+42
+00:02:44.131 --> 00:02:46.172
+Laporan merekam keadaan saat dibuat.
+
+43
+00:02:46.172 --> 00:02:48.962
+Jika pengukuran diperbaiki atau kunjungan
+
+44
+00:02:48.962 --> 00:02:52.637
+ditambahkan, buat laporan
+baru dan periksa salinannya.

@@ -1,0 +1,210 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:05.186
+Este guia usa dados de
+exemplo no MapNero 2.2.8.
+
+2
+00:00:05.186 --> 00:00:06.290
+Abra Settings.
+
+3
+00:00:06.290 --> 00:00:08.499
+Em Usage Mode, escolha Forestry.
+
+4
+00:00:08.499 --> 00:00:12.180
+Volte à biblioteca e
+toque na árvore verde.
+
+5
+00:00:15.839 --> 00:00:19.404
+Em Working layer, escolha a
+camada com os pontos das parcelas.
+
+6
+00:00:19.404 --> 00:00:21.186
+Aqui, é Forestry Practice.
+
+7
+00:00:21.186 --> 00:00:24.038
+Uma parcela é um ponto no mapa.
+
+8
+00:00:24.038 --> 00:00:27.959
+Uma visita é um registro de medição
+salvo e vinculado a esse ponto.
+
+9
+00:00:28.753 --> 00:00:31.899
+Toque em New survey record
+e escolha a parcela.
+
+10
+00:00:31.899 --> 00:00:34.651
+Abre-se o formulário Forestry Plot Survey.
+
+11
+00:00:34.651 --> 00:00:38.976
+Escolha Fixed-area plot e
+informe uma área de 50 m².
+
+12
+00:00:38.976 --> 00:00:40.549
+Adicione Species tally.
+
+13
+00:00:40.549 --> 00:00:43.477
+Em Source total stems,
+informe 6. Depois, preencha
+
+14
+00:00:43.477 --> 00:00:46.053
+os códigos da camada
+observada e da espécie.
+
+15
+00:00:49.143 --> 00:00:51.326
+No método de amostragem, escolha
+
+16
+00:00:51.326 --> 00:00:54.260
+Fixed-area plot e
+informe 6 em Total stems.
+
+17
+00:00:54.260 --> 00:01:00.952
+O resultado é 1.200 fustes/ha:
+6 vezes 10.000, dividido por 50.
+
+18
+00:01:00.952 --> 00:01:03.707
+Não preencha medições que não fez.
+
+19
+00:01:03.707 --> 00:01:06.463
+Em Survey setup, informe o
+contexto do levantamento.
+
+20
+00:01:06.463 --> 00:01:11.973
+Em Details, associe a camada observada
+à visão que será usada no relatório.
+
+21
+00:01:15.151 --> 00:01:19.972
+Toque em Save. Reabra o mesmo ponto
+e escolha Linked survey records.
+
+22
+00:01:19.972 --> 00:01:21.578
+Escolha a visita salva.
+
+23
+00:01:21.578 --> 00:01:24.146
+Em Density preview,
+selecione a camada observada,
+
+24
+00:01:24.146 --> 00:01:26.399
+a visão do relatório
+e o campo de contagem.
+
+25
+00:01:26.399 --> 00:01:31.621
+Execute Density preview. Confira juntos a
+contagem, a área da parcela e a densidade.
+
+26
+00:01:36.438 --> 00:01:38.953
+Para outra visita com
+prisma, escolha Prism.
+
+27
+00:01:38.953 --> 00:01:45.419
+Informe 4 como fator de área
+basal, BAF, e 7 em Prism IN count.
+
+28
+00:01:45.419 --> 00:01:48.292
+O resultado é 28 m²/ha.
+
+29
+00:01:48.292 --> 00:01:51.166
+A densidade de área fixa é
+expressa em fustes por hectare.
+
+30
+00:01:51.166 --> 00:01:54.758
+A área basal por prisma é expressa
+em metros quadrados por hectare.
+
+31
+00:01:57.861 --> 00:02:01.475
+Volte ao menu da árvore
+verde e abra Calculations.
+
+32
+00:02:01.475 --> 00:02:05.892
+Escolha Stem totals, selecione a
+parcela e abra Plot survey summary.
+
+33
+00:02:05.892 --> 00:02:09.105
+Escolha a visita salva e a
+visão do relatório desejadas.
+
+34
+00:02:09.105 --> 00:02:12.746
+Execute Calculate summary.
+Com uma parcela, este exemplo
+
+35
+00:02:12.746 --> 00:02:15.931
+fornece apenas a média,
+sem limites de confiança.
+
+36
+00:02:18.543 --> 00:02:22.702
+Para guardar um relatório, abra
+Reports no menu da árvore verde.
+
+37
+00:02:22.702 --> 00:02:25.727
+Selecione a parcela e
+abra Plot survey summary.
+
+38
+00:02:25.727 --> 00:02:29.130
+Escolha a visita salva, a visão
+do relatório e o método de resumo.
+
+39
+00:02:29.130 --> 00:02:34.423
+Confira o resumo. Escolha HTML report
+e toque em Save report in MapNero.
+
+40
+00:02:36.987 --> 00:02:41.409
+Depois, volte a Reports e abra Saved
+reports para a mesma camada de trabalho.
+
+41
+00:02:41.409 --> 00:02:44.131
+Encontre a cópia salva
+e toque em Open report.
+
+42
+00:02:44.131 --> 00:02:46.172
+O relatório registra aquele momento.
+
+43
+00:02:46.172 --> 00:02:49.539
+Se corrigir uma medição
+ou adicionar outra visita,
+
+44
+00:02:49.539 --> 00:02:52.637
+gere um novo relatório
+e confira a nova cópia.
