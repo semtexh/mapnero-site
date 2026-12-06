@@ -9,6 +9,18 @@ test('untagged or unrecognized traffic keeps the original links exactly', () => 
     for (const link of [apple, play, 'guides.html?lang=fr#apple/import-map']) assert.equal(rewriteHref(link,p),link);
   }
 });
+test('ChatGPT web attribution reaches both stores and preserves explicit campaigns', () => {
+  const entry = 'https://www.mapnero.com/geopdf-maps.html?utm_source=chatgpt.com';
+  const start = rewriteHref('start-id.html#download', entry);
+  assert.equal(new URL(start).searchParams.get('mn_campaign'), 'chatgpt_web');
+  assert.equal(new URL(start).hash, '#download');
+  assert.equal(new URL(rewriteHref(apple, start)).searchParams.get('ct'), 'chatgpt_web');
+  const playLink = new URL(rewriteHref(play, start));
+  assert.equal(playLink.searchParams.get('utm_source'), 'chatgpt.com');
+  assert.equal(playLink.searchParams.get('utm_campaign'), 'chatgpt_web');
+  assert.equal(new URL(rewriteHref(apple, entry + '&mn_campaign=youtube_profile')).searchParams.get('ct'), 'youtube_profile');
+  assert.equal(rewriteHref(apple, entry.replace('chatgpt.com', 'chatgpt.com.example')), apple);
+});
 test('campaign crosses homepage, localized guide and store without losing language or anchor', () => {
   const guide = rewriteHref('guides.html?lang=fr#apple/import-map', page);
   const url = new URL(guide);

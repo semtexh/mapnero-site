@@ -2,6 +2,7 @@
 (function () {
   'use strict';
   const campaigns = Object.freeze({
+    chatgpt_web: 'chatgpt.com',
     youtube_profile: 'youtube',
     instagram_profile: 'instagram',
     pinterest_profile: 'pinterest',
@@ -93,7 +94,10 @@
     let page, target;
     try { page = new URL(pageUrl); target = new URL(href, page); }
     catch (_) { return href; }
-    const campaign = page.searchParams.get('mn_campaign');
+    const explicitCampaign = page.searchParams.get('mn_campaign');
+    const campaign = explicitCampaign === null && page.searchParams.get('utm_source') === 'chatgpt.com'
+      ? 'chatgpt_web'
+      : explicitCampaign;
     if (!Object.prototype.hasOwnProperty.call(campaigns, campaign) ||
         page.origin !== 'https://www.mapnero.com' ||
         !routes.has(page.pathname) || !['https:', 'http:'].includes(target.protocol)) return href;
