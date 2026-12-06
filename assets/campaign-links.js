@@ -28,6 +28,7 @@
     first_map_pdf: 'mapnero_website',
     create_pdf_guide: 'mapnero_website',
     geopdf_classroom: 'mapnero_website',
+    slope_angle_guide: 'mapnero_website',
     website_demo_practice: 'mapnero_website',
     avenza_alternative: 'mapnero_website',
     avenza_alternative_tr: 'mapnero_website',
@@ -44,6 +45,7 @@
     forestry_guide: 'mapnero_website'
   });
   const routes = new Set([
+    "/slope-angle.html",
     "/best-free-offline-geopdf-apps.html",
     "/ucretsiz-geopdf-uygulamalari.html",
     "/qgis-mobile-fieldwork-tr.html",
