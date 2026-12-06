@@ -8,7 +8,7 @@ const vm = require('node:vm');
 const root = path.resolve(__dirname, '..');
 
 function loadGuides() {
-  const context = { window: {} };
+  const context = { window: {}, document: { querySelector: () => null, getElementById: () => null } };
   context.window.window = context.window;
   vm.createContext(context);
   const html = fs.readFileSync(path.join(root, 'guides.html'), 'utf8');
