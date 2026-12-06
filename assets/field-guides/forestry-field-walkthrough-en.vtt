@@ -1,0 +1,225 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:05.186
+This walkthrough uses sample data in MapNero
+2.2.8.
+
+2
+00:00:05.186 --> 00:00:06.290
+Start in Settings.
+
+3
+00:00:06.290 --> 00:00:08.499
+Open Usage Mode and choose Forestry.
+
+4
+00:00:08.499 --> 00:00:12.180
+Return to the library and tap the green tree
+button.
+
+5
+00:00:15.839 --> 00:00:19.404
+Under Working layer, choose the layer
+containing your plot pins.
+
+6
+00:00:19.404 --> 00:00:21.186
+Here, that is Forestry Practice.
+
+7
+00:00:21.186 --> 00:00:24.038
+A plot is a point on the map.
+
+8
+00:00:24.038 --> 00:00:26.177
+A visit is a saved measurement
+
+9
+00:00:26.177 --> 00:00:27.959
+record linked to that point.
+
+10
+00:00:28.753 --> 00:00:31.899
+Tap New survey record and choose your plot.
+
+11
+00:00:31.899 --> 00:00:34.651
+The built-in Forestry Plot Survey form opens.
+
+12
+00:00:34.651 --> 00:00:38.976
+For this example, select Fixed-area plot and
+enter 50 square metres.
+
+13
+00:00:38.976 --> 00:00:40.549
+Add a Species tally.
+
+14
+00:00:40.549 --> 00:00:43.301
+Enter six under Source total stems, then
+
+15
+00:00:43.301 --> 00:00:46.053
+enter the observed layer and species codes.
+
+16
+00:00:49.143 --> 00:00:51.899
+Set the tally's sampling method to Fixed-area
+
+17
+00:00:51.899 --> 00:00:54.260
+plot and enter six Total stems.
+
+18
+00:00:54.260 --> 00:00:58.590
+The result is 1,200 stems per hectare: six
+
+19
+00:00:58.590 --> 00:01:00.952
+times ten thousand, divided by fifty.
+
+20
+00:01:00.952 --> 00:01:03.707
+Leave measurements you did not take unrecorded.
+
+21
+00:01:03.707 --> 00:01:06.463
+Under Survey setup, enter your survey context.
+
+22
+00:01:06.463 --> 00:01:09.218
+In Details, assign the observed layer to
+
+23
+00:01:09.218 --> 00:01:11.973
+the reporting view you intend to use.
+
+24
+00:01:15.151 --> 00:01:19.972
+Tap Save. Reopen the same plot pin and choose
+Linked survey records.
+
+25
+00:01:19.972 --> 00:01:21.578
+Select the saved visit.
+
+26
+00:01:21.578 --> 00:01:23.989
+In Density preview, choose the observed
+
+27
+00:01:23.989 --> 00:01:26.399
+layer, reporting view and count field.
+
+28
+00:01:26.399 --> 00:01:29.211
+Run Density preview, then check the stem
+
+29
+00:01:29.211 --> 00:01:31.621
+count, plot area and density together.
+
+30
+00:01:36.438 --> 00:01:38.953
+For a separate prism visit, choose Prism.
+
+31
+00:01:38.953 --> 00:01:42.545
+Enter a basal area factor, or BAF, of
+
+32
+00:01:42.545 --> 00:01:45.419
+four, and a Prism IN count of seven.
+
+33
+00:01:45.419 --> 00:01:48.292
+The result is 28 square metres per hectare.
+
+34
+00:01:48.292 --> 00:01:51.166
+Fixed-area density is measured in stems per
+hectare.
+
+35
+00:01:51.166 --> 00:01:54.758
+Prism basal area is measured in square metres
+per hectare.
+
+36
+00:01:57.861 --> 00:02:01.475
+Return to the green tree menu and open
+Calculations.
+
+37
+00:02:01.475 --> 00:02:03.884
+Choose Stem totals, select the plot,
+
+38
+00:02:03.884 --> 00:02:05.892
+then open Plot survey summary.
+
+39
+00:02:05.892 --> 00:02:09.105
+Choose the intended saved visit and reporting
+view.
+
+40
+00:02:09.105 --> 00:02:13.120
+Calculate summary. With one plot, this example
+has a mean
+
+41
+00:02:13.120 --> 00:02:15.931
+only; it does not establish confidence limits.
+
+42
+00:02:18.543 --> 00:02:20.812
+To keep a report, open Reports
+
+43
+00:02:20.812 --> 00:02:22.702
+from the green tree menu.
+
+44
+00:02:22.702 --> 00:02:25.727
+Select your plot and open Plot survey summary.
+
+45
+00:02:25.727 --> 00:02:29.130
+Choose the saved visit, reporting view and
+summary method.
+
+46
+00:02:29.130 --> 00:02:31.777
+Check the summary before choosing HTML report,
+
+47
+00:02:31.777 --> 00:02:34.423
+then tap Save report in MapNero.
+
+48
+00:02:36.987 --> 00:02:39.368
+Later, return to Reports and open Saved
+
+49
+00:02:39.368 --> 00:02:41.409
+reports for the same working layer.
+
+50
+00:02:41.409 --> 00:02:44.131
+Find the saved copy and tap Open report.
+
+51
+00:02:44.131 --> 00:02:46.172
+A saved report is a snapshot.
+
+52
+00:02:46.172 --> 00:02:49.575
+If you correct a measurement or add a later
+visit,
+
+53
+00:02:49.575 --> 00:02:52.637
+generate a new report and check the new copy.
