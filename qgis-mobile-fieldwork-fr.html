@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ouvrir une couche QGIS sur téléphone | MapNero</title>
+  <meta name="description" content="Exportez une couche QGIS en GeoJSON, ouvrez-la dans MapNero et vérifiez ses coordonnées et attributs. Téléchargez un exemple gratuit.">
+  <link rel="canonical" href="https://www.mapnero.com/qgis-mobile-fieldwork-fr.html">
+  <link rel="alternate" hreflang="en" href="https://www.mapnero.com/qgis-mobile-fieldwork.html">
+  <link rel="alternate" hreflang="es" href="https://www.mapnero.com/qgis-mobile-fieldwork-es.html">
+  <link rel="alternate" hreflang="fr" href="https://www.mapnero.com/qgis-mobile-fieldwork-fr.html">
+  <link rel="alternate" hreflang="id" href="https://www.mapnero.com/qgis-mobile-fieldwork-id.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.mapnero.com/qgis-mobile-fieldwork-pt-br.html">
+  <link rel="alternate" hreflang="tr" href="https://www.mapnero.com/qgis-mobile-fieldwork-tr.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.mapnero.com/qgis-mobile-fieldwork.html">
+  <link rel="icon" href="image.png" type="image/png">
+  <link rel="stylesheet" href="assets/geopdf-landing.css">
+  <link rel="stylesheet" href="assets/brand-theme.css?v=20261120">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Ouvrir une couche QGIS sur téléphone | MapNero">
+  <meta property="og:description" content="Essayez un fichier GeoJSON gratuit et vérifiez ses coordonnées et attributs sur votre téléphone.">
+  <meta property="og:url" content="https://www.mapnero.com/qgis-mobile-fieldwork-fr.html">
+  <meta property="og:image" content="https://www.mapnero.com/image.png">
+</head>
+<body class="mn-site mn-landing">
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="wrap nav">
+    <a class="brand" href="/" aria-label="Accueil MapNero"><img src="image.png?v=20261120" width="42" height="42" alt=""><span>Map<span class="gold">Nero</span></span></a>
+    <nav aria-label="Navigation principale"><a href="guides.html?lang=fr">Guides</a><a href="qgis-mobile-fieldwork.html" lang="en" hreflang="en">English</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div class="intro">
+        <h1>Ouvrez une couche QGIS sur votre téléphone</h1>
+        <p class="lead">Commencez par une petite couche GeoJSON. Vérifiez sa position, le nombre d’entités et les attributs dont vous aurez besoin sur le terrain.</p>
+        <div class="actions"><a class="button" href="#sample-files">Essayer le fichier GeoJSON gratuit</a><a class="button outline" href="https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&amp;ct=qgis_mobile_fieldwork_fr&amp;mt=8">App Store</a><a class="button outline" href="https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&amp;hl=fr&amp;utm_source=mapnero_website&amp;utm_campaign=qgis_mobile_fieldwork_fr">Google Play</a></div>
+      </div>
+      <figure class="phone"><img src="assets/guides/screenshots/apple/fr/mobile-export.png" width="1179" height="2556" alt="Options d’exportation dans MapNero sur iPhone"><figcaption>Menu d’exportation sur iPhone.</figcaption></figure>
+    </section>
+    <section id="sample-files" class="section" aria-labelledby="sample-title">
+      <h2 id="sample-title">Vérifiez trois points d’exercice</h2>
+      <p>Téléchargez le fichier GeoJSON en WGS 84. Il contient trois points fictifs et peut être importé avec MapNero Free. Après l’importation, comparez les noms, les coordonnées et la valeur <code>sample</code> du champ <code>status</code>.</p>
+      <div class="actions"><a class="button" href="assets/field-guides/qgis-three-points/QGIS-GeoJSON-3points.geojson" download>Télécharger le GeoJSON</a></div>
+      <div class="reference-points">
+        <table>
+          <caption>Coordonnées attendues en degrés décimaux</caption>
+          <thead><tr><th scope="col">Nom dans le fichier</th><th scope="col">Longitude</th><th scope="col">Latitude</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" lang="en">Reference A</th><td>30,000</td><td>0,000</td></tr>
+            <tr><th scope="row" lang="en">Reference B</th><td>30,001</td><td>0,001</td></tr>
+            <tr><th scope="row" lang="en">Reference Ç</th><td>30,002</td><td>0,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Vous travaillez avec des cartes PDF ? <a href="geopdf-maps-fr.html#classroom-exercise">Comparez un GeoPDF et un PDF simple dans l’exercice gratuit.</a></p>
+    </section>
+    <section id="export-geojson" class="section" aria-labelledby="export-title">
+      <h2 id="export-title">Exportez votre couche depuis QGIS</h2>
+      <ol>
+        <li>Dans le panneau des couches, faites un clic droit sur la couche vectorielle. Choisissez <strong>Exporter → Enregistrer les entités sous…</strong></li>
+        <li>Sélectionnez <strong>GeoJSON</strong> et utilisez <strong>EPSG:4326 (WGS 84)</strong> comme système de coordonnées de sortie. Si le système de la couche source est incorrect, vérifiez-le avant d’exporter.</li>
+        <li>Ouvrez le fichier dans MapNero. Vérifiez le nombre d’entités, un emplacement connu et les valeurs des champs importants. Fermez et rouvrez la couche avant d’exporter le reste de vos données.</li>
+      </ol>
+      <p><a href="https://docs.qgis.org/3.44/fr/docs/user_manual/managing_data_source/create_layers.html#creating-new-layers-from-an-existing-layer">Documentation QGIS sur l’exportation</a> · <a href="guides.html?lang=fr#apple/import-map">Importation sur iPhone et iPad</a> · <a href="guides.html?lang=fr#android/import-map">Importation sur Android</a></p>
+    </section>
+    <section class="section check">
+      <h2>Gardez le projet QGIS d’origine</h2>
+      <p>Le fichier exporté contient les données de la couche. Les styles, les formulaires et les pièces jointes demandent une vérification séparée. Si vous exportez ensuite depuis MapNero, ouvrez le fichier dans un projet QGIS de test et comparez à nouveau les entités et leurs attributs.</p>
+    </section>
+  </main>
+  <footer class="wrap"><a href="start-fr.html">Télécharger MapNero</a><a href="guides.html?lang=fr">Tous les guides</a><a href="privacy.html" lang="en">Privacy</a></footer>
+  <script src="assets/campaign-links.js?v=20261206-qgis-fr" defer></script>
+</body>
+</html>
