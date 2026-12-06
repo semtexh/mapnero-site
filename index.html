@@ -231,6 +231,9 @@ h1 .gold {
   margin-bottom: 3.5rem;
 }
 
+.hero-web { display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; }
+.hero-web p { font-size: 0.8rem; margin: 0; }
+
 .btn-primary {
   display: inline-flex;
   align-items: center;
@@ -829,7 +832,10 @@ footer {
         </div>
       </details>
       <a href="geopdf-maps.html#practice-map" class="btn-outline">Try a free GeoPDF</a>
-      <a href="https://app.mapnero.com" class="btn-outline" target="_blank" rel="noopener noreferrer">Open Web App ↗</a>
+      <div class="hero-web">
+        <a href="https://app.mapnero.com" class="btn-outline" target="_blank" rel="noopener noreferrer" aria-describedby="web-beta-access">Open Web App (Beta) ↗</a>
+        <p id="web-beta-access">For Pro, Team and eligible Organization accounts.</p>
+      </div>
       <a href="demo.html#field-game" class="hero-team-link">Explore the interactive demo →</a>
       <a href="#organizations" class="hero-team-link">Plans for your team →</a>
       <a href="geotiff-maps-pt-br.html#practice-map" class="hero-team-link" lang="pt-BR" hreflang="pt-BR">GeoTIFF de exemplo em português →</a>
