@@ -24,6 +24,7 @@
     bogota_geotiff_x: 'x',
     desktop_qr: 'qr',
     github_readme: 'github',
+    thenerolabs_home: 'thenerolabs_website',
     first_map_pdf: 'mapnero_website',
     create_pdf_guide: 'mapnero_website',
     geopdf_classroom: 'mapnero_website',
