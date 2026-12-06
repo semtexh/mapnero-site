@@ -18,6 +18,8 @@ MapNero is free to download on iPhone, iPad, Android and Mac. Use a small exampl
 
 - [Ottawa topographic GeoTIFF](https://www.mapnero.com/geotiff-maps.html?mn_campaign=github_readme#ottawa-sample) · [Instructions en français](https://www.mapnero.com/geopdf-maps-fr.html?mn_campaign=github_readme#ottawa-geotiff)
 - [Lake Eğirdir satellite GeoPDF and GeoTIFF with Turkish instructions](https://www.mapnero.com/geopdf-maps-tr.html?mn_campaign=github_readme#egirdir-ornek-harita)
+- [Danau Toba: contoh GeoPDF dan GeoTIFF dengan panduan Bahasa Indonesia](https://www.mapnero.com/geopdf-maps-id.html?mn_campaign=github_readme#danau-toba)
+- [Bogotá: ejemplo GeoTIFF de Sentinel-2 con guía en español](https://www.mapnero.com/geotiff-maps-es.html?mn_campaign=github_readme#bogota-geotiff)
 
 ## GeoPDF classroom exercise
 
