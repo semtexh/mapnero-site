@@ -20,6 +20,7 @@
     pt_geopdf_x: 'x',
     danau_toba_x: 'x',
     danau_toba_qgis_id: 'mapnero_website',
+    danau_toba_print_id: 'qr',
     bogota_geotiff_x: 'x',
     desktop_qr: 'qr',
     github_readme: 'github',
