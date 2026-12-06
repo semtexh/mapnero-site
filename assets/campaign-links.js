@@ -72,6 +72,8 @@
     "/watch-forestry-survey.html",
     "/create-pdf-map.html",
     "/create-pdf-map-tr.html",
+    "/create-pdf-map-es.html",
+    "/create-pdf-map-id.html",
     "/start-ms.html",
     "/start-af.html",
     "/start-zh-hans.html",
