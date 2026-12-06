@@ -32,6 +32,7 @@
     best_free_geopdf_apps_es: 'mapnero_website',
     best_free_geopdf_apps_id: 'mapnero_website',
     best_free_geopdf_apps_tr: 'mapnero_website',
+    qgis_mobile_fieldwork_fr: 'mapnero_website',
     forestry_guide: 'mapnero_website'
   });
   const routes = new Set([
