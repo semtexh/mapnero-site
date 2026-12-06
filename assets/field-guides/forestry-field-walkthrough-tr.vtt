@@ -1,0 +1,220 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:05.186
+Bu videoda MapNero 2.2.8 ve örnek veriler
+kullanılıyor.
+
+2
+00:00:05.186 --> 00:00:06.290
+Settings’i açın.
+
+3
+00:00:06.290 --> 00:00:08.499
+Usage Mode’dan Forestry’yi seçin.
+
+4
+00:00:08.499 --> 00:00:12.180
+Kitaplığa dönüp yeşil ağaca dokunun.
+
+5
+00:00:15.839 --> 00:00:19.404
+Working layer’da parsel noktalarının
+katmanını seçin.
+
+6
+00:00:19.404 --> 00:00:21.186
+Burada Forestry Practice seçili.
+
+7
+00:00:21.186 --> 00:00:24.038
+Parsel haritadaki bir noktadır.
+
+8
+00:00:24.038 --> 00:00:26.177
+Ölçüm kaydı bu noktaya
+
+9
+00:00:26.177 --> 00:00:27.959
+bağlı olarak saklanır.
+
+10
+00:00:28.753 --> 00:00:31.899
+New survey record’a dokunup parseli seçin.
+
+11
+00:00:31.899 --> 00:00:34.651
+Forestry Plot Survey formu açılır.
+
+12
+00:00:34.651 --> 00:00:38.976
+Fixed-area plot’u seçip 50 m² girin.
+
+13
+00:00:38.976 --> 00:00:40.549
+Species tally ekleyin.
+
+14
+00:00:40.549 --> 00:00:43.301
+Source total stems alanına 6 girin.
+
+15
+00:00:43.301 --> 00:00:46.053
+Gözlenen katman ve tür kodlarını girin.
+
+16
+00:00:49.143 --> 00:00:51.899
+Sayım yöntemi olarak Fixed-area seçin.
+
+17
+00:00:51.899 --> 00:00:54.260
+Total stems alanına 6 girin.
+
+18
+00:00:54.260 --> 00:00:58.590
+Sonuç hektar başına 1.200 gövde.
+
+19
+00:00:58.590 --> 00:01:00.952
+6’yı 10.000 ile çarpıp 50’ye bölün.
+
+20
+00:01:00.952 --> 00:01:03.707
+Almadığınız ölçümleri boş bırakın.
+
+21
+00:01:03.707 --> 00:01:06.463
+Survey setup’ta ölçüm bağlamını girin.
+
+22
+00:01:06.463 --> 00:01:09.218
+Details’ta gözlenen katmanı
+
+23
+00:01:09.218 --> 00:01:11.973
+kullanacağınız rapor görünümüne atayın.
+
+24
+00:01:15.151 --> 00:01:19.972
+Save’e dokunun. Aynı noktada Linked survey
+records’u açın.
+
+25
+00:01:19.972 --> 00:01:21.578
+Kayıtlı ölçümü seçin.
+
+26
+00:01:21.578 --> 00:01:23.989
+Density preview’da gözlenen katmanı,
+
+27
+00:01:23.989 --> 00:01:26.399
+rapor görünümünü ve sayım alanını seçin.
+
+28
+00:01:26.399 --> 00:01:29.211
+Density preview’yu çalıştırın. Gövde
+sayısını,
+
+29
+00:01:29.211 --> 00:01:31.621
+parsel alanını ve yoğunluğu kontrol edin.
+
+30
+00:01:36.438 --> 00:01:38.953
+Ayrı bir ölçüm kaydında Prism’i seçin.
+
+31
+00:01:38.953 --> 00:01:42.545
+Göğüs yüzeyi faktörüne (BAF) 4 girin.
+
+32
+00:01:42.545 --> 00:01:45.419
+Prism IN sayısını 7 girin.
+
+33
+00:01:45.419 --> 00:01:48.292
+Sonuç hektar başına 28 m².
+
+34
+00:01:48.292 --> 00:01:51.166
+Sabit alanda yoğunluk gövde/ha ile verilir.
+
+35
+00:01:51.166 --> 00:01:54.758
+Prizmada göğüs yüzeyi m²/ha ile verilir.
+
+36
+00:01:57.861 --> 00:02:01.475
+Yeşil ağaç menüsüne dönüp Calculations’ı
+açın.
+
+37
+00:02:01.475 --> 00:02:03.884
+Stem totals’ı seçin ve parseli açın.
+
+38
+00:02:03.884 --> 00:02:05.892
+Ardından Plot survey summary’yi açın.
+
+39
+00:02:05.892 --> 00:02:09.105
+Kayıtlı ölçümü ve rapor görünümünü seçin.
+
+40
+00:02:09.105 --> 00:02:13.120
+Özeti hesaplayın. Bir parselle yalnızca
+ortalama çıkar.
+
+41
+00:02:13.120 --> 00:02:15.931
+Tek parselle güven aralığı hesaplanmaz.
+
+42
+00:02:18.543 --> 00:02:20.812
+Raporu saklamak için Reports’u açın.
+
+43
+00:02:20.812 --> 00:02:22.702
+Bu bölüm yeşil ağaç menüsünde.
+
+44
+00:02:22.702 --> 00:02:25.727
+Parseli seçip Plot survey summary’yi açın.
+
+45
+00:02:25.727 --> 00:02:29.130
+Kaydı, rapor görünümünü ve özet yöntemini
+seçin.
+
+46
+00:02:29.130 --> 00:02:31.777
+Özeti kontrol edip HTML report’u seçin.
+
+47
+00:02:31.777 --> 00:02:34.423
+Save report in MapNero’ya dokunun.
+
+48
+00:02:36.987 --> 00:02:39.368
+Daha sonra Reports’a dönün.
+
+49
+00:02:39.368 --> 00:02:41.409
+Aynı katmanda Saved reports’u açın.
+
+50
+00:02:41.409 --> 00:02:44.131
+Raporu seçip Open report’a dokunun.
+
+51
+00:02:44.131 --> 00:02:46.172
+Rapor o andaki verileri saklar.
+
+52
+00:02:46.172 --> 00:02:49.575
+Ölçüm düzeltilirse veya yeni kayıt eklenirse
+
+53
+00:02:49.575 --> 00:02:52.637
+yeni rapor oluşturup onu kontrol edin.

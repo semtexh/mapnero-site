@@ -67,6 +67,7 @@
     "/start-pl.html",
     "/start-el.html",
     "/forestry-surveys-es.html",
+    "/forestry-surveys-tr.html",
     "/watch-forestry-survey.html",
     "/start-ms.html",
     "/start-af.html",
