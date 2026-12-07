@@ -149,6 +149,14 @@
         <summary>Voir le résultat attendu</summary>
         <p>Le quadrillage est visible dans les deux fichiers. Seul le GeoPDF contient le système de coordonnées WGS 84 et le placement géographique. Une fois importée, la carte doit se rouvrir hors ligne. Comme l’île d’exercice est fictive et se trouve près de 0° N, 0° E, votre position GPS sera généralement hors de la carte.</p>
       </details>
+      <details id="desktop-geopdf-check">
+        <summary>Comparer les deux PDF avec GDAL sur ordinateur</summary>
+        <p>Placez les deux PDF dans le même dossier et ouvrez un terminal dans ce dossier. Il faut une installation de GDAL qui prend en charge la lecture des PDF.</p>
+        <pre><code>gdalinfo mapnero-practice-map.pdf
+gdalinfo mapnero-practice-map-plain.pdf</code></pre>
+        <p>Les deux fichiers indiquent les mêmes dimensions. Le GeoPDF affiche aussi le système de coordonnées <strong>WGS 84</strong> et une origine géographique. Le PDF simple ne contient pas de système de coordonnées. Le même quadrillage imprimé apparaît sur les deux cartes.</p>
+        <p><a href="https://gdal.org/en/stable/drivers/raster/pdf.html">Documentation du pilote PDF de GDAL (en anglais)</a></p>
+      </details>
       <details id="ign-pdf-non-georeference">
         <summary>Comparer avec un fond de carte de l’IGN</summary>
         <p>Téléchargez le <a href="https://www.ign.fr/publications-de-l-ign/Education/Ressources/fonds_de_cartes/carte_region_departement_n_b.pdf">fond de carte noir et blanc des régions et départements</a> (PDF, environ 1 Mo). Ouvrez-le à côté du GeoPDF de l’exercice. Les contours et l’échelle sont visibles dans le PDF de l’IGN. Pour ce fichier précis, <code>gdalinfo</code> ne signale ni système de coordonnées ni transformation géographique.</p>
