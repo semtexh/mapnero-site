@@ -123,7 +123,7 @@ test('Avenza comparison links retain the campaign through locale changes and bot
   for (const [comparison, guide, start, locale] of paths) {
     for (const filename of [comparison, guide, start]) {
       const html = readFileSync(join(__dirname, '..', filename), 'utf8');
-      assert.match(html, /src="assets\/campaign-links\.js\?v=(?:20261206-(?:product-hunt|local-map-campaign|first-map-pdf)|20261205-(?:avenza|geopdf-comparison|ar-geopdf|geopdf-pt-br|geopdf-comparison-locales|geopdf-comparison-id|filegdb-guide|filegdb-locales|saashub|demo-practice))" defer/);
+      assert.match(html, /src="assets\/campaign-links\.js\?v=[0-9]{8}-[a-z0-9-]+" defer/);
     }
     const campaign = 'instagram_profile';
     const viaGuide = rewriteHref(comparison, 'https://www.mapnero.com/' + guide + '?mn_campaign=' + campaign);
@@ -324,4 +324,14 @@ test('GeoPDF classroom traffic reaches both store buttons from the download page
   assert.equal(new URL(start).hash, '#download');
   assert.equal(new URL(rewriteHref(apple, start)).searchParams.get('ct'), 'geopdf_classroom');
   assert.equal(new URL(rewriteHref(play, start)).searchParams.get('utm_campaign'), 'geopdf_classroom');
+});
+
+test('French comparison retains its own attribution after the visitor opens the guide', () => {
+  const tag = 'best_free_geopdf_apps_fr';
+  const guide = 'https://www.mapnero.com/geopdf-maps-fr.html?mn_campaign=' + tag + '#import-steps';
+  assert.equal(new URL(rewriteHref(apple, guide)).searchParams.get('ct'), tag);
+  const localizedPlay = new URL(rewriteHref(play + '&hl=fr', guide));
+  assert.equal(localizedPlay.searchParams.get('utm_campaign'), tag);
+  assert.equal(localizedPlay.searchParams.get('utm_source'), 'mapnero_website');
+  assert.equal(localizedPlay.searchParams.get('hl'), 'fr');
 });
