@@ -9,6 +9,8 @@
     x_profile: 'x',
     linkedin_profile: 'linkedin',
     linkedin_egirdir_tr: 'linkedin',
+    linkedin_geopdf_20: 'linkedin',
+    x_geopdf_20: 'x',
     saashub_profile: 'saashub',
     product_hunt_launch: 'product_hunt',
     facebook_profile: 'facebook',
@@ -45,6 +47,18 @@
     forestry_guide: 'mapnero_website'
   });
   const routes = new Set([
+    "/geopdf-maps-af.html",
+    "/geopdf-maps-el.html",
+    "/geopdf-maps-hi.html",
+    "/geopdf-maps-it.html",
+    "/geopdf-maps-ja.html",
+    "/geopdf-maps-ko.html",
+    "/geopdf-maps-ms.html",
+    "/geopdf-maps-pl.html",
+    "/geopdf-maps-ru.html",
+    "/geopdf-maps-uk.html",
+    "/geopdf-maps-ur.html",
+    "/geopdf-maps-zh-hans.html",
     "/slope-angle.html",
     "/slope-angle-tr.html",
     "/slope-angle-id.html",
