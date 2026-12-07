@@ -335,3 +335,25 @@ test('French comparison retains its own attribution after the visitor opens the 
   assert.equal(localizedPlay.searchParams.get('utm_source'), 'mapnero_website');
   assert.equal(localizedPlay.searchParams.get('hl'), 'fr');
 });
+
+test('tagged links to public pages keep their campaign names recognized', () => {
+  const { readdirSync, readFileSync } = require('node:fs');
+  const { join } = require('node:path');
+  const root = join(__dirname, '..');
+  const publicPages = readdirSync(root).filter((name) => name.endsWith('.html'));
+  const html = new Map(publicPages.map((name) => [name, readFileSync(join(root, name), 'utf8')]));
+  let checked = 0;
+
+  for (const [name, source] of html) {
+    for (const [, href] of source.matchAll(/\bhref="([^"]*[?&]mn_campaign=[^"]*)"/g)) {
+      const url = new URL(href.replaceAll('&amp;', '&'), new URL(name, 'https://www.mapnero.com/'));
+      const target = html.get(url.pathname.slice(1) || 'index.html');
+      if (url.hostname !== 'www.mapnero.com' || !target) continue;
+
+      assert.ok(Object.hasOwn(campaigns, url.searchParams.get('mn_campaign')), name + ' → ' + href);
+      assert.match(target, /src="assets\/campaign-links\.js\?v=/, name + ' → ' + href);
+      checked += 1;
+    }
+  }
+  assert.ok(checked > 0);
+});
