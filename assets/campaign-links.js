@@ -73,6 +73,7 @@
     "/apps-geopdf-gratis-pt-br.html",
     "/apps-geopdf-gratis-es.html",
     "/aplikasi-geopdf-gratis-id.html",
+    "/applications-geopdf-gratuites.html",
     "/avenza-alternative.html",
     "/avenza-alternative-tr.html",
     "/avenza-alternative-de.html",
