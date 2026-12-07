@@ -106,6 +106,8 @@
     "/press.html",
     "/demo.html",
     "/file-geodatabase.html",
+    "/file-geodatabase-de.html",
+    "/file-geodatabase-fr.html",
     "/file-geodatabase-tr.html",
     "/file-geodatabase-es.html",
     "/file-geodatabase-id.html",
