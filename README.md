@@ -8,11 +8,12 @@
 
 ## Download MapNero and try a map
 
-MapNero is free to download on iPhone, iPad, Android and Mac. Use a small example to check map position and offline access before fieldwork.
+MapNero is free to download on iPhone, iPad, Android and Mac. The Free plan has no map-count limit for supported GeoPDF and GeoTIFF imports. Try a small example to check map position and offline access before fieldwork.
 
 - [Download on the App Store](https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&ct=github_readme&mt=8)
 - [Get it on Google Play](https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&utm_source=github&utm_campaign=github_readme)
 - [Get the free GeoPDF practice map and import steps](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#practice-map)
+- [Read the GeoPDF guide in your language](https://www.mapnero.com/guides.html?mn_campaign=github_readme#geopdf-languages) (20 languages)
 
 ### Real maps to try
 
@@ -25,7 +26,7 @@ MapNero is free to download on iPhone, iPad, Android and Mac. Use a small exampl
 
 ## GeoPDF classroom exercise
 
-Use two PDFs of the same fictional map to see which one contains a geographic reference. Import the GeoPDF in MapNero Free, check the reference coordinates, then reopen the map offline. Each ZIP includes instructions, two printable quick starts and an optional GPX track. Where listed, the ZIP also includes a one-page device guide with QR codes for the practice map and app download. For a desktop class, [compare both files with GDAL](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#desktop-geopdf-check).
+Use two PDFs of the same fictional map to see which one contains a geographic reference. Import the GeoPDF in MapNero Free, check the reference coordinates, then reopen the map offline. Each ZIP includes instructions, two printable quick starts and an optional GPX track. Where listed, the ZIP also includes a one-page device guide with QR codes for the practice map and app download. [Find more printable guides and classroom packs](https://www.mapnero.com/geopdf-classroom.html?mn_campaign=github_readme). For a desktop class, [compare both files with GDAL](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#desktop-geopdf-check).
 
 | Language | Download | Import steps and reference coordinates | Printable quick starts (PDF) |
 | --- | --- | --- | --- |
