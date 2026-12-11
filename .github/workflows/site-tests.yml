@@ -6,6 +6,10 @@ on:
     branches:
       - main
 
+concurrency:
+  group: site-tests-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
@@ -15,5 +19,13 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - run: node --version
-      - run: node --test tests/*.test.cjs
+        with:
+          persist-credentials: false
+      - name: Run site tests
+        shell: bash
+        run: |
+          node --version
+          result=0
+          node --test --test-reporter=spec tests/*.test.cjs | tee "$RUNNER_TEMP/site-tests.log" || result=$?
+          grep -E '^(✖|ℹ)' "$RUNNER_TEMP/site-tests.log" >> "$GITHUB_STEP_SUMMARY" || true
+          exit "$result"
