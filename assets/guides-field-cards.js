@@ -1,6 +1,7 @@
 /* Translate the quick-guide cards independently of device-specific guide data. */
 (function () {
   'use strict';
+  if (typeof document === 'undefined') return;
   const section = document.querySelector('.field-guide-entry');
   const language = document.getElementById('language-select');
   if (!section || !language) return;
