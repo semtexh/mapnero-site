@@ -357,3 +357,17 @@ test('tagged links to public pages keep their campaign names recognized', () => 
   }
   assert.ok(checked > 0);
 });
+
+
+test('home and GeoPDF campaign labels survive explicit guide and store handoffs', () => {
+  for (const campaign of ['website_home', 'geopdf_maps']) {
+    const source = 'https://www.mapnero.com/start.html?mn_campaign=' + campaign;
+    const guide = new URL(rewriteHref('geopdf-maps.html#import-steps', source));
+    assert.equal(guide.hash, '#import-steps');
+    assert.equal(guide.searchParams.get('mn_campaign'), campaign);
+    assert.equal(new URL(rewriteHref(apple, guide.href)).searchParams.get('ct'), campaign);
+    assert.equal(new URL(rewriteHref(play, guide.href)).searchParams.get('utm_campaign'), campaign);
+  }
+  const incoming = 'https://www.mapnero.com/?mn_campaign=youtube_profile';
+  assert.equal(new URL(rewriteHref('start.html?mn_campaign=website_home#download', incoming)).searchParams.get('mn_campaign'), 'youtube_profile');
+});
