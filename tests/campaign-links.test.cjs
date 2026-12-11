@@ -358,7 +358,6 @@ test('tagged links to public pages keep their campaign names recognized', () => 
   assert.ok(checked > 0);
 });
 
-
 test('home and GeoPDF campaign labels survive explicit guide and store handoffs', () => {
   for (const campaign of ['website_home', 'geopdf_maps']) {
     const source = 'https://www.mapnero.com/start.html?mn_campaign=' + campaign;
@@ -370,4 +369,56 @@ test('home and GeoPDF campaign labels survive explicit guide and store handoffs'
   }
   const incoming = 'https://www.mapnero.com/?mn_campaign=youtube_profile';
   assert.equal(new URL(rewriteHref('start.html?mn_campaign=website_home#download', incoming)).searchParams.get('mn_campaign'), 'youtube_profile');
+});
+
+test('homepage language links use the same campaign on the actual store badges', () => {
+  const { readFileSync } = require('node:fs');
+  const { join } = require('node:path');
+  const read = (name) => readFileSync(join(__dirname, '..', name), 'utf8');
+  const links = [...read('index.html').matchAll(/href="(start[^"]*\?mn_campaign=website_home#download)" lang=/g)];
+  assert.equal(links.length, 20);
+
+  for (const [, href] of links) {
+    const page = new URL(href, 'https://www.mapnero.com/');
+    const html = read(page.pathname.slice(1));
+    assert.match(html, /\bid="download"/);
+    assert.match(html, /src="assets\/campaign-links\.js\?v=/);
+    const stores = [...html.matchAll(/href="(https:\/\/(?:apps\.apple\.com|play\.google\.com)\/[^"]+)"/g)];
+    const tracked = new Map(stores.map(([, link]) => {
+      const original = new URL(link.replaceAll('&amp;', '&'));
+      const target = new URL(rewriteHref(original.href, page));
+      assert.equal(target.searchParams.get('hl'), original.searchParams.get('hl'));
+      return [target.hostname, target];
+    }));
+    assert.equal(tracked.get('apps.apple.com').searchParams.get('pt'), '128311453', href);
+    assert.equal(tracked.get('apps.apple.com').searchParams.get('ct'), 'website_home', href);
+    assert.equal(tracked.get('play.google.com').searchParams.get('utm_source'), 'mapnero_website', href);
+    assert.equal(tracked.get('play.google.com').searchParams.get('utm_campaign'), 'website_home', href);
+  }
+});
+
+test('pricing and video links retain their default campaign and honor an incoming source', () => {
+  const { readFileSync } = require('node:fs');
+  const { join } = require('node:path');
+  const read = (name) => readFileSync(join(__dirname, '..', name), 'utf8');
+  const origin = 'https://www.mapnero.com';
+  const videoPath = '/watch-geopdf-fieldwork.html';
+  const video = read(videoPath.slice(1));
+  const [, download] = video.match(/href="(start\.html\?mn_campaign=geopdf_watch#download)"/);
+  const defaultStart = new URL(rewriteHref(download, origin + videoPath), origin);
+  assert.equal(new URL(rewriteHref(apple, defaultStart)).searchParams.get('ct'), 'geopdf_watch');
+  assert.equal(new URL(rewriteHref(play, defaultStart)).searchParams.get('utm_campaign'), 'geopdf_watch');
+  const fromYouTube = new URL(rewriteHref(download, origin + videoPath + '?mn_campaign=youtube_profile'));
+  assert.equal(fromYouTube.searchParams.get('mn_campaign'), 'youtube_profile');
+
+  for (const [file, campaign] of [['geopdf-maps.html', 'geopdf_maps'], ['avenza-alternative.html', 'avenza_alternative']]) {
+    const source = origin + '/' + file;
+    const pricingLink = '/?mn_campaign=' + campaign + '#pricing';
+    assert.ok(read(file).includes('href="' + pricingLink + '"'));
+    const pricing = new URL(rewriteHref(pricingLink, source), origin);
+    assert.equal(pricing.pathname, '/');
+    assert.equal(pricing.hash, '#pricing');
+    assert.equal(new URL(rewriteHref(apple, pricing)).searchParams.get('ct'), campaign);
+    assert.equal(new URL(rewriteHref(play, pricing)).searchParams.get('utm_campaign'), campaign);
+  }
 });
