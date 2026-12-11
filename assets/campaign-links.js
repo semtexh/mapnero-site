@@ -37,6 +37,7 @@
     website_demo_practice: 'mapnero_website',
     website_home: 'mapnero_website',
     geopdf_maps: 'mapnero_website',
+    geopdf_watch: 'mapnero_website',
     avenza_alternative: 'mapnero_website',
     avenza_alternative_tr: 'mapnero_website',
     avenza_alternative_de: 'mapnero_website',
