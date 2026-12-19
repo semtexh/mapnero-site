@@ -6884,4 +6884,3 @@ Questions fréquentes d’Avenza
 
 Importez une carte d’une zone connue, comparez quelques points de repère, puis rouvrez la carte en mode avion. Le fichier d’exercice montre une île fictive. Il sert à tester l’importation.
 Suivre le guide GeoPDF en français
-
