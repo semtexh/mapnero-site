@@ -19,7 +19,29 @@ Google Play: https://play.google.com/store/apps/details?id=com.thenerolabs.mapne
 - [Use your phone as a cycling computer](https://www.mapnero.com/offline-gps-tracks.html): Select Cyclist mode on iPhone or Android and start recording your ride. The dashboard can show current and average speed, distance, ride time and estimated grade when GPS data is sufficient. Open a saved map to follow your position offline.
 - [Mobile GIS for fieldwork](https://www.mapnero.com/save-field-point.html): Save a point and attach a field note.
 - [QGIS field data collection](https://www.mapnero.com/qgis-mobile-fieldwork.html): Move supported layers between QGIS and MapNero and check the exported data.
-- [Forestry surveys](https://www.mapnero.com/forestry-surveys.html): Record sample plots and review reports. Forestry analysis requires Pro or higher.
+- [File Geodatabase on mobile](https://www.mapnero.com/file-geodatabase.html): Inspect point, line and polygon layers and their attributes in the field. File Geodatabase import and export require Pro or higher on iOS.
+- [Route planning](https://www.mapnero.com/route-builder.html): Place waypoints, check the distance and save a route on iPhone.
+- [Geofence alerts](https://www.mapnero.com/geofence-alerts.html): Set a circular boundary and review entry and exit events on iPhone or Android.
+- [PDF map creation](https://www.mapnero.com/create-pdf-map.html): Choose an area and layers, preview the layout and export a PDF map with Pro or higher.
+
+## Forest inventory, silviculture and forestry reporting
+
+Forestry analysis and field reports require Pro or higher. The calculation options below describe the iOS app. Availability varies by platform and version.
+
+- [Offline forest inventory](https://www.mapnero.com/forestry-surveys.html): Link repeat visits to a plot on the map. Review stem counts and stems per hectare for fixed-area plots, or basal area per hectare from prism tallies.
+- Species composition and forest health: Compare species by stem count or basal area. Review the percentage of sampled stems affected by damage.
+- Silviculture surveys: Review eligible well-spaced (WS) and free-growing (FG) stem counts for selected plots using the applicable survey standards.
+- [Forestry reporting](https://www.mapnero.com/watch-forestry-survey.html): Choose saved plot visits, check the calculations and save an HTML survey summary. Reopen it later to trace figures back to the selected records. The summary covers only those visits.
+- Comparing MapNero with SNAP! for British Columbia silviculture surveys? Test the same plot in both tools and compare the required fields, calculations and report layout. Direct SNAP! file exchange is unverified. MapNero's plot summary is not a government submission.
+
+## EOD, mine action and hazard mapping
+
+The following access levels apply to iOS where the modules are enabled. [Safety and use limits](https://www.mapnero.com/terms.html) apply to every scenario. Hazard estimates are for planning and training only. Never use them to set operational safety distances, authorize clearance or direct an emergency response.
+
+- EOD and UXO mapping: Use EOD / Mine Action mode to document unexploded ordnance (UXO) and hazardous areas. Pro includes IMAS and MIL-STD-2525D map symbols.
+- Mine Action (Team or higher): Organize field records for non-technical survey (NTS), technical survey (TS), clearance and EOD spot tasks.
+- Blast and fragmentation (Pro or higher): Review indicative blast and fragmentation estimates and a blast report for a training scenario. The toolbox also includes explosives safety site planning (ESSP) and risk-based explosives siting (RESS).
+- CBRN / NBC (Pro or higher): View modelled chemical dispersion and nuclear fallout scenarios on a map. These estimates do not identify a substance or measure actual contamination.
 
 ## Official page reference
 
