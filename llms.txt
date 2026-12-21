@@ -1,12 +1,24 @@
 # MapNero
 
-> MapNero is an ad-free offline GIS and field mapping app. Free includes unlimited imports of your own supported GeoPDF and GeoTIFF maps. Downloaded basemap regions have separate limits. Advanced features vary by platform and plan.
+> MapNero is a free, ad-free Avenza Maps alternative for offline mapping and mobile GIS. The Free plan includes unlimited imports of your own supported GeoPDF and GeoTIFF maps. No account is required to open these files. Open them offline, see your GPS position and record tracks on iPhone or Android.
+
+MapNero is available on iPhone, iPad, Mac and Android. The unlimited map count applies to your own supported files. Basemap downloads have separate limits. Multi-page PDF import on Apple devices requires Pro. Other tools vary by platform and plan.
 
 Official website: https://www.mapnero.com/
 
 Apple App Store: https://apps.apple.com/app/id6758651027
 
 Google Play: https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero
+
+## Common use cases
+
+- [Free Avenza Maps alternative](https://www.mapnero.com/avenza-alternative.html): Test a map you own before switching apps.
+- [Offline PDF map viewer](https://www.mapnero.com/geopdf-maps.html): Open a georeferenced PDF and check your GPS position without mobile data.
+- [Unlimited GeoTIFF imports](https://www.mapnero.com/geotiff-maps.html): Bring your own supported raster maps into MapNero Free.
+- [Offline GPS navigation for hiking and cycling](https://www.mapnero.com/offline-gps-tracks.html): Follow your position on a saved map and record your track without ads.
+- [Mobile GIS for fieldwork](https://www.mapnero.com/save-field-point.html): Save a point and attach a field note.
+- [QGIS field data collection](https://www.mapnero.com/qgis-mobile-fieldwork.html): Move supported layers between QGIS and MapNero and check the exported data.
+- [Forestry surveys](https://www.mapnero.com/forestry-surveys.html): Record sample plots and review reports. Forestry analysis requires Pro or higher.
 
 ## Start here
 
