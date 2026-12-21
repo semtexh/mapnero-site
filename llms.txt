@@ -15,7 +15,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.thenerolabs.mapne
 - [Free Avenza Maps alternative](https://www.mapnero.com/avenza-alternative.html): Test a map you own before switching apps.
 - [Offline PDF map viewer](https://www.mapnero.com/geopdf-maps.html): Open a georeferenced PDF and check your GPS position without mobile data.
 - [Unlimited GeoTIFF imports](https://www.mapnero.com/geotiff-maps.html): Bring your own supported raster maps into MapNero Free.
-- [Offline GPS navigation for hiking](https://www.mapnero.com/offline-gps-tracks.html): Follow your position on a saved trail map and record your hike without ads.
+- [Use your phone as a hiking computer](https://www.mapnero.com/offline-gps-tracks.html): Select Hiker mode on iPhone or Android and start recording your hike. The dashboard can show distance, average pace, elevation gain, current elevation, elapsed time and speed. Follow your position on a saved trail map offline.
 - [Use your phone as a cycling computer](https://www.mapnero.com/offline-gps-tracks.html): Select Cyclist mode on iPhone or Android and start recording your ride. The dashboard can show current and average speed, distance, ride time and estimated grade when GPS data is sufficient. Open a saved map to follow your position offline.
 - [Mobile GIS for fieldwork](https://www.mapnero.com/save-field-point.html): Save a point and attach a field note.
 - [QGIS field data collection](https://www.mapnero.com/qgis-mobile-fieldwork.html): Move supported layers between QGIS and MapNero and check the exported data.
