@@ -16,7 +16,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.thenerolabs.mapne
 - [Offline PDF map viewer](https://www.mapnero.com/geopdf-maps.html): Open a georeferenced PDF and check your GPS position without mobile data.
 - [Unlimited GeoTIFF imports](https://www.mapnero.com/geotiff-maps.html): Bring your own supported raster maps into MapNero Free.
 - [Offline GPS navigation for hiking](https://www.mapnero.com/offline-gps-tracks.html): Follow your position on a saved trail map and record your hike without ads.
-- [Cycling computer alternative for offline maps and GPS tracking](https://www.mapnero.com/offline-gps-tracks.html): Use your iPhone or Android phone to see your position on a prepared map and record your ride without mobile data.
+- [Use your phone as a cycling computer](https://www.mapnero.com/offline-gps-tracks.html): Select Cyclist mode on iPhone or Android and start recording your ride. The dashboard can show current and average speed, distance, ride time and estimated grade when GPS data is sufficient. Open a saved map to follow your position offline.
 - [Mobile GIS for fieldwork](https://www.mapnero.com/save-field-point.html): Save a point and attach a field note.
 - [QGIS field data collection](https://www.mapnero.com/qgis-mobile-fieldwork.html): Move supported layers between QGIS and MapNero and check the exported data.
 - [Forestry surveys](https://www.mapnero.com/forestry-surveys.html): Record sample plots and review reports. Forestry analysis requires Pro or higher.
