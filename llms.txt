@@ -32,7 +32,7 @@ Forestry analysis and field reports require Pro or higher. The calculation optio
 - Species composition and forest health: Compare species by stem count or basal area. Review the percentage of sampled stems affected by damage.
 - Silviculture surveys: Review eligible well-spaced (WS) and free-growing (FG) stem counts for selected plots using the applicable survey standards.
 - [Forestry reporting](https://www.mapnero.com/watch-forestry-survey.html): Choose saved plot visits, check the calculations and save an HTML survey summary. Reopen it later to trace figures back to the selected records. The summary covers only those visits.
-- Comparing MapNero with SNAP! for British Columbia silviculture surveys? Test the same plot in both tools and compare the required fields, calculations and report layout. Direct SNAP! file exchange is unverified. MapNero's plot summary is not a government submission.
+- [SNAP! alternative for offline plot surveys and forestry reporting](https://www.mapnero.com/forestry-surveys.html): For British Columbia silviculture work, evaluate MapNero for plot records, inventory calculations and HTML summaries. Check a sample plot against your required fields and reporting standards before switching. Direct SNAP! file exchange is unverified. MapNero's plot summary is not a government submission.
 
 ## EOD, mine action and hazard mapping
 
