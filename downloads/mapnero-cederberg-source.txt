@@ -1,0 +1,8 @@
+Sederberg, Suid-Afrika
+Contains modified Copernicus Sentinel data (2025).
+Acquired 2025-01-24; scene S2B_34HCK_20250124_0_L2A; Sentinel-2 L2A true-colour imagery.
+Source: https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/34/H/CK/2025/1/S2B_34HCK_20250124_0_L2A/TCI.tif
+Catalogue: https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_34HCK_20250124_0_L2A
+Data access and licence: https://registry.opendata.aws/sentinel-2-l2a-cogs/
+MapNero modifications: cropped, resampled, reprojected to WGS 84 (EPSG:4326), visible attribution added.
+Practice files only; check current official information before outdoor navigation.
