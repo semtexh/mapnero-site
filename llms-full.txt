@@ -873,9 +873,11 @@ As três camadas usam WGS 84 (EPSG:4326). Os dados ficam perto de 0° N e 0° E.
 
 Em um computador com GDAL, execute ogrinfo -ro -al -so mapnero-practice-island.gdb.zip para listar as camadas e a quantidade de feições. Consulte a documentação do OpenFileGDB.
 
-## GeoPDF Maps: Free Downloads & Offline Guide | MapNero
+## Free Offline GeoPDF Maps – Unlimited Imports | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps.html
+
+Import your own supported GeoPDF maps with no map-count limit in ad-free MapNero Free. Download a free sample and use it offline on iPhone or Android.
 
 Download a free practice GeoPDF or a real satellite map. Learn how to import, check and open GeoPDF maps offline on iPhone, iPad or Android.
 
@@ -1186,9 +1188,11 @@ Before leaving coverage, finish importing your map. Keep the original file. If y
 Your map opened. Is it in the right place? Compare several known landmarks across the map. In MapNero, Location Outside can mean your phone is outside the map's bounds. That message alone does not prove the file is unreferenced. Check the file format and coordinate system before changing settings. Explore MapNero and the field guides at mapnero dot com.
 Download on the App Store Get it on Google Play
 
-## Buka Peta GeoPDF dan Unduh Contoh Gratis | MapNero
+## Peta GeoPDF offline gratis – impor tanpa batas | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-id.html
+
+Impor peta GeoPDF sendiri yang didukung tanpa batas jumlah dengan MapNero Free, tanpa iklan. Unduh contoh gratis untuk iPhone dan Android.
 
 Buka GeoPDF di MapNero pada iPhone atau Android, atau unduh contoh fiktif gratis berukuran 52 KB untuk berlatih mengimpor dan memeriksa koordinat.
 
@@ -1421,9 +1425,11 @@ App StoreGoogle Play
 
 Peta Anda berformat GeoTIFF? Baca panduannya →Siapkan peta dan rekam jejak GPS tanpa koneksi →
 
-## Descarga un mapa GeoPDF gratis y ábrelo sin conexión | MapNero
+## Mapas GeoPDF sin conexión gratis – importación ilimitada | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-es.html
+
+Importa tus propios mapas GeoPDF compatibles sin límite de cantidad con MapNero Free, sin anuncios. Descarga un ejemplo para iPhone y Android.
 
 Descarga un mapa PDF georreferenciado de práctica y ábrelo sin conexión en iPhone o Android. Incluye pasos de importación y un PDF normal para comparar.
 
@@ -1637,9 +1643,11 @@ App StoreGoogle Play
 
 ¿Tu mapa es un GeoTIFF? Consulta la guía →
 
-## Abra mapas GeoPDF e baixe um exemplo grátis | MapNero
+## Mapas GeoPDF offline grátis – importações ilimitadas | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-pt-br.html
+
+Importe seus próprios mapas GeoPDF compatíveis sem limite de quantidade com MapNero Free, sem anúncios. Baixe um exemplo gratuito para iPhone e Android.
 
 Abra um GeoPDF no MapNero para iPhone ou Android, ou baixe um exemplo fictício gratuito de 52 KB para praticar a importação e conferir coordenadas.
 
@@ -3603,9 +3611,11 @@ Geocercas no iPhone → Geocercas no Android →
 
 Use posições de exemplo para simular a entrada e a saída de um círculo. A demonstração está em inglês. Teste uma cerca virtual no navegador →
 
-## Ouvrir un GeoPDF et télécharger un exemple gratuit | MapNero
+## Cartes GeoPDF hors ligne gratuites – imports illimités | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-fr.html
+
+Importez vos propres cartes GeoPDF compatibles sans limite de nombre avec MapNero Free, sans publicité. Téléchargez un exemple gratuit pour iPhone et Android.
 
 Ouvrez une carte GeoPDF dans MapNero sur iPhone ou Android. Téléchargez un exemple gratuit et vérifiez ses coordonnées avant de travailler hors ligne.
 
@@ -4537,9 +4547,11 @@ App Store سے ڈاؤن لوڈ کریں Google Play سے ڈاؤن لوڈ کری�
 
 مفت مشقی GeoPDF
 
-## GeoPDF offline öffnen und kostenlose Übungskarte laden | MapNero
+## GeoPDF offline öffnen – kostenlos und ohne Kartenlimit | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-de.html
+
+Importiere beliebig viele eigene unterstützte GeoPDF-Karten mit MapNero Free, werbefrei auf iPhone und Android. Lade eine kostenlose Übungskarte.
 
 Lade ein kostenloses GeoPDF und eine normale PDF zum Vergleich. Prüfe die Koordinaten auf iPhone oder Android und öffne das GeoPDF im Flugmodus.
 
@@ -4625,9 +4637,11 @@ Vergleiche mehrere Referenzpunkte und öffne die Karte im Flugmodus erneut. Eine
 Verwende für einen Standorttest eine Karte deines tatsächlichen Arbeitsgebiets. Bei der fiktiven Übungskarte ist ein Standort außerhalb der Karte zu erwarten.
 Standort und GPS-Aufzeichnung auf Apple prüfen →
 
-## Ücretsiz örnek GeoPDF ve çevrimdışı PDF harita | MapNero
+## Ücretsiz çevrimdışı GeoPDF haritaları – sınırsız aktarım | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-tr.html
+
+Reklamsız MapNero Free ile kendi desteklenen GeoPDF haritalarını sayı sınırı olmadan içe aktar. Ücretsiz örneği iPhone ve Android’de dene.
 
 Ücretsiz örnek GeoPDF’yi indir, normal PDF ile karşılaştır ve PDF haritanı iPhone, iPad veya Android’de çevrimdışı açmayı öğren.
 
@@ -5461,9 +5475,11 @@ Tanya jawab Avenza (bahasa Inggris) Batas impor Avenza (bahasa Inggris)Periksa f
 Lihat latihan untuk kelas.
 Lihat langkah impor untuk iPhone dan Android Cari indeks peta RBI Indonesia Coba peta Danau Toba
 
-## فتح خرائط GeoPDF دون إنترنت وتنزيل نموذج مجاني | MapNero
+## خرائط GeoPDF دون اتصال مجانًا – استيراد بلا حدود | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-ar.html
+
+استورد خرائط GeoPDF الخاصة بك والمدعومة دون حد للعدد مع MapNero Free بلا إعلانات. نزّل خريطة تجريبية مجانية على iPhone وAndroid.
 
 نزّل خريطة GeoPDF تدريبية مجانية. تعلّم استيرادها على iPhone أو Android، وتحقق من موضعها ثم أعد فتحها دون إنترنت.
 
@@ -6257,9 +6273,11 @@ Kemiringan lereng diperkirakan dari data elevasi. Area tanpa data dapat tampil t
 MapNero Free mendukung impor peta milik Anda yang kompatibel tanpa batas jumlah. Coba buka peta tanpa internet sebelum menggunakan alat Core.
 Coba GeoPDF gratisCoba GeoTIFF gratis
 
-## GeoPDFをオフラインで開く・無料の練習用地図 | MapNero
+## 無料オフラインGeoPDF地図・枚数制限なし | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-ja.html
+
+MapNero Freeで対応する自分のGeoPDF地図を広告なし・枚数制限なしで取り込めます。iPhoneとAndroid用の無料サンプルをダウンロード。
 
 無料の練習用GeoPDFをiPhoneやAndroidに取り込み、地図の位置を確認して、機内モードで開く手順を紹介します。
 
@@ -6306,9 +6324,11 @@ App Storeからダウンロード Google Playで入手
 
 比較用の通常のPDFには同じ地図が描かれています。どちらにも座標が印刷されていますが、地図を実際の位置に合わせるための情報を持つのはGeoPDFです。自分の地図を使う場合は、地図上の複数の地点を既知の位置と比べてください。
 
-## GeoPDF 오프라인 사용과 무료 연습 지도 | MapNero
+## 무료 오프라인 GeoPDF 지도 – 무제한 가져오기 | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-ko.html
+
+광고 없는 MapNero Free에서 지원되는 내 GeoPDF 지도를 개수 제한 없이 가져오세요. iPhone 및 Android용 무료 예제를 다운로드하세요.
 
 무료 연습용 GeoPDF를 iPhone이나 Android로 가져오고, 위치를 확인한 뒤 비행기 모드에서 여는 방법을 알아보세요.
 
@@ -6355,9 +6375,11 @@ App Store에서 다운로드 Google Play에서 다운로드
 
 비교용 일반 PDF에도 같은 지도와 좌표가 인쇄되어 있습니다. GeoPDF에는 지도 이미지를 실제 좌표에 맞추는 정보도 들어 있습니다. 직접 준비한 지도를 사용할 때는 위치를 알고 있는 여러 지점을 비교하세요.
 
-## Apri GeoPDF offline e scarica una mappa di prova | MapNero
+## Mappe GeoPDF offline gratis – importazioni illimitate | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-it.html
+
+Importa le tue mappe GeoPDF compatibili senza limite di quantità con MapNero Free, senza pubblicità. Scarica un esempio per iPhone e Android.
 
 Scarica un GeoPDF di prova gratuito, importalo su iPhone o Android, verifica la posizione e riaprilo in modalità aereo.
 
@@ -6403,9 +6425,11 @@ Chiudi la mappa e riaprila in modalità aereo. Se ti serve anche la mappa di bas
 
 PDF normale di confronto mostra la stessa mappa con la stessa griglia. Il GeoPDF include anche i dati per collocare la mappa alle coordinate corrette. Sulla tua mappa, confronta più punti con posizioni note.
 
-## GeoPDF offline i bezpłatna mapa do ćwiczeń | MapNero
+## Darmowe mapy GeoPDF offline – import bez limitu | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-pl.html
+
+Importuj własne obsługiwane mapy GeoPDF bez limitu liczby w MapNero Free, bez reklam. Pobierz darmową mapę przykładową na iPhone i Androida.
 
 Pobierz bezpłatny plik GeoPDF, zaimportuj go na iPhonie lub Androidzie, sprawdź położenie i otwórz mapę w trybie samolotowym.
 
@@ -6451,9 +6475,11 @@ Zamknij mapę i otwórz ją ponownie w trybie samolotowym. Jeśli potrzebujesz r
 
 Zwykły plik PDF do porównania pokazuje tę samą mapę z tą samą siatką. GeoPDF zawiera też dane umożliwiające umiejscowienie mapy według współrzędnych. Na własnej mapie porównaj kilka punktów z ich znanymi położeniami.
 
-## Buka peta GeoPDF di luar talian | MapNero
+## Peta GeoPDF luar talian percuma – import tanpa had | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-ms.html
+
+Import peta GeoPDF sendiri yang disokong tanpa had bilangan dengan MapNero Free, tanpa iklan. Muat turun contoh percuma untuk iPhone dan Android.
 
 Pelan Free membolehkan anda mengimport seberapa banyak peta GeoPDF dan GeoTIFF serasi milik anda. Muat turun peta dasar mempunyai had berasingan. Pada peranti Apple, import PDF berbilang halaman memerlukan Pro.
 
@@ -6495,9 +6521,11 @@ Tutup peta, hidupkan mod kapal terbang dan buka semula peta. Jika anda juga meme
 
 PDF biasa untuk perbandingan menunjukkan peta dan grid yang sama. GeoPDF juga menyimpan maklumat yang digunakan untuk meletakkan peta pada koordinat sebenar. Untuk peta anda sendiri, bandingkan beberapa titik dengan lokasi yang diketahui.
 
-## Maak GeoPDF-kaarte vanlyn oop | MapNero
+## Gratis vanlyn GeoPDF-kaarte – onbeperkte invoer | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-af.html
+
+Voer jou eie ondersteunde GeoPDF-kaarte sonder ’n getallimiet in by MapNero Free, sonder advertensies. Laai ’n gratis voorbeeld vir iPhone en Android af.
 
 Met die Free-plan kan jy soveel van jou eie ondersteunde GeoPDF- en GeoTIFF-kaarte invoer as wat jy nodig het. Aflaaie van basiskaarte het aparte perke. Op Apple-toestelle het jy Pro nodig om PDF's met meer as een bladsy in te voer.
 
@@ -6539,9 +6567,11 @@ Maak die kaart toe, skakel vliegtuigmodus aan en maak die kaart weer oop. As jy 
 
 Die gewone PDF vir vergelyking wys dieselfde kaart en rooster. Die GeoPDF bevat ook inligting wat die kaart op die regte koördinate plaas. Vergelyk verskeie punte op jou eie kaart met bekende liggings.
 
-## GeoPDF मानचित्र ऑफ़लाइन खोलें | MapNero
+## मुफ़्त ऑफ़लाइन GeoPDF मानचित्र – असीमित आयात | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-hi.html
+
+MapNero Free में अपने समर्थित GeoPDF मानचित्र बिना संख्या सीमा और विज्ञापन के आयात करें। iPhone और Android के लिए मुफ़्त नमूना डाउनलोड करें।
 
 Free प्लान में अपने समर्थित GeoPDF और GeoTIFF मानचित्र बिना संख्या सीमा के आयात करें। बेसमैप डाउनलोड की सीमाएँ अलग हैं। Apple डिवाइस पर कई पन्नों वाली PDF आयात करने के लिए Pro चाहिए।
 
@@ -6583,9 +6613,11 @@ PDF डिवाइस पर सहेजें। MapNero में मान�
 
 तुलना के लिए सामान्य PDF में वही मानचित्र और ग्रिड हैं। GeoPDF में मानचित्र को सही निर्देशांकों पर रखने की जानकारी भी होती है। अपने मानचित्र पर कई बिंदुओं की तुलना ज्ञात स्थानों से करें।
 
-## Открывайте карты GeoPDF офлайн | MapNero
+## Карты GeoPDF офлайн бесплатно – импорт без лимита | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-ru.html
+
+Импортируйте собственные поддерживаемые карты GeoPDF без ограничения количества в MapNero Free без рекламы. Скачайте пример для iPhone и Android.
 
 В плане Free можно импортировать любое количество собственных карт в поддерживаемых форматах GeoPDF и GeoTIFF. Для загрузки подложек действуют отдельные ограничения. На устройствах Apple для импорта многостраничных PDF нужен Pro.
 
@@ -6627,9 +6659,11 @@ Source: https://www.mapnero.com/geopdf-maps-ru.html
 
 Обычный PDF для сравнения содержит ту же карту и координатную сетку. GeoPDF также хранит данные для привязки карты к координатам. На своей карте сравните несколько точек с известными местами.
 
-## 离线打开 GeoPDF 地图 | MapNero
+## 免费离线 GeoPDF 地图 – 无数量限制导入 | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-zh-hans.html
+
+使用无广告的 MapNero Free 导入自己支持的 GeoPDF 地图，数量不限。下载免费示例，在 iPhone 和 Android 上离线使用。
 
 免费版可不限数量地导入您自己的受支持 GeoPDF 和 GeoTIFF 地图。底图下载有单独的限额。在 Apple 设备上导入多页 PDF 需要 Pro。
 
@@ -6671,9 +6705,11 @@ Source: https://www.mapnero.com/geopdf-maps-zh-hans.html
 
 用于对比的普通 PDF包含相同的地图和坐标网格。GeoPDF 还保存了用于把地图定位到实际坐标的信息。检查自己的地图时，请将地图上的多个点与已知位置比较。
 
-## Відкривайте карти GeoPDF офлайн | MapNero
+## Карти GeoPDF офлайн безкоштовно – імпорт без ліміту | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-uk.html
+
+Імпортуйте власні підтримувані карти GeoPDF без обмеження кількості в MapNero Free без реклами. Завантажте зразок для iPhone та Android.
 
 У плані Free можна імпортувати необмежену кількість власних карт у підтримуваних форматах GeoPDF і GeoTIFF. Для завантаження базових карт діють окремі обмеження. На пристроях Apple для імпорту багатосторінкових PDF потрібен Pro.
 
@@ -6715,9 +6751,11 @@ Source: https://www.mapnero.com/geopdf-maps-uk.html
 
 Звичайний PDF для порівняння містить ту саму карту й координатну сітку. GeoPDF також зберігає інформацію, потрібну для прив’язки карти до координат. На власній карті звірте кілька точок із відомими місцями.
 
-## GeoPDF نقشے آف لائن کھولیں | MapNero
+## مفت آف لائن GeoPDF نقشے – لامحدود درآمد | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-ur.html
+
+MapNero Free میں اپنے معاون GeoPDF نقشے تعداد کی حد اور اشتہارات کے بغیر درآمد کریں۔ iPhone اور Android کے لیے مفت نمونہ ڈاؤن لوڈ کریں۔
 
 Free پلان میں اپنے مطابقت رکھنے والے GeoPDF اور GeoTIFF نقشے تعداد کی حد کے بغیر درآمد کریں۔ بنیادی نقشوں کے ڈاؤن لوڈ کی حد الگ ہے۔ Apple ڈیوائس پر کئی صفحات والی PDF درآمد کرنے کے لیے Pro درکار ہے۔
 
@@ -6759,9 +6797,11 @@ PDF اپنے ڈیوائس پر محفوظ کریں۔ MapNero میں نقشہ ش�
 
 موازنے کے لیے عام PDF میں وہی نقشہ اور گرڈ ہے۔ GeoPDF میں نقشے کو درست محددات پر رکھنے کی معلومات بھی ہوتی ہیں۔ اپنے نقشے پر کئی نقاط کو معلوم مقامات سے ملائیں۔
 
-## Ανοίξτε χάρτες GeoPDF εκτός σύνδεσης | MapNero
+## Δωρεάν χάρτες GeoPDF offline – απεριόριστη εισαγωγή | MapNero
 
 Source: https://www.mapnero.com/geopdf-maps-el.html
+
+Εισάγετε δικούς σας υποστηριζόμενους χάρτες GeoPDF χωρίς όριο αριθμού στο MapNero Free, χωρίς διαφημίσεις. Δωρεάν δείγμα για iPhone και Android.
 
 Στο πρόγραμμα Free μπορείτε να εισάγετε όσους δικούς σας χάρτες θέλετε σε υποστηριζόμενες μορφές GeoPDF και GeoTIFF. Η λήψη χαρτών βάσης έχει ξεχωριστά όρια. Σε συσκευές Apple, η εισαγωγή πολυσέλιδων PDF απαιτεί Pro.
 
@@ -6919,3 +6959,107 @@ Questions fréquentes d’Avenza
 
 Importez une carte d’une zone connue, comparez quelques points de repère, puis rouvrez la carte en mode avion. Le fichier d’exercice montre une île fictive. Il sert à tester l’importation.
 Suivre le guide GeoPDF en français
+
+## Gratis GeoPDF-kort offline – ubegrænset import | MapNero
+
+Source: https://www.mapnero.com/geopdf-maps-da.html
+
+Importér egne understøttede GeoPDF-kort uden antalsgrænse i reklamefri MapNero Free. Download et gratis eksempel til iPhone og Android.
+
+Åbn GeoPDF-kort offline
+
+Tag dine egne kort med på tur og i felten. Importér understøttede GeoPDF-kort uden antalsgrænse med MapNero Free, uden reklamer.
+
+Dansk er planlagt til appversion 2.3.4. Denne vejledning findes allerede på dansk.
+
+Downloadede baggrundskort har særskilte abonnementsgrænser. Import af PDF med flere sider på Apple-enheder kræver Pro.
+
+Prøv et øvelseskort
+
+Øvelseskortet viser en fiktiv ø med engelske etiketter og trykte referencepunkter. Brug det til at teste importen. Det er ikke beregnet til navigation.
+
+Sådan åbner du kortet
+
+Gem GeoPDF-filen på telefonen.
+
+På iPhone eller iPad vælger du Import Map og derefter Select from Files. På Android vælger du Add Map og Import PDF Map.
+
+Åbn kortet, og sammenlign kendte punkter. Slå flytilstand til, slå Wi-Fi fra, og åbn kortet igen.
+
+## Ilmaiset offline-GeoPDF-kartat – rajoittamaton tuonti | MapNero
+
+Source: https://www.mapnero.com/geopdf-maps-fi.html
+
+Tuo omia tuettuja GeoPDF-karttoja ilman määrärajoitusta mainoksettomalla MapNero Free -paketilla. Lataa ilmainen esimerkki iPhonelle ja Androidille.
+
+Avaa GeoPDF-kartat offline-tilassa
+
+Ota omat kartat mukaan retkelle ja maastoon. Tuo tuettuja GeoPDF-karttoja ilman määrärajoitusta mainoksettomalla MapNero Free -paketilla.
+
+Suomen kielen tuki on suunniteltu sovellusversioon 2.3.4. Tämä opas on jo saatavilla suomeksi.
+
+Ladatuilla taustakartoilla on erilliset tilausrajat. Monisivuisten PDF-tiedostojen tuonti Apple-laitteilla edellyttää Pro-pakettia.
+
+Kokeile harjoituskarttaa
+
+Harjoituskartta esittää kuvitteellista saarta. Kartan merkinnät ovat englanniksi ja siinä on painetut vertailupisteet. Käytä sitä tuonnin testaamiseen. Se ei sovellu navigointiin.
+
+Näin avaat kartan
+
+Tallenna GeoPDF-tiedosto puhelimeen.
+
+Valitse iPhonessa tai iPadissa Import Map ja sitten Select from Files. Valitse Androidissa Add Map ja Import PDF Map.
+
+Avaa kartta ja vertaile tunnettuja pisteitä. Kytke lentotila päälle, poista Wi-Fi käytöstä ja avaa kartta uudelleen.
+
+## Gratis GeoPDF-kart offline – ubegrenset import | MapNero
+
+Source: https://www.mapnero.com/geopdf-maps-nb.html
+
+Importer egne støttede GeoPDF-kart uten antallsgrense i reklamefrie MapNero Free. Last ned et gratis eksempel til iPhone og Android.
+
+Åpne GeoPDF-kart offline
+
+Ta med egne kart på tur og i felt. Importer støttede GeoPDF-kart uten antallsgrense med MapNero Free, uten annonser.
+
+Norsk bokmål er planlagt for appversjon 2.3.4. Denne veiledningen er allerede tilgjengelig på norsk.
+
+Nedlastede bakgrunnskart har egne abonnementsgrenser. Flersiders PDF-import på Apple-enheter krever Pro.
+
+Prøv et øvingskart
+
+Øvingskartet viser en fiktiv øy, med engelske etiketter og trykte referansepunkter. Bruk det til å teste import, ikke til navigasjon.
+
+Slik åpner du kartet
+
+Lagre GeoPDF-filen på telefonen.
+
+På iPhone eller iPad åpner du Import Map, deretter Select from Files. På Android velger du Add Map og Import PDF Map.
+
+Åpne kartet og sammenlign kjente punkter. Slå på flymodus, slå av Wi-Fi og åpne kartet igjen.
+
+## Gratis GeoPDF-kartor offline – obegränsad import | MapNero
+
+Source: https://www.mapnero.com/geopdf-maps-sv.html
+
+Importera egna GeoPDF-kartor som stöds utan antalsgräns i annonsfria MapNero Free. Ladda ner ett gratis exempel för iPhone och Android.
+
+Öppna GeoPDF-kartor offline
+
+Ta med egna kartor på vandring och i fält. Importera GeoPDF-kartor som stöds utan antalsgräns med MapNero Free, utan annonser.
+
+Svenska planeras för appversion 2.3.4. Den här guiden finns redan på svenska.
+
+Nedladdade baskartor har separata abonnemangsgränser. Import av flersidiga PDF-filer på Apple-enheter kräver Pro.
+
+Prova en övningskarta
+
+Övningskartan visar en fiktiv ö med engelska etiketter och tryckta referenspunkter. Använd den för att prova importen. Den är inte avsedd för navigering.
+
+Så öppnar du kartan
+
+Spara GeoPDF-filen på telefonen.
+
+På iPhone eller iPad väljer du Import Map och sedan Select from Files. På Android väljer du Add Map och Import PDF Map.
+
+Öppna kartan och jämför kända punkter. Aktivera flygplansläge, stäng av Wi-Fi och öppna kartan igen.
