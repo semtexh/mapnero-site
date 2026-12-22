@@ -13,7 +13,7 @@ MapNero is free to download on iPhone, iPad, Android and Mac. The Free plan has 
 - [Download on the App Store](https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&ct=github_readme&mt=8)
 - [Get it on Google Play](https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&utm_source=github&utm_campaign=github_readme)
 - [Get the free GeoPDF practice map and import steps](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#practice-map)
-- [Read the GeoPDF guide in your language](https://www.mapnero.com/guides.html?mn_campaign=github_readme#geopdf-languages) (20 languages)
+- [Read the GeoPDF guide in your language](https://www.mapnero.com/guides.html?mn_campaign=github_readme#geopdf-languages) (24 guide languages)
 
 ### Real maps to try
 
