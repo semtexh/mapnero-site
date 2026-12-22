@@ -7065,3 +7065,59 @@ Spara GeoPDF-filen på telefonen.
 På iPhone eller iPad väljer du Import Map och sedan Select from Files. På Android väljer du Add Map och Import PDF Map.
 
 Öppna kartan och jämför kända punkter. Aktivera flygplansläge, stäng av Wi-Fi och öppna kartan igen.
+
+## QGIS i mobilen: fältdata offline | MapNero
+
+Source: https://www.mapnero.com/qgis-mobile-fieldwork-sv.html
+
+Prova ett gratis QGIS-exempel med tre punkter i MapNero. Importera GeoJSON, kontrollera koordinater och attribut och testa export.
+
+Börja med ett litet lager från QGIS och kontrollera att geometri, position och attribut stämmer före fältarbetet. MapNero är gratis att ladda ner för iPhone och Android.
+
+De tre filerna innehåller samma tre fiktiva punkter i EPSG:4326 (WGS 84), med namn och egenskaper som du kan jämföra.
+
+GeoJSON kan importeras med Free. Import av GeoPackage och Shapefile kräver Core eller högre. Behåll Shapefile-filerna i ZIP-arkivet.
+
+Exportera en kopia av de relevanta posterna och öppna den i QGIS. Kontrollera koordinatsystem, antal objekt, geometri och attribut. Stilar, etiketter och bilagor behöver kontrolleras separat. Behåll originalfilerna. Exportformat och funktioner varierar efter plattform och plan.
+
+## QGIS på mobil: feltdata uten nett | MapNero
+
+Source: https://www.mapnero.com/qgis-mobile-fieldwork-nb.html
+
+Prøv et gratis QGIS-eksempel med tre punkter i MapNero. Importer GeoJSON, kontroller koordinater og attributter og test eksport.
+
+Start med et lite lag fra QGIS. Kontroller geometri, plassering og attributter før feltarbeidet. MapNero er gratis å laste ned til iPhone og Android.
+
+De tre filene inneholder de samme tre fiktive punktene i EPSG:4326 (WGS 84), med navn og attributter som kan sammenlignes.
+
+GeoJSON kan importeres med Free. Import av GeoPackage og Shapefile krever Core eller høyere. Behold Shapefile-filene samlet i ZIP-arkivet.
+
+Eksporter en kopi av relevante registreringer og åpne den i QGIS. Kontroller koordinatsystem, antall, geometri og attributter. Kontroller stiler, etiketter og vedlegg separat. Behold originalfilene. Eksportformater og funksjoner varierer etter plattform og abonnement.
+
+## QGIS på mobilen: feltdata offline | MapNero
+
+Source: https://www.mapnero.com/qgis-mobile-fieldwork-da.html
+
+Prøv et gratis QGIS-eksempel med tre punkter i MapNero. Importér GeoJSON, kontrollér koordinater og attributter, og test eksport.
+
+Start med et lille lag fra QGIS. Kontrollér geometri, placering og attributter inden feltarbejdet. MapNero kan hentes gratis til iPhone og Android.
+
+De tre filer indeholder de samme tre fiktive punkter i EPSG:4326 (WGS 84) med navne og attributter, som du kan sammenligne.
+
+GeoJSON kan importeres med Free. Import af GeoPackage og Shapefile kræver Core eller derover. Behold Shapefile-filerne samlet i ZIP-arkivet.
+
+Eksportér en kopi af de relevante registreringer, og åbn filen i QGIS. Kontrollér koordinatsystem, antal objekter, geometri og attributter. Kontrollér typografier, etiketter og vedhæftninger hver for sig. Behold originalfilerne. Eksportformater og funktioner afhænger af platform og abonnement.
+
+## QGIS mobiilissa: paikkatiedot offline | MapNero
+
+Source: https://www.mapnero.com/qgis-mobile-fieldwork-fi.html
+
+Kokeile MapNerossa ilmaista kolmen pisteen QGIS-esimerkkiä. Tuo GeoJSON-tiedosto, tarkista koordinaatit ja ominaisuustiedot sekä testaa vienti.
+
+Aloita pienellä QGIS-tasolla. Tarkista geometria, sijainti ja ominaisuustiedot ennen maastotyötä. MapNero on ladattavissa ilmaiseksi iPhonelle ja Androidille.
+
+Kaikki kolme tiedostoa sisältävät samat kolme kuvitteellista pistettä koordinaattijärjestelmässä EPSG:4326 (WGS 84). Pisteiden nimet ja ominaisuustiedot voi verrata keskenään.
+
+GeoJSON-tiedostojen tuonti kuuluu Free-pakettiin. GeoPackagen ja Shapefilen tuonti vaatii vähintään Core-paketin. Säilytä Shapefilen kaikki tiedostot samassa ZIP-paketissa.
+
+Vie tarvittavista kohteista kopio ja avaa tiedosto QGISissä. Tarkista koordinaattijärjestelmä, kohteiden määrä, geometria ja ominaisuustiedot. Tarkista tyylit, selitteet ja liitteet erikseen. Säilytä alkuperäiset tiedostot. Vientimuodot ja toiminnot vaihtelevat alustan ja tilauspaketin mukaan.

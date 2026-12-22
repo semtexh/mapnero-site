@@ -35,12 +35,12 @@
   <url><loc>https://www.mapnero.com/geotiff-maps-es.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mapnero.com/geotiff-maps-pt-br.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://www.mapnero.com/offline-gps-tracks.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-fr.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-pt-br.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-id.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-es.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-tr.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-fr.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-pt-br.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-id.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-es.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-tr.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/offline-gps-tracks-es.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mapnero.com/offline-gps-tracks-pt-br.html</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://www.mapnero.com/offline-gps-tracks-id.html</loc><lastmod>2026-11-10</lastmod></url>
@@ -126,5 +126,9 @@
   <url><loc>https://www.mapnero.com/geopdf-maps-sv.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/geopdf-maps-da.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/geopdf-maps-fi.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-sv.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-nb.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-da.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-fi.html</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
 

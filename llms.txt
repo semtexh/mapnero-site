@@ -171,3 +171,11 @@ The following access levels apply to iOS where the modules are enabled. [Safety 
 - [Gratis GeoPDF-kart offline – ubegrenset import | MapNero](https://www.mapnero.com/geopdf-maps-nb.html): Importer egne støttede GeoPDF-kart uten antallsgrense i reklamefrie MapNero Free. Last ned et gratis eksempel til iPhone og Android.
 
 - [Gratis GeoPDF-kartor offline – obegränsad import | MapNero](https://www.mapnero.com/geopdf-maps-sv.html): Importera egna GeoPDF-kartor som stöds utan antalsgräns i annonsfria MapNero Free. Ladda ner ett gratis exempel för iPhone och Android.
+
+- [QGIS i mobilen: fältdata offline | MapNero](https://www.mapnero.com/qgis-mobile-fieldwork-sv.html): Prova ett gratis QGIS-exempel med tre punkter i MapNero. Importera GeoJSON, kontrollera koordinater och attribut och testa export.
+
+- [QGIS på mobil: feltdata uten nett | MapNero](https://www.mapnero.com/qgis-mobile-fieldwork-nb.html): Prøv et gratis QGIS-eksempel med tre punkter i MapNero. Importer GeoJSON, kontroller koordinater og attributter og test eksport.
+
+- [QGIS på mobilen: feltdata offline | MapNero](https://www.mapnero.com/qgis-mobile-fieldwork-da.html): Prøv et gratis QGIS-eksempel med tre punkter i MapNero. Importér GeoJSON, kontrollér koordinater og attributter, og test eksport.
+
+- [QGIS mobiilissa: paikkatiedot offline | MapNero](https://www.mapnero.com/qgis-mobile-fieldwork-fi.html): Kokeile MapNerossa ilmaista kolmen pisteen QGIS-esimerkkiä. Tuo GeoJSON-tiedosto, tarkista koordinaatit ja ominaisuustiedot sekä testaa vienti.
