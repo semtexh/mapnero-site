@@ -1,0 +1,6 @@
+N50 Raster — Vestland, Norway | © Kartverket
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Source catalogue: https://kartkatalog.geonorge.no/no/metadata/1a7d4919-fc5d-4278-9ae9-45ee23f26808
+Original cell 0300, 7 December 2026: https://nedlasting.geonorge.no/geonorge/Basisdata/N50RasterUTM33/TIFF/Basisdata_0300_Celle_25833_N50RasterUTM33_TIFF.zip
+MapNero changes: cropped, resampled, reprojected from ETRS89 / UTM zone 33N to WGS 84 (EPSG:4326), attribution label added. Both 3000 × 3000 exports have matching georeferencing. White corner areas contain no mapped data. For import and coordinate practice; consult up-to-date official sources before field navigation. No endorsement implied.
