@@ -469,3 +469,32 @@ test('all 24 localized GeoTIFF pages preserve the known campaign through guide, 
     assert.equal(rewriteHref('downloads/mapnero-practice-map.tif', entry.href), 'downloads/mapnero-practice-map.tif');
   }
 });
+
+test('all 24 QGIS guide locales retain the known source to both stores and leave sample downloads alone', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const root = path.join(__dirname, '..');
+  const files = fs.readdirSync(root).filter(name => /^qgis-mobile-fieldwork(?:-[a-z-]+)?\.html$/.test(name));
+  assert.equal(files.length,24);
+  for (const file of files) {
+    const guide = new URL(rewriteHref(file+'#sample-files','https://www.mapnero.com/guides.html?mn_campaign=linkedin_profile'));
+    assert.equal(guide.searchParams.get('mn_campaign'),'linkedin_profile',file);
+    assert.equal(guide.hash,'#sample-files');
+    const html=fs.readFileSync(path.join(root,file),'utf8');
+    const locale=file.replace(/^qgis-mobile-fieldwork-?/,'').replace('.html','');
+    const playLinks=[...html.matchAll(/href="(https:\/\/play\.google\.com\/store\/apps\/details[^"<>]+)"/g)];
+    assert.ok(playLinks.length,file);
+    for(const [,raw] of playLinks) {
+      const previous=new URL(raw.replaceAll('&amp;','&'));
+      const tracked=new URL(rewriteHref(previous.href,guide.href));
+      assert.equal(tracked.searchParams.get('id'),'com.thenerolabs.mapnero');
+      assert.equal(tracked.searchParams.get('utm_source'),'linkedin');
+      assert.equal(tracked.searchParams.get('utm_campaign'),'linkedin_profile');
+      if(locale) assert.ok(tracked.searchParams.get('hl'),file);
+      assert.equal(tracked.searchParams.get('hl'),previous.searchParams.get('hl'));
+    }
+    assert.equal(new URL(rewriteHref(apple,guide.href)).searchParams.get('ct'),'linkedin_profile');
+    const sample='assets/field-guides/qgis-three-points/QGIS-GeoJSON-3points.geojson';
+    assert.equal(rewriteHref(sample,guide.href),sample);
+  }
+});
