@@ -5235,18 +5235,20 @@ Langkah impor untuk Android dan iPhone Panduan GeoTIFF Lihat video panduan GeoPD
 Simpan cadangan. Ekspor satu contoh kecil terlebih dahulu. Avenza mendokumentasikan ekspor unsur peta dalam KML/KMZ dan GPX. Pilihan format bergantung pada jenis data. Setelah impor, periksa posisi, jumlah unsur, dan atribut yang dibutuhkan.
 Petunjuk ekspor Avenza (bahasa Inggris) Panduan memeriksa data lapangan dari QGIS
 
-## Best Free Offline GeoPDF Apps in 2026 | MapNero
+## Best Free Offline GeoPDF Viewer Apps (2026) | MapNero
 
 Source: https://www.mapnero.com/best-free-offline-geopdf-apps.html
 
-Compare five apps for offline GeoPDF use. Check which ones let you import your own map files for free and download a practice GeoPDF.
+Compare six offline GeoPDF viewer apps for iPhone and Android. See free map-import limits and try MapNero with a free GeoPDF sample.
 
-## Best free offline GeoPDF apps in 2026
+## Best free offline GeoPDF viewer apps in 2026
 
 If you already have a GeoPDF, check whether the free plan lets you import that file and reopen it offline. Some free apps limit custom imports or reserve them for a subscription.
 
 With MapNero Free, you can import your own supported GeoPDF and GeoTIFF maps without a map-count limit. Reopen them offline on iPhone or Android, record GPS tracks, save field points and measure distance and area.
 Download on the App Store Get it on Google Play Download the sample GeoPDF
+
+GeoPDF import guides in 24 languages
 
 Printable quick starts · iPhone (PDF) · Android (PDF)
 
@@ -5256,7 +5258,7 @@ By The Nero Labs, the developer of MapNero. This comparison uses published featu
 
 #### MapNero for a library of your own maps
 
-MapNero fits a workflow where you already have several maps and want to keep using them in the field. Multi-page PDF import on Apple platforms requires Pro. Offline basemap downloads have separate plan limits.
+MapNero fits a workflow where you already have several maps and want to keep using them in the field. MapNero Free is ad-free. Multi-page PDF import on Apple platforms requires Pro. Offline basemap downloads have separate plan limits.
 App Store listingGoogle Play listing
 
 Read independent coverage of MapNero for two examples of using your own maps.
