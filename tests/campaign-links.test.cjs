@@ -422,3 +422,16 @@ test('pricing and video links retain their default campaign and honor an incomin
     assert.equal(new URL(rewriteHref(play, pricing)).searchParams.get('utm_campaign'), campaign);
   }
 });
+
+test('Nordic download pages and regional sample links retain the campaign', () => {
+  for (const [locale, anchor] of [['nb', 'n50-sample'], ['sv', 'local-satellite-map'], ['da', 'local-satellite-map'], ['fi', 'local-satellite-map']]) {
+    const source = 'https://www.mapnero.com/?mn_campaign=linkedin_profile';
+    const localized = rewriteHref(`start-${locale}.html#download`, source);
+    assert.equal(new URL(localized).searchParams.get('mn_campaign'), 'linkedin_profile');
+    const sample = new URL(rewriteHref(`geopdf-maps-${locale}.html#${anchor}`, localized));
+    assert.equal(sample.hash, `#${anchor}`);
+    assert.equal(sample.searchParams.get('mn_campaign'), 'linkedin_profile');
+    assert.equal(new URL(rewriteHref(apple, sample)).searchParams.get('ct'), 'linkedin_profile');
+    assert.equal(new URL(rewriteHref(play, sample)).searchParams.get('utm_campaign'), 'linkedin_profile');
+  }
+});
