@@ -376,7 +376,8 @@ test('homepage language links use the same campaign on the actual store badges',
   const { join } = require('node:path');
   const read = (name) => readFileSync(join(__dirname, '..', name), 'utf8');
   const links = [...read('index.html').matchAll(/href="(start[^"]*\?mn_campaign=website_home#download)" lang=/g)];
-  assert.equal(links.length, 20);
+  assert.equal(links.length, 24);
+  assert.equal(new Set(links.map(([, href]) => href)).size, 24);
 
   for (const [, href] of links) {
     const page = new URL(href, 'https://www.mapnero.com/');
