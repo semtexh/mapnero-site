@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://www.mapnero.com/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mapnero.com/guides.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.mapnero.com/guides.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/demo.html</loc></url>
   <url><loc>https://www.mapnero.com/support.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mapnero.com/press.html</loc><lastmod>2026-12-06</lastmod></url>
@@ -29,11 +29,11 @@
   <url><loc>https://www.mapnero.com/geopdf-maps-id.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/geopdf-maps-es.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/geopdf-maps-pt-br.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://www.mapnero.com/geotiff-maps-fr.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://www.mapnero.com/geotiff-maps.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://www.mapnero.com/geotiff-maps-id.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mapnero.com/geotiff-maps-es.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://www.mapnero.com/geotiff-maps-pt-br.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-fr.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-id.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-es.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-pt-br.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/offline-gps-tracks.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork-fr.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/qgis-mobile-fieldwork.html</loc><lastmod>2026-12-22</lastmod></url>
@@ -134,5 +134,24 @@
   <url><loc>https://www.mapnero.com/start-sv.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/start-da.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://www.mapnero.com/start-fi.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-af.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-ar.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-da.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-de.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-el.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-fi.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-hi.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-it.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-ja.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-ko.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-ms.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-nb.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-pl.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-ru.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-sv.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-tr.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-uk.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-ur.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://www.mapnero.com/geotiff-maps-zh-hans.html</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
 
