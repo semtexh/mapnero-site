@@ -436,3 +436,36 @@ test('Nordic download pages and regional sample links retain the campaign', () =
     assert.equal(new URL(rewriteHref(play, sample)).searchParams.get('utm_campaign'), 'linkedin_profile');
   }
 });
+
+test('all 24 localized GeoTIFF pages preserve the known campaign through guide, language and both stores', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const root = path.join(__dirname, '..');
+  const names = fs.readdirSync(root).filter(name => /^geotiff-maps(?:-[a-z-]+)?\.html$/.test(name));
+  assert.equal(names.length, 24);
+  for (const name of names) {
+    const guide = 'https://www.mapnero.com/guides.html?mn_campaign=linkedin_profile';
+    const entry = new URL(rewriteHref(name + '#practice-map', guide));
+    assert.equal(entry.searchParams.get('mn_campaign'), 'linkedin_profile', name);
+    assert.equal(entry.hash, '#practice-map');
+    const html = fs.readFileSync(path.join(root, name), 'utf8');
+    const locale = name.replace(/^geotiff-maps-?/, '').replace('.html', '');
+    for (const [, raw] of html.matchAll(/href="(https:\/\/play\.google\.com\/store\/apps\/details[^"<>]+)"/g)) {
+      const store = new URL(raw.replaceAll('&amp;', '&'));
+      const tracked = new URL(rewriteHref(store.href, entry.href));
+      assert.equal(tracked.searchParams.get('id'), 'com.thenerolabs.mapnero');
+      assert.equal(tracked.searchParams.get('utm_campaign'), 'linkedin_profile');
+      assert.equal(tracked.searchParams.get('utm_source'), 'linkedin');
+      if (locale) {
+        const start = fs.readFileSync(path.join(root, `start-${locale}.html`), 'utf8');
+        const localeLink = start.match(/href="(https:\/\/play\.google\.com\/store\/apps\/details[^"<>]+)"/);
+        assert.ok(localeLink, name);
+        const expected = new URL(localeLink[1].replaceAll('&amp;', '&')).searchParams.get('hl');
+        assert.equal(tracked.searchParams.get('hl'), expected, name);
+      }
+      assert.equal(tracked.searchParams.get('hl'), store.searchParams.get('hl'));
+    }
+    assert.equal(new URL(rewriteHref(apple, entry.href)).searchParams.get('ct'), 'linkedin_profile');
+    assert.equal(rewriteHref('downloads/mapnero-practice-map.tif', entry.href), 'downloads/mapnero-practice-map.tif');
+  }
+});
