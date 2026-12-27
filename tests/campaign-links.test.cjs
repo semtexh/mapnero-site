@@ -498,3 +498,24 @@ test('all 24 QGIS guide locales retain the known source to both stores and leave
     assert.equal(rewriteHref(sample,guide.href),sample);
   }
 });
+
+test('Traditional Chinese classroom keeps Taiwan locale and campaign attribution', () => {
+  const source = 'https://www.mapnero.com/geopdf-classroom.html?mn_campaign=geopdf_classroom';
+  const localized = rewriteHref('geopdf-classroom-zh-hant.html#fieldwork', source);
+  assert.equal(new URL(localized).hash, '#fieldwork');
+  assert.equal(new URL(localized).searchParams.get('mn_campaign'), 'geopdf_classroom');
+  assert.equal(new URL(rewriteHref(apple, localized)).searchParams.get('ct'), 'geopdf_classroom');
+  const google = new URL(rewriteHref(play + '&hl=zh-TW', localized));
+  assert.equal(google.searchParams.get('hl'), 'zh-TW');
+  assert.equal(google.searchParams.get('utm_campaign'), 'geopdf_classroom');
+  const localCampaign = 'geopdf_classroom_zh_hant';
+  const direct = 'https://www.mapnero.com/geopdf-classroom-zh-hant.html?mn_campaign=' + localCampaign;
+  assert.equal(new URL(rewriteHref(apple, direct)).searchParams.get('ct'), localCampaign);
+  assert.equal(new URL(rewriteHref(play + '&hl=zh-TW', direct)).searchParams.get('utm_campaign'), localCampaign);
+  assert.equal(rewriteHref('https://gis.ardswc.gov.tw/', direct), 'https://gis.ardswc.gov.tw/');
+  assert.equal(rewriteHref('downloads/mapnero-practice-map.pdf', direct), 'downloads/mapnero-practice-map.pdf');
+  const html = require('node:fs').readFileSync(require('node:path').join(__dirname,'../geopdf-classroom-zh-hant.html'),'utf8');
+  assert.match(html, /<html lang="zh-Hant"/);
+  assert.match(html, /ct=geopdf_classroom_zh_hant/);
+  assert.match(html, /hl=zh-TW&amp;utm_source=mapnero_website&amp;utm_campaign=geopdf_classroom_zh_hant/);
+});
