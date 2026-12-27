@@ -13,7 +13,7 @@ MapNero is free to download on iPhone, iPad, Android and Mac. The Free plan has 
 - [Download on the App Store](https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&ct=github_readme&mt=8)
 - [Get it on Google Play](https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&utm_source=github&utm_campaign=github_readme)
 - [Get the free GeoPDF practice map and import steps](https://www.mapnero.com/geopdf-maps.html?mn_campaign=github_readme#practice-map)
-- [Read the GeoPDF guide in your language](https://www.mapnero.com/guides.html?mn_campaign=github_readme#geopdf-languages) (24 guide languages)
+- [Read the GeoPDF guide in your language](https://www.mapnero.com/guides.html?mn_campaign=github_readme#geopdf-languages) (25 guide languages)
 
 ### Real maps to try
 
@@ -42,8 +42,9 @@ Use two PDFs of the same fictional map to see which one contains a geographic re
 | Svenska | [Practice pack (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-sv.zip) | [Exercise](https://www.mapnero.com/geopdf-maps-sv.html?mn_campaign=github_readme#practice-map) | [iPhone](https://www.mapnero.com/downloads/mapnero-iphone-first-map-sv.pdf) · [Android](https://www.mapnero.com/downloads/mapnero-android-first-map-sv.pdf) |
 | Dansk | [Practice pack (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-da.zip) | [Exercise](https://www.mapnero.com/geopdf-maps-da.html?mn_campaign=github_readme#practice-map) | [iPhone](https://www.mapnero.com/downloads/mapnero-iphone-first-map-da.pdf) · [Android](https://www.mapnero.com/downloads/mapnero-android-first-map-da.pdf) |
 | Suomi | [Practice pack (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-fi.zip) | [Exercise](https://www.mapnero.com/geopdf-maps-fi.html?mn_campaign=github_readme#practice-map) | [iPhone](https://www.mapnero.com/downloads/mapnero-iphone-first-map-fi.pdf) · [Android](https://www.mapnero.com/downloads/mapnero-android-first-map-fi.pdf) |
+| 繁體中文 | [練習包 (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-practice-pack-zh-hant.zip) | [課堂與臺灣實地調查](https://www.mapnero.com/geopdf-classroom-zh-hant.html?mn_campaign=github_readme) | [iPhone](https://www.mapnero.com/downloads/mapnero-iphone-first-map-zh-hant.pdf) · [Android](https://www.mapnero.com/downloads/mapnero-android-first-map-zh-hant.pdf) |
 
-[All 48 printable quick-start sheets in 24 languages (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-print-guides-24-languages.zip).
+[All 50 printable quick-start sheets in 25 languages (ZIP)](https://www.mapnero.com/downloads/mapnero-geopdf-print-guides-25-languages.zip).
 
 ## Forestry video walkthrough
 

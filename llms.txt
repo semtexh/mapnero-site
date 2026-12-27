@@ -179,3 +179,11 @@ The following access levels apply to iOS where the modules are enabled. [Safety 
 - [QGIS på mobilen: feltdata offline | MapNero](https://www.mapnero.com/qgis-mobile-fieldwork-da.html): Prøv et gratis QGIS-eksempel med tre punkter i MapNero. Importér GeoJSON, kontrollér koordinater og attributter, og test eksport.
 
 - [QGIS mobiilissa: paikkatiedot offline | MapNero](https://www.mapnero.com/qgis-mobile-fieldwork-fi.html): Kokeile MapNerossa ilmaista kolmen pisteen QGIS-esimerkkiä. Tuo GeoJSON-tiedosto, tarkista koordinaatit ja ominaisuustiedot sekä testaa vienti.
+
+
+## Traditional Chinese (繁體中文)
+- [下載 MapNero](https://www.mapnero.com/start-zh-hant.html)
+- [離線開啟 GeoPDF](https://www.mapnero.com/geopdf-maps-zh-hant.html)
+- [離線開啟 GeoTIFF](https://www.mapnero.com/geotiff-maps-zh-hant.html)
+- [QGIS 現地調查](https://www.mapnero.com/qgis-mobile-fieldwork-zh-hant.html)
+- [免費 GeoPDF 課堂與臺灣實地調查](https://www.mapnero.com/geopdf-classroom-zh-hant.html)
