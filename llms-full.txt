@@ -76,12 +76,12 @@ App Store Google Play
 #### Open a GeoPDF map
 
 Import your map and check its position before fieldwork. Compare a GeoPDF and a plain PDF.
-English Español Português (Brasil) Bahasa Indonesia Français Deutsch Türkçe العربية 日本語 한국어 Italiano Polski Bahasa Melayu Afrikaans हिन्दी Русский 简体中文 Українська اردو Ελληνικά
+English Español Português (Brasil) Bahasa Indonesia Français Deutsch Türkçe العربية 日本語 한국어 Italiano Polski Bahasa Melayu Afrikaans हिन्दी Русский 简体中文 Українська اردو Ελληνικά Norsk (bokmål) Svenska Dansk Suomi
 
-GeoPDF classroom exercise
+GeoPDF classroom exercise in 24 languages
 
-Download the practice packs and print sheets
-English Español Português (Brasil) Bahasa Indonesia Français Türkçe Deutsch العربية
+Download the practice packs and 48 print sheets
+English Español Português (Brasil) Bahasa Indonesia Français Türkçe Deutsch العربية Norsk (bokmål) Svenska Dansk Suomi Italiano Afrikaans Ελληνικά Bahasa Melayu Polski Русский Українська हिन्दी اردو 日本語 한국어 简体中文
 
 #### Bring a GeoTIFF map
 
@@ -3662,7 +3662,7 @@ Comparer les applications GeoPDF gratuites
 
 ### Quel PDF contient un géoréférencement ?
 
-Télécharger les fiches à imprimer dans les 20 langues
+Télécharger les dossiers d’exercice et les fiches à imprimer dans les 24 langues
 
 Vous souhaitez plutôt transférer des points et leurs attributs ? Essayez le fichier GeoJSON du guide QGIS.
 Télécharger le dossier d’exercice (ZIP) Télécharger la fiche à imprimer (PDF)
@@ -5877,16 +5877,16 @@ Source: https://www.mapnero.com/start-zh-hans.html
 
 Source: https://www.mapnero.com/geopdf-classroom.html
 
-Download a free GeoPDF classroom exercise in eight languages. Compare the same map as a GeoPDF and a plain PDF, with printable iPhone and Android guides.
+Download free GeoPDF classroom practice packs in 24 languages. Compare the same map as a GeoPDF and a plain PDF, with 48 printable iPhone and Android quick-start sheets.
 
 ## A free GeoPDF exercise for your class
 
 Give learners two PDFs of the same fictional island. Import the GeoPDF, compare three known reference points and reopen it in airplane mode. Then open the plain PDF and compare what happens.
 Download on the App Store Get it on Google Play
 
-Choose a language for the instructions. Each ZIP contains both maps, an optional GPX track and printable quick starts for iPhone and Android. The labels on the practice map are in English.
+Choose from 24 languages for the instructions. Each ZIP contains both maps, an optional GPX track and printable quick starts for iPhone and Android. The labels on the practice map are in English.
 
-Download all 40 print sheets in 20 languages (ZIP, 3.2 MB)
+Download all 48 print sheets in 24 languages (ZIP, 4.0 MB)
 GeoPDF practice files by language
 
 | Language | Pack | Guide | Print sheets
@@ -5907,31 +5907,37 @@ GeoPDF practice files by language
 
 | العربية | ZIP | Exercise | iPhone · Android
 
-### More printable quick starts
+| Norsk (bokmål) | ZIP | Exercise | iPhone · Android
 
-- Italiano · iPhone (PDF) · Android (PDF)
+| Svenska | ZIP | Exercise | iPhone · Android
 
-- Afrikaans · iPhone PDF · Android PDF
+| Dansk | ZIP | Exercise | iPhone · Android
 
-- Ελληνικά · iPhone PDF · Android PDF
+| Suomi | ZIP | Exercise | iPhone · Android
 
-- Bahasa Melayu · iPhone PDF · Android PDF
+| Italiano | ZIP | Exercise | iPhone (PDF) · Android (PDF)
 
-- Polski · iPhone (PDF) · Android (PDF)
+| Afrikaans | ZIP | Exercise | iPhone PDF · Android PDF
 
-- Русский · iPhone (PDF) · Android (PDF)
+| Ελληνικά | ZIP | Exercise | iPhone PDF · Android PDF
 
-- Українська · iPhone (PDF) · Android (PDF)
+| Bahasa Melayu | ZIP | Exercise | iPhone PDF · Android PDF
 
-- हिन्दी · iPhone (PDF) · Android (PDF)
+| Polski | ZIP | Exercise | iPhone (PDF) · Android (PDF)
 
-- اردو · iPhone (PDF) · Android (PDF)
+| Русский | ZIP | Exercise | iPhone (PDF) · Android (PDF)
 
-- 日本語 · iPhone (PDF) · Android (PDF)
+| Українська | ZIP | Exercise | iPhone (PDF) · Android (PDF)
 
-- 한국어 · iPhone (PDF) · Android (PDF)
+| हिन्दी | ZIP | Exercise | iPhone (PDF) · Android (PDF)
 
-- 简体中文 · iPhone (PDF) · Android (PDF)
+| اردو | ZIP | Exercise | iPhone (PDF) · Android (PDF)
+
+| 日本語 | ZIP | Exercise | iPhone (PDF) · Android (PDF)
+
+| 한국어 | ZIP | Exercise | iPhone (PDF) · Android (PDF)
+
+| 简体中文 | ZIP | Exercise | iPhone (PDF) · Android (PDF)
 
 ### What learners should check
 
@@ -6307,6 +6313,8 @@ App Storeからダウンロード Google Playで入手
 
 - MapNeroで地図の追加画面を開き、PDF地図のインポートを選んでファイルを指定します。
 
+練習用一式をダウンロード (ZIP)
+
 ### 地図の位置とオフライン表示を確認する
 
 地図を開き、A・B・Cの位置を表の座標と比べます。座標はWGS 84（EPSG:4326）の十進度です。
@@ -6358,6 +6366,8 @@ App Store에서 다운로드 Google Play에서 다운로드
 
 - MapNero에서 지도 추가 화면을 열고 PDF 지도 가져오기를 선택한 후 파일을 지정합니다.
 
+전체 연습 패키지 다운로드 (ZIP)
+
 ### 지도 위치와 오프라인 표시 확인하기
 
 지도를 열고 세 기준점의 좌표를 아래 값과 비교합니다. 좌표는 WGS 84(EPSG:4326) 십진수 도 단위입니다.
@@ -6407,6 +6417,8 @@ Guide rapide da stampare: iPhone (PDF) · Android (PDF).
 - Salva il PDF sul dispositivo.
 
 - In MapNero, apri la schermata per aggiungere una mappa, scegli l’importazione delle mappe PDF e seleziona il file.
+
+Scarica il pacchetto di esercitazione completo (ZIP)
 
 ### Verifica la posizione e l’accesso offline
 
@@ -6458,6 +6470,8 @@ Skrócone instrukcje do druku: iPhone (PDF) · Android (PDF).
 
 - W MapNero otwórz ekran dodawania mapy, wybierz import mapy PDF i wskaż plik.
 
+Pobierz pełny pakiet ćwiczeniowy (ZIP)
+
 ### Sprawdź położenie i dostęp offline
 
 Otwórz mapę i porównaj współrzędne punktów A, B i C z wartościami poniżej. Podano je w stopniach dziesiętnych w układzie WGS 84 (EPSG:4326).
@@ -6505,6 +6519,8 @@ Simpan PDF dalam aplikasi Files. Buka skrin import peta dalam MapNero dan pilih 
 
 Simpan PDF pada peranti. Buka skrin tambah peta dalam MapNero, pilih import peta PDF dan pilih fail tersebut.
 
+Muat turun pakej latihan lengkap (ZIP)
+
 ### Semak kedudukan dan akses luar talian
 
 Bandingkan kedudukan A, B dan C dengan koordinat rujukan dalam darjah perpuluhan WGS 84 (EPSG:4326).
@@ -6550,6 +6566,8 @@ Stoor die PDF in die Files-toepassing. Maak die kaartinvoerskerm in MapNero oop 
 #### Android
 
 Stoor die PDF op jou toestel. Maak die skerm om ’n kaart by te voeg in MapNero oop, kies die opsie vir PDF-kaartinvoer en kies die lêer.
+
+Laai die volledige oefenpakket af (ZIP)
 
 ### Kontroleer die ligging en toets die kaart vanlyn
 
@@ -6597,6 +6615,8 @@ PDF को Files ऐप में सहेजें। MapNero में मा
 
 PDF डिवाइस पर सहेजें। MapNero में मानचित्र जोड़ने की स्क्रीन खोलें, PDF मानचित्र आयात का विकल्प और फिर फ़ाइल चुनें।
 
+पूरा अभ्यास पैक डाउनलोड करें (ZIP)
+
 ### स्थिति और ऑफ़लाइन पहुँच जाँचें
 
 बिंदु A, B और C के निर्देशांकों की नीचे दिए मानों से तुलना करें। मान WGS 84 (EPSG:4326) में दशमलव डिग्री हैं।
@@ -6642,6 +6662,8 @@ Source: https://www.mapnero.com/geopdf-maps-ru.html
 #### Android
 
 Сохраните PDF на устройстве. Откройте экран добавления карт в MapNero, выберите импорт карты PDF и укажите файл.
+
+Скачать полный набор для практики (ZIP)
 
 ### Проверьте положение карты и доступ офлайн
 
@@ -6689,6 +6711,8 @@ Source: https://www.mapnero.com/geopdf-maps-zh-hans.html
 
 将 PDF 保存到设备。在 MapNero 中打开添加地图界面，选择导入 PDF 地图，然后选择文件。
 
+下载完整练习包 (ZIP)
+
 ### 核对地图位置并测试离线访问
 
 将 A、B、C 三点的坐标与下表比较。坐标采用 WGS 84（EPSG:4326）十进制度。
@@ -6734,6 +6758,8 @@ Source: https://www.mapnero.com/geopdf-maps-uk.html
 #### Android
 
 Збережіть PDF на пристрої. У MapNero відкрийте екран додавання карт, виберіть імпорт карти PDF і вкажіть файл.
+
+Завантажити повний набір для вправи (ZIP)
 
 ### Перевірте положення карти й доступ офлайн
 
@@ -6781,6 +6807,8 @@ PDF کو Files ایپ میں محفوظ کریں۔ MapNero میں نقشہ در�
 
 PDF اپنے ڈیوائس پر محفوظ کریں۔ MapNero میں نقشہ شامل کرنے کی اسکرین کھولیں، PDF نقشہ درآمد کرنے کا اختیار منتخب کریں اور فائل چنیں۔
 
+مکمل مشقی پیک ڈاؤن لوڈ کریں (ZIP)
+
 ### نقشے کی جگہ اور آف لائن رسائی کی جانچ کریں
 
 نقاط A، B اور C کے محددات کو نیچے دی گئی قدروں سے ملائیں۔ قدریں WGS 84 (EPSG:4326) میں اعشاری درجوں میں ہیں۔
@@ -6826,6 +6854,8 @@ Source: https://www.mapnero.com/geopdf-maps-el.html
 #### Android
 
 Αποθηκεύστε το PDF στη συσκευή. Ανοίξτε την οθόνη προσθήκης χαρτών στο MapNero, επιλέξτε εισαγωγή χάρτη PDF και διαλέξτε το αρχείο.
+
+Κατεβάστε το πλήρες πακέτο εξάσκησης (ZIP)
 
 ### Έλεγχος θέσης και πρόσβασης εκτός σύνδεσης
 
@@ -6980,6 +7010,8 @@ Prøv et øvelseskort
 
 Øvelseskortet viser en fiktiv ø med engelske etiketter og trykte referencepunkter. Brug det til at teste importen. Det er ikke beregnet til navigation.
 
+Download hele øvelsespakken (ZIP)
+
 Sådan åbner du kortet
 
 Gem GeoPDF-filen på telefonen.
@@ -7005,6 +7037,8 @@ Ladatuilla taustakartoilla on erilliset tilausrajat. Monisivuisten PDF-tiedostoj
 Kokeile harjoituskarttaa
 
 Harjoituskartta esittää kuvitteellista saarta. Kartan merkinnät ovat englanniksi ja siinä on painetut vertailupisteet. Käytä sitä tuonnin testaamiseen. Se ei sovellu navigointiin.
+
+Lataa koko harjoituspaketti (ZIP)
 
 Näin avaat kartan
 
@@ -7032,6 +7066,8 @@ Prøv et øvingskart
 
 Øvingskartet viser en fiktiv øy, med engelske etiketter og trykte referansepunkter. Bruk det til å teste import, ikke til navigasjon.
 
+Last ned komplett øvingspakke (ZIP)
+
 Slik åpner du kartet
 
 Lagre GeoPDF-filen på telefonen.
@@ -7057,6 +7093,8 @@ Nedladdade baskartor har separata abonnemangsgränser. Import av flersidiga PDF-
 Prova en övningskarta
 
 Övningskartan visar en fiktiv ö med engelska etiketter och tryckta referenspunkter. Använd den för att prova importen. Den är inte avsedd för navigering.
+
+Ladda ner hela övningspaketet (ZIP)
 
 Så öppnar du kartan
 
