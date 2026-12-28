@@ -7210,7 +7210,7 @@ Source: https://www.mapnero.com/qgis-mobile-fieldwork-zh-hant.html
 
 Source: https://www.mapnero.com/geopdf-classroom-zh-hant.html
 
-繁體中文免費 GeoPDF 教學：比較一般 PDF 與 GeoPDF、檢查座標、離線定位、記錄航跡、採集現地資料，以及使用臺灣 BigGIS 地圖進行實作。
+繁體中文免費 GeoPDF 教學：比較一般 PDF 與 GeoPDF、檢查座標、離線定位、記錄航跡、蒐集現地資料，以及使用臺灣 BigGIS 地圖進行實作。
 
 下載繁體中文練習包（ZIP） · iPhone (PDF) · Android (PDF)
 

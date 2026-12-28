@@ -177,3 +177,31 @@ test('all three printable archives preserve the exact locale sheets and PDF byte
     for (const [name, source] of expected) assert.deepEqual(entries.get(name), fs.readFileSync(path.join(root, source)), name);
   }
 });
+
+test('all 25 individual practice packs contain the exact standalone guides and shared exercises', () => {
+  const readmes = { de: 'LIES-MICH.txt', fr: 'LISEZ-MOI.txt', es: 'LEEME.txt',
+    'pt-BR': 'LEIA-ME.txt', id: 'BACA-DULU.txt', tr: 'ONCE-OKU.txt', ar: 'اقرأني.txt' };
+  for (const lang of langs) {
+    const file = pack(lang);
+    const entries = zipEntries(file);
+    assert.ok(entries.get(readmes[lang] || 'START-HERE.txt')?.length > 0, file);
+    const sources = [
+      pdf(lang, 'iphone'), pdf(lang, 'android'),
+      'downloads/mapnero-practice-map.pdf',
+      'downloads/mapnero-practice-map-plain.pdf',
+      'downloads/mapnero-practice-track.gpx'
+    ];
+    if (!readmes[lang]) sources.push('downloads/mapnero-practice-map-readme.txt');
+    for (const source of sources) {
+      const member = path.basename(source);
+      assert.deepEqual(entries.get(member), fs.readFileSync(path.join(root, source)), file + ': ' + member);
+    }
+  }
+});
+
+test('Traditional Chinese classroom names the English screenshot import controls', () => {
+  const source = read('geopdf-classroom-zh-hant.html');
+  assert.match(source, /Import Map，再選擇 Select from Files/);
+  assert.match(source, /Add Map，再選擇 Import PDF Map（匯入 PDF 地圖）/);
+  assert.match(source, /關閉 Wi-Fi 與行動數據/);
+});

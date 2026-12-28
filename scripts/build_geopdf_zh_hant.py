@@ -20,10 +20,10 @@ with zipfile.ZipFile(downloads/'mapnero-geopdf-practice-pack-zh-hans.zip') as z:
 font_dir=Path(os.environ.get('MAPNERO_CJK_FONT_DIR','/usr/share/fonts/opentype/noto'))
 texts={
 'iphone': '在 MapNero 開啟 Import Map，選擇 Select from Files，從「檔案」App 選取下載的 GeoPDF，儲存並開啟地圖。',
-'android': '在 MapNero 開啟 Add Map，選擇匯入 PDF 地圖，再選取已下載的檔案。匯入完成後開啟地圖。'}
+'android': '在 MapNero 開啟 Add Map，選擇 Import PDF Map（匯入 PDF 地圖），再選取檔案並開啟地圖。'}
 title='GeoPDF 快速入門'
-steps=[('1. 下載練習地圖','開啟練習頁面並儲存免費 GeoPDF。地圖為虛構島嶼，僅供練習，不可用於導航。'),('2. 匯入 GeoPDF',''),('3. 核對座標並離線重新開啟','核對 A、B、C 三點（WGS 84 / EPSG:4326）。\n開啟飛航模式，從地圖庫重新開啟地圖，確認仍可顯示。')]
-labels=['MapNero',title,'iPhone','Android','截圖為英文介面示例。','北緯','東經','A  0.0060°  /  0.0044°','B  0.0084°  /  0.0082°','C  0.0138°  /  0.0144°','開啟繁體中文練習頁面','免費下載 MapNero（無廣告）','https://www.mapnero.com/geopdf-classroom-zh-hant.html','https://www.mapnero.com/start-zh-hant.html','GeoPDF 與一般 PDF 外觀可能相同；只有具地理參考資訊的檔案可以按座標定位。']
+steps=[('1. 下載練習地圖','開啟練習頁面並儲存免費 GeoPDF。地圖為虛構島嶼，僅供練習，不可用於導航。'),('2. 匯入 GeoPDF',''),('3. 核對座標並離線重新開啟','核對 A、B、C 三點（WGS 84 / EPSG:4326）。\n開啟飛航模式並關閉 Wi-Fi，再從地圖庫重新開啟地圖，確認仍可顯示。')]
+labels=['MapNero',title,'iPhone','Android','畫面為英文介面範例。','北緯','東經','A  0.0060°  /  0.0044°','B  0.0084°  /  0.0082°','C  0.0138°  /  0.0144°','開啟繁體中文練習頁面','免費下載 MapNero（無廣告）','https://www.mapnero.com/geopdf-classroom-zh-hant.html','https://www.mapnero.com/start-zh-hant.html','GeoPDF 與一般 PDF 外觀可能相同；只有具地理參考資訊的檔案可以按座標定位。']
 textall=''.join(labels+list(texts.values())+[x for step in steps for x in step])
 for weight in ['Regular','Bold']:
     collection=TTCollection(font_dir/f'NotoSansCJK-{weight}.ttc')
@@ -65,7 +65,7 @@ for platform in ['iphone','android']:
     ref=original[0].get_images()[0][0]; im=original.extract_image(ref)
     scale=min(265/im['width'],125/im['height']);w=im['width']*scale;h=im['height']*scale
     p.insert_image(fitz.Rect(46,288,46+w,288+h),stream=im['image'])
-    txt(p,(46,433),'截圖為英文介面示例。',10)
+    txt(p,(46,433),'畫面為英文介面範例。',10)
     txt(p,(46,466),steps[2][0],14,True);box(p,fitz.Rect(46,478,549,535),steps[2][1],12)
     txt(p,(46,552),'北緯 / 東經',11,True)
     txt(p,(46,571),'A  0.0060°  /  0.0044°',11);txt(p,(211,571),'B  0.0084°  /  0.0082°',11);txt(p,(376,571),'C  0.0138°  /  0.0144°',11)
@@ -79,7 +79,7 @@ for platform in ['iphone','android']:
     chk[0].get_pixmap(matrix=fitz.Matrix(1.4,1.4)).save(out/f'{platform}.png')
 start='''MapNero · GeoPDF
 
-解壓縮 ZIP，按照適用於手機的指南操作。匯入 GeoPDF，核對 A、B、C 三個參考點，然後在飛航模式下重新開啟地圖。再開啟一般 PDF 比較差異。地圖和 GPX 航跡均為虛構，僅供練習，不可用於導航。
+解壓縮 ZIP，按照適用於手機的指南操作。匯入 GeoPDF，核對 A、B、C 三個參考點，開啟飛航模式並關閉 Wi-Fi，再重新開啟地圖。再開啟一般 PDF 比較差異。地圖和 GPX 航跡均為虛構，僅供練習，不可用於導航。
 
 WGS 84 / EPSG:4326
 A: 0.0060 N, 0.0044 E
