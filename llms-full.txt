@@ -209,7 +209,7 @@ Get help with MapNero maps, GPS and field data. Read the user guides or report a
 Need help, found a bug, or have a feature request?
 
 Send us an email and we'll get back to you.
-Open User Guides Email Support or write to support@mapnero.com
+Open User Guides Email Support or write to support@thenerolabs.com
 
 Response time: usually within 1–2 business days.
 
@@ -648,7 +648,7 @@ Service: MapNero
 
 Developer: The Nero Labs / Serhan UCAR
 
-Privacy contact: support@mapnero.com
+Privacy contact: support@thenerolabs.com
 
 ### How to request deletion
 
@@ -661,7 +661,7 @@ Privacy contact: support@mapnero.com
 - After verification, we aim to complete the request within 30 days and will confirm the outcome by email.
 Request account deletion
 
-If the button does not open your email app, write to support@mapnero.com.
+If the button does not open your email app, write to support@thenerolabs.com.
 
 ### What will be deleted
 
@@ -694,7 +694,7 @@ Limited records may be retained where required for security, fraud prevention, b
 
 ### Need help?
 
-For questions about account deletion, data retention or organization-owned records, contact support@mapnero.com. See the MapNero Privacy Policy for more information.
+For questions about account deletion, data retention or organization-owned records, contact support@thenerolabs.com. See the MapNero Privacy Policy for more information.
 
 ## Open a File Geodatabase on Your Phone | MapNero
 
