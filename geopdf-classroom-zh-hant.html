@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6758651027">
+  <title>免費 GeoPDF 教學與臺灣離線地圖實作 | MapNero</title>
+  <meta name="description" content="繁體中文免費 GeoPDF 教學：比較一般 PDF 與 GeoPDF、檢查座標、離線定位、記錄航跡、採集現地資料，以及使用臺灣 BigGIS 地圖進行實作。">
+  <link rel="canonical" href="https://www.mapnero.com/geopdf-classroom-zh-hant.html">
+  <link rel="icon" href="image.png" type="image/png">
+  <link rel="stylesheet" href="assets/geopdf-landing.css?v=20261205-guide-language">
+  <link rel="stylesheet" href="assets/brand-theme.css?v=20261120">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="免費 GeoPDF 教學與臺灣離線地圖實作 | MapNero">
+  <meta property="og:description" content="從課堂練習到實地調查：匯入 GeoPDF、離線使用、記錄航跡及檢查匯出資料。">
+  <meta property="og:url" content="https://www.mapnero.com/geopdf-classroom-zh-hant.html">
+  <meta property="og:image" content="https://www.mapnero.com/assets/home/geopdf-practice-share.jpg">
+  <style>
+    @media print {
+      body.mn-site, body.mn-site * { color: #000 !important; background: #fff !important; box-shadow: none !important; }
+      .nav, .skip, .no-print, footer { display: none !important; }
+      main.wrap { width: auto; max-width: none; padding: 0; margin: 0; }
+      .section { padding: .6em 0; }
+      h1, h2, h3 { break-after: avoid; }
+      table { break-inside: avoid; }
+      a { text-decoration: underline; }
+    }
+  </style>
+</head>
+<body class="mn-site mn-landing">
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="wrap nav">
+    <a class="brand" href="/" aria-label="MapNero"><img src="image.png" width="42" height="42" alt=""><span>Map<span class="gold">Nero</span></span></a>
+    <nav aria-label="語言與教學"><a href="geopdf-classroom.html" lang="en">English</a><a href="geopdf-maps-zh-hans.html" lang="zh-Hans">简体中文</a><a href="guides.html">使用指南（英文）</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="section" aria-labelledby="title">
+      <h1 id="title">免費 GeoPDF 課堂與實地調查練習</h1>
+      <p class="lead">適合 GIS 課程、地理教育、環境調查及野外工作入門。先認識具有地理參考資訊的 PDF，再用真實圖資練習離線定位、現地資料採集及成果檢查。</p>
+      <p>MapNero Free 免費、無廣告，可不限數量匯入自己持有且支援的 GeoPDF 和 GeoTIFF 圖資。底圖下載有獨立限制；部分功能與匯出格式視平台及方案而異。Apple 裝置匯入多頁 PDF 需要 Pro。</p>
+      <p>本頁為繁體中文網頁教材，提供繁體中文 iPhone 與 Android 列印版指南以及練習包。練習地圖標示與截圖為英文；應用程式介面語言及按鈕名稱可能不同。</p>
+      <div class="actions no-print"><a class="button" href="https://apps.apple.com/app/apple-store/id6758651027?pt=128311453&amp;ct=geopdf_classroom_zh_hant&amp;mt=8">App Store 下載</a><a class="button outline" href="https://play.google.com/store/apps/details?id=com.thenerolabs.mapnero&amp;hl=zh-TW&amp;utm_source=mapnero_website&amp;utm_campaign=geopdf_classroom_zh_hant">Google Play 下載</a></div>
+    </section>
+    <section class="section" id="practice-map" aria-labelledby="practice-title">
+      <h2 id="practice-title">單元一：辨識 GeoPDF（約 15 分鐘）</h2>
+      <p>兩個 PDF 顯示同一座虛構島嶼。只有 GeoPDF 儲存可供地圖應用程式使用的地理參考資訊。島嶼位於經緯度 0° 附近，僅供練習，不可用於導航。</p>
+      <div class="actions"><a class="button" href="downloads/mapnero-practice-map.pdf" download>下載練習 GeoPDF</a><a class="button outline" href="downloads/mapnero-practice-map-plain.pdf" download>下載一般 PDF</a><a class="button outline" href="downloads/mapnero-geopdf-practice-pack-zh-hant.zip" download>下載繁體中文練習包（ZIP）</a></div>
+      <ol>
+        <li>用 PDF 閱讀器開啟兩個檔案，觀察格線與標示是否足以判斷地理參考資訊。</li>
+        <li>iPhone／iPad：將 GeoPDF 儲存至「檔案」，在 MapNero 開啟 Import Map 並選取檔案。Android：儲存 GeoPDF，使用 Add Map，再選擇匯入 PDF 地圖。</li>
+        <li>開啟已匯入的 GeoPDF，核對 A、B、C 三點的座標，記下使用的座標參考系統與格式。</li>
+        <li>關閉 Wi-Fi 與行動數據（可用飛航模式），從地圖庫重新開啟地圖並再次核對三點。若需要底圖，請另行確認離線涵蓋範圍和縮放層級。</li>
+        <li>比較一般 PDF 與 GeoPDF。一般 PDF 即使印有座標格線，也不代表具有嵌入式地理參考資訊。若 GPS 顯示不在地圖範圍內，先檢查地圖位置，勿立即判定圖資錯誤。</li>
+      </ol>
+      <div class="reference-points"><table><caption>參考座標：WGS 84（EPSG:4326），十進位度</caption><thead><tr><th scope="col">點位</th><th scope="col">北緯</th><th scope="col">東經</th></tr></thead><tbody>
+        <tr><th scope="row">A</th><td>0.0060°</td><td>0.0044°</td></tr>
+        <tr><th scope="row">B</th><td>0.0084°</td><td>0.0082°</td></tr>
+        <tr><th scope="row">C</th><td>0.0138°</td><td>0.0144°</td></tr>
+      </tbody></table></div>
+      <p>列印版指南：<a href="downloads/mapnero-iphone-first-map-zh-hant.pdf" download>iPhone (PDF)</a> · <a href="downloads/mapnero-android-first-map-zh-hant.pdf" download>Android (PDF)</a></p>
+      <p><a href="geopdf-maps-zh-hant.html">GeoPDF</a> · <a href="geotiff-maps-zh-hant.html">GeoTIFF</a> · <a href="qgis-mobile-fieldwork-zh-hant.html">QGIS</a> · <a href="start-zh-hant.html#download">下載 MapNero</a></p>
+      <p><a href="geopdf-maps.html#classroom-exercise" lang="en">English classroom exercise and GDAL checks</a></p>
+    </section>
+    <section class="section" id="taiwan-field-map" aria-labelledby="taiwan-title">
+      <h2 id="taiwan-title">單元二：準備臺灣真實圖資（約 15 分鐘）</h2>
+      <p>農業部農村發展及水土保持署的 BigGIS 提供圖資服務，其 2022 年官方教學介紹離線 GeoPDF 和 GeoTIFF 的產製方式。</p>
+      <ol>
+        <li>前往 <a href="https://gis.ardswc.gov.tw/">BigGIS 官方網站</a>，參考<a href="https://tech.ardswc.gov.tw/EPaper/Home/EPaper?PaperID=1ab9867f-0c50-4736-809b-f2836e0996f7">官方離線圖資操作教學</a>。確認目前的下載功能、權限與使用條款。</li>
+        <li>選擇熟悉且安全的實習地點，取得允許使用的 GeoPDF 或 GeoTIFF；保留原始檔案。若無法下載，改用其他合法且具地理參考資訊的圖資。</li>
+        <li>在 MapNero 匯入檔案，比對數個已知地標，確認圖資範圍、座標參考系統、日期及細節是否適合實習，再測試離線開啟。</li>
+      </ol>
+      <p>個別 BigGIS 檔案與 MapNero 的相容性仍需實際檢查。本教材僅連結官方圖資來源，未重新散布其圖資，也不代表官方推薦或合作。</p>
+    </section>
+    <section class="section" id="fieldwork" aria-labelledby="field-title">
+      <h2 id="field-title">單元三：現地調查及成果檢查（約 30 分鐘）</h2>
+      <p>在教師或帶隊人員監督下，使用涵蓋實際位置的地圖，在安全、熟悉的地區進行練習。</p>
+      <ol>
+        <li>開啟定位功能，確認裝置已取得定位，並觀察定位精度。需要時開啟適用的定位權限。</li>
+        <li>選擇可編輯圖層，新增三個具名稱的點位，分別記錄簡短的現地觀察。關閉後重新開啟點位，檢查名稱與備註。</li>
+        <li>開始記錄短程 GPS 航跡，結束後儲存並重新開啟，檢查起點、終點、有無中斷。如需背景記錄，另行測試鎖定螢幕時的行為。</li>
+        <li>匯出少量支援的資料，例如 GPX 航跡。在另一個相容應用程式或 QGIS 開啟，檢查位置、數量以及必要的屬性。確認前保留原始資料。</li>
+      </ol>
+      <p><a href="save-field-point.html">點位與備註（英文）</a> · <a href="offline-gps-tracks.html">離線航跡記錄（英文）</a> · <a href="qgis-mobile-fieldwork-zh-hant.html">QGIS 資料交換</a></p>
+      <p>手機定位與地圖讀值不等同測量級精度。請遵守現地安全規定，並準備獨立的導航備援。</p>
+    </section>
+    <section class="section" aria-labelledby="check-title">
+      <h2 id="check-title">教師評量與學習成果</h2>
+      <ul>
+        <li>能說明 GeoPDF 與一般 PDF 的差別。</li>
+        <li>能核對三個參考座標並確認離線開啟。</li>
+        <li>能選擇涵蓋實習地點的圖資並檢查已知地標。</li>
+        <li>能儲存及重新開啟三筆點位觀察與一段航跡。</li>
+        <li>能匯出一份支援的資料並在另一個應用程式確認結果。</li>
+      </ul>
+      <p>紀錄裝置、應用程式版本、圖資來源及座標參考系統。若某項功能因平台或方案而不可用，記錄該限制而非視為操作失敗。</p>
+    </section>
+  </main>
+  <footer class="wrap"><a href="geopdf-classroom.html">其他語言教材</a><a href="support.html">支援服務</a></footer>
+  <script src="assets/campaign-links.js?v=20261227-zh-hant" defer></script>
+</body>
+</html>

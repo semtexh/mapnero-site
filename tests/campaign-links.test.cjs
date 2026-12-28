@@ -376,8 +376,8 @@ test('homepage language links use the same campaign on the actual store badges',
   const { join } = require('node:path');
   const read = (name) => readFileSync(join(__dirname, '..', name), 'utf8');
   const links = [...read('index.html').matchAll(/href="(start[^"]*\?mn_campaign=website_home#download)" lang=/g)];
-  assert.equal(links.length, 24);
-  assert.equal(new Set(links.map(([, href]) => href)).size, 24);
+  assert.equal(links.length, 25);
+  assert.equal(new Set(links.map(([, href]) => href)).size, 25);
 
   for (const [, href] of links) {
     const page = new URL(href, 'https://www.mapnero.com/');
@@ -437,12 +437,12 @@ test('Nordic download pages and regional sample links retain the campaign', () =
   }
 });
 
-test('all 24 localized GeoTIFF pages preserve the known campaign through guide, language and both stores', () => {
+test('all 25 localized GeoTIFF pages preserve the known campaign through guide, language and both stores', () => {
   const fs = require('node:fs');
   const path = require('node:path');
   const root = path.join(__dirname, '..');
   const names = fs.readdirSync(root).filter(name => /^geotiff-maps(?:-[a-z-]+)?\.html$/.test(name));
-  assert.equal(names.length, 24);
+  assert.equal(names.length, 25);
   for (const name of names) {
     const guide = 'https://www.mapnero.com/guides.html?mn_campaign=linkedin_profile';
     const entry = new URL(rewriteHref(name + '#practice-map', guide));
@@ -470,12 +470,12 @@ test('all 24 localized GeoTIFF pages preserve the known campaign through guide, 
   }
 });
 
-test('all 24 QGIS guide locales retain the known source to both stores and leave sample downloads alone', () => {
+test('all 25 QGIS guide locales retain the known source to both stores and leave sample downloads alone', () => {
   const fs = require('node:fs');
   const path = require('node:path');
   const root = path.join(__dirname, '..');
   const files = fs.readdirSync(root).filter(name => /^qgis-mobile-fieldwork(?:-[a-z-]+)?\.html$/.test(name));
-  assert.equal(files.length,24);
+  assert.equal(files.length,25);
   for (const file of files) {
     const guide = new URL(rewriteHref(file+'#sample-files','https://www.mapnero.com/guides.html?mn_campaign=linkedin_profile'));
     assert.equal(guide.searchParams.get('mn_campaign'),'linkedin_profile',file);
@@ -496,5 +496,53 @@ test('all 24 QGIS guide locales retain the known source to both stores and leave
     assert.equal(new URL(rewriteHref(apple,guide.href)).searchParams.get('ct'),'linkedin_profile');
     const sample='assets/field-guides/qgis-three-points/QGIS-GeoJSON-3points.geojson';
     assert.equal(rewriteHref(sample,guide.href),sample);
+  }
+});
+
+test('Traditional Chinese classroom keeps Taiwan locale and campaign attribution', () => {
+  const source = 'https://www.mapnero.com/geopdf-classroom.html?mn_campaign=geopdf_classroom';
+  const localized = rewriteHref('geopdf-classroom-zh-hant.html#fieldwork', source);
+  assert.equal(new URL(localized).hash, '#fieldwork');
+  assert.equal(new URL(localized).searchParams.get('mn_campaign'), 'geopdf_classroom');
+  assert.equal(new URL(rewriteHref(apple, localized)).searchParams.get('ct'), 'geopdf_classroom');
+  const google = new URL(rewriteHref(play + '&hl=zh-TW', localized));
+  assert.equal(google.searchParams.get('hl'), 'zh-TW');
+  assert.equal(google.searchParams.get('utm_campaign'), 'geopdf_classroom');
+  const localCampaign = 'geopdf_classroom_zh_hant';
+  const direct = 'https://www.mapnero.com/geopdf-classroom-zh-hant.html?mn_campaign=' + localCampaign;
+  assert.equal(new URL(rewriteHref(apple, direct)).searchParams.get('ct'), localCampaign);
+  assert.equal(new URL(rewriteHref(play + '&hl=zh-TW', direct)).searchParams.get('utm_campaign'), localCampaign);
+  assert.equal(rewriteHref('https://gis.ardswc.gov.tw/', direct), 'https://gis.ardswc.gov.tw/');
+  assert.equal(rewriteHref('downloads/mapnero-practice-map.pdf', direct), 'downloads/mapnero-practice-map.pdf');
+  const html = require('node:fs').readFileSync(require('node:path').join(__dirname,'../geopdf-classroom-zh-hant.html'),'utf8');
+  assert.match(html, /<html lang="zh-Hant"/);
+  assert.match(html, /ct=geopdf_classroom_zh_hant/);
+  assert.match(html, /hl=zh-TW&amp;utm_source=mapnero_website&amp;utm_campaign=geopdf_classroom_zh_hant/);
+});
+
+test('Traditional Chinese locale is reciprocal, separately attributed, and keeps simplified Chinese', () => {
+  const fs = require('node:fs'), path = require('node:path'), root = path.join(__dirname,'..');
+  const read = n => fs.readFileSync(path.join(root,n),'utf8');
+  for(const family of ['start','geopdf-maps','geotiff-maps','qgis-mobile-fieldwork']) {
+    const zh = family+'-zh-hant.html', cn = family+'-zh-hans.html';
+    const source=read(zh);
+    assert.match(source, /<html lang="zh-Hant"/);
+    assert.ok(source.includes('hreflang="zh-Hans" href="https://www.mapnero.com/'+cn+'"'),zh);
+    assert.match(source, /hl=zh-TW/);
+    for(const file of fs.readdirSync(root).filter(n=>n===family+'.html'||n.startsWith(family+'-')&&n.endsWith('.html'))) {
+      const html=read(file);
+      assert.ok(html.includes('hreflang="zh-Hant" href="https://www.mapnero.com/'+zh+'"'),file);
+      assert.ok(html.includes('href="'+zh+'"'),file);
+    }
+    const url = rewriteHref(zh+'#practice-map','https://www.mapnero.com/guides.html?mn_campaign=linkedin_profile');
+    assert.equal(new URL(url).searchParams.get('mn_campaign'),'linkedin_profile');
+    assert.equal(new URL(rewriteHref(play+'&hl=zh-TW',url)).searchParams.get('hl'),'zh-TW');
+    assert.equal(new URL(rewriteHref(apple,url)).searchParams.get('ct'),'linkedin_profile');
+  }
+  const classroom=read('geopdf-classroom.html');
+  assert.match(classroom,/50 print sheets in 25 languages/);
+  for(const name of ['mapnero-iphone-first-map-zh-hant.pdf','mapnero-android-first-map-zh-hant.pdf','mapnero-geopdf-practice-pack-zh-hant.zip','mapnero-geopdf-print-guides-25-languages.zip']) {
+    assert.ok(fs.existsSync(path.join(root,'downloads',name)), name);
+    assert.ok(classroom.includes(name),name);
   }
 });

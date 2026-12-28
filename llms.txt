@@ -137,7 +137,7 @@ The following access levels apply to iOS where the modules are enabled. [Safety 
 - [Muat turun MapNero | Peta GeoPDF dan GeoTIFF luar talian percuma](https://www.mapnero.com/start-ms.html): Dengan pelan Free, import peta GeoPDF dan GeoTIFF yang disokong tanpa had bilangan fail. Rakam trek GPS dan simpan titik di lapangan.
 - [Laai MapNero af | Gratis vanlyn GeoPDF- en GeoTIFF-kaarte](https://www.mapnero.com/start-af.html): Voer met Free jou eie ondersteunde GeoPDF- en GeoTIFF-kaarte sonder ’n lêerlimiet in. Teken GPS-spore op en stoor veldpunte.
 - [下载 MapNero | 免费离线 GeoPDF 和 GeoTIFF 地图](https://www.mapnero.com/start-zh-hans.html): 使用 Free 套餐可导入任意数量的受支持 GeoPDF 和 GeoTIFF 地图，也可以记录 GPS 轨迹和保存实地点位。
-- [Free GeoPDF Classroom Exercise and Printable Guides | MapNero](https://www.mapnero.com/geopdf-classroom.html): Download a free GeoPDF classroom exercise in eight languages. Compare the same map as a GeoPDF and a plain PDF, with printable iPhone and Android guides.
+- [Free GeoPDF Classroom Exercise and Printable Guides | MapNero](https://www.mapnero.com/geopdf-classroom.html): Download free GeoPDF classroom practice packs in 25 languages. Compare the same map as a GeoPDF and a plain PDF, with 50 printable iPhone and Android quick-start sheets.
 - [Inventario forestal: parcelas e informes guardados | MapNero](https://www.mapnero.com/forestry-surveys-es.html): Registra una parcela forestal, verifica la densidad o el área basal y vuelve a abrir un informe guardado en MapNero. Guía con ejemplos y video de iPhone.
 - [MapNero Forestry video: Record a plot and reopen the report | MapNero](https://www.mapnero.com/watch-forestry-survey.html): Watch a MapNero Forestry survey on iPhone. Record a fixed-area plot and a prism visit, check both results and reopen an HTML report. Captions in five languages.
 - [Ormancılık: Örnek Parsel Ölçümleri ve Kayıtlı Raporlar | MapNero](https://www.mapnero.com/forestry-surveys-tr.html): MapNero Forestry’de bir örnek parsel kaydedin, gövde yoğunluğunu ve göğüs yüzeyini kontrol edin, kayıtlı raporu yeniden açın.
@@ -179,3 +179,11 @@ The following access levels apply to iOS where the modules are enabled. [Safety 
 - [QGIS på mobilen: feltdata offline | MapNero](https://www.mapnero.com/qgis-mobile-fieldwork-da.html): Prøv et gratis QGIS-eksempel med tre punkter i MapNero. Importér GeoJSON, kontrollér koordinater og attributter, og test eksport.
 
 - [QGIS mobiilissa: paikkatiedot offline | MapNero](https://www.mapnero.com/qgis-mobile-fieldwork-fi.html): Kokeile MapNerossa ilmaista kolmen pisteen QGIS-esimerkkiä. Tuo GeoJSON-tiedosto, tarkista koordinaatit ja ominaisuustiedot sekä testaa vienti.
+
+
+## Traditional Chinese (繁體中文)
+- [下載 MapNero](https://www.mapnero.com/start-zh-hant.html)
+- [離線開啟 GeoPDF](https://www.mapnero.com/geopdf-maps-zh-hant.html)
+- [離線開啟 GeoTIFF](https://www.mapnero.com/geotiff-maps-zh-hant.html)
+- [QGIS 現地調查](https://www.mapnero.com/qgis-mobile-fieldwork-zh-hant.html)
+- [免費 GeoPDF 課堂與臺灣實地調查](https://www.mapnero.com/geopdf-classroom-zh-hant.html)
