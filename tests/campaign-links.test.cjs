@@ -546,3 +546,31 @@ test('Traditional Chinese locale is reciprocal, separately attributed, and keeps
     assert.ok(classroom.includes(name),name);
   }
 });
+
+
+test('Safari Smart App Banner campaign is separate and covers all 25 site locales', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const root = path.join(__dirname, '..');
+  const names = fs.readdirSync(root).filter(name => name.endsWith('.html'));
+  const locales = ['', '-af', '-ar', '-da', '-de', '-el', '-es', '-fi', '-fr', '-hi', '-id', '-it', '-ja', '-ko', '-ms', '-nb', '-pl', '-pt-br', '-ru', '-sv', '-tr', '-uk', '-ur', '-zh-hans', '-zh-hant'];
+  const expected = new Set(['index.html', 'geopdf-classroom-zh-hant.html']);
+  for (const family of ['start', 'geopdf-maps', 'geotiff-maps', 'qgis-mobile-fieldwork']) {
+    for (const locale of locales) expected.add(family + locale + '.html');
+  }
+  for (const name of expected) assert.ok(names.includes(name), name);
+  for (const name of names) {
+    const html = fs.readFileSync(path.join(root, name), 'utf8');
+    const tags = html.match(/<meta\b[^>]*name=["']apple-itunes-app["'][^>]*>/gi) || [];
+    if (expected.has(name) || tags.length) {
+      assert.equal(tags.length, 1, name);
+      assert.equal(tags[0], '<meta name="apple-itunes-app" content="app-id=6758651027, affiliate-data=pt=128311453&amp;ct=safari_banner">', name);
+      const head = html.match(/<head\b[^>]*>[\s\S]*?<\/head>/i);
+      assert.ok(head && head[0].includes(tags[0]), name);
+    }
+    // The banner token must not be used by normal App Store or Google Play links.
+    for (const href of html.matchAll(/href=["']([^"']+)["']/gi)) {
+      assert.ok(!/\b(?:ct|utm_campaign)=safari_banner(?:[&#]|$)/i.test(href[1]), name);
+    }
+  }
+});
