@@ -177,3 +177,63 @@ test('all three printable archives preserve the exact locale sheets and PDF byte
     for (const [name, source] of expected) assert.deepEqual(entries.get(name), fs.readFileSync(path.join(root, source)), name);
   }
 });
+
+test('all 25 individual practice packs contain the exact standalone guides and shared exercises', () => {
+  const readmes = { de: 'LIES-MICH.txt', fr: 'LISEZ-MOI.txt', es: 'LEEME.txt',
+    'pt-BR': 'LEIA-ME.txt', id: 'BACA-DULU.txt', tr: 'ONCE-OKU.txt', ar: 'اقرأني.txt' };
+  for (const lang of langs) {
+    const file = pack(lang);
+    const entries = zipEntries(file);
+    assert.ok(entries.get(readmes[lang] || 'START-HERE.txt')?.length > 0, file);
+    if (lang === 'zh-Hant') {
+      assert.match(entries.get('START-HERE.txt').toString('utf8'), /開啟飛航模式並關閉 Wi-Fi/);
+    }
+    const sources = [
+      pdf(lang, 'iphone'), pdf(lang, 'android'),
+      'downloads/mapnero-practice-map.pdf',
+      'downloads/mapnero-practice-map-plain.pdf',
+      'downloads/mapnero-practice-track.gpx'
+    ];
+    if (!readmes[lang]) sources.push('downloads/mapnero-practice-map-readme.txt');
+    for (const source of sources) {
+      const member = path.basename(source);
+      assert.deepEqual(entries.get(member), fs.readFileSync(path.join(root, source)), file + ': ' + member);
+    }
+  }
+});
+
+test('Traditional Chinese classroom names the English screenshot import controls', () => {
+  const source = read('geopdf-classroom-zh-hant.html');
+  assert.match(source, /Import Map，再選擇 Select from Files/);
+  assert.match(source, /Add Map，再選擇 Import PDF Map（匯入 PDF 地圖）/);
+  assert.match(source, /關閉 Wi-Fi 與行動數據/);
+});
+
+test('Traditional Chinese classroom preserves repaired copy, Safari banner and ordinary store attribution together', () => {
+  const source = read('geopdf-classroom-zh-hant.html');
+  const head = source.match(/<head\b[^>]*>[\s\S]*?<\/head>/i);
+  const banner = '<meta name="apple-itunes-app" content="app-id=6758651027, affiliate-data=pt=128311453&amp;ct=safari_banner">';
+  const tags = source.match(/<meta\b[^>]*name=["']apple-itunes-app["'][^>]*>/gi) || [];
+  assert.deepEqual(tags, [banner]);
+  assert.ok(head && head[0].includes(banner));
+
+  assert.match(source, /蒐集現地資料/);
+  assert.match(source, /現地資料蒐集/);
+  const summary = read('llms-full.txt').split('Source: ' + site + 'geopdf-classroom-zh-hant.html\n')[1];
+  assert.ok(summary);
+  assert.match(summary.split('\nSource: ')[0], /蒐集現地資料/);
+
+  const links = hrefs(source);
+  const apple = new URL(links.find(link => link.startsWith('https://apps.apple.com/')));
+  const play = new URL(links.find(link => link.startsWith('https://play.google.com/')));
+  assert.equal(apple.searchParams.get('pt'), '128311453');
+  assert.equal(apple.searchParams.get('ct'), 'geopdf_classroom_zh_hant');
+  assert.equal(apple.searchParams.get('mt'), '8');
+  assert.equal(play.searchParams.get('id'), 'com.thenerolabs.mapnero');
+  assert.equal(play.searchParams.get('hl'), 'zh-TW');
+  assert.equal(play.searchParams.get('utm_source'), 'mapnero_website');
+  assert.equal(play.searchParams.get('utm_campaign'), 'geopdf_classroom_zh_hant');
+  for (const asset of [pack('zh-Hant'), pdf('zh-Hant', 'iphone'), pdf('zh-Hant', 'android')]) {
+    assert.ok(links.includes(asset), asset);
+  }
+});
