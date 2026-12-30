@@ -545,11 +545,11 @@ MapNero is a free download. Advanced features require a paid yearly subscription
 
 #### 3.1 Subscription Tiers
 
-- Free — OpenStreetMap basemap, 5 saved maps/tracks, 1 geofence, basic GIS editing.
+- Free — OpenStreetMap basemap, import and save your own supported GeoPDF and GeoTIFF maps locally with no map-count limit, GPS track recording with no track-count limit, 1 downloaded offline basemap region (up to zoom 14), 1 active geofence, basic GIS editing. File support and other features vary by platform and plan.
 
-- Core ($34.99/yr) — Satellite/dark/terrain maps, offline tile cache, 3D terrain, GeoTIFF/GeoPDF export, UTM, Watch app.
+- Core ($34.99/yr) — Satellite/dark/terrain maps, offline tile cache without a plan-based region-count limit, 25 active geofences, 3D terrain, GeoTIFF/GeoPDF export, UTM, Watch app.
 
-- Pro ($79.99/yr) — Everything in Core + MGRS, Shapefile/GeoPackage, multipage PDF reports, MIL-STD-2525 symbols, unlimited everything.
+- Pro ($79.99/yr) — Everything in Core + MGRS, Shapefile/GeoPackage, multipage PDF reports, MIL-STD-2525 symbols, no plan-based active-geofence count limit.
 
 - Team Solo ($99.99/yr) — Everything in Pro + persistent team workspaces, shared layer sync, admin controls, priority support.
 
@@ -3990,7 +3990,7 @@ Try a free sample map · Compare plans
 
 Download MapNero free. Import a supported GeoPDF or GeoTIFF and check it before heading into the field.
 
-Unlimited own-map imports are included in Free. Downloaded basemap regions have separate limits. Features vary by platform and plan.
+Unlimited own-map imports and GPS track recording are included in Free. Downloaded basemap regions are separate: 1 offline region (up to zoom 14). Features vary by platform and plan.
 
 Try a fictional practice map with English labels.
 Download the free practice GeoPDF See import steps
@@ -4009,11 +4009,11 @@ Compare free apps for opening GeoPDF maps offline.
 
 #### Free
 
-Import your own GeoPDF and GeoTIFF maps without a map-count limit. Record GPS tracks, save field points and measure distance and area.
+Import your own supported GeoPDF and GeoTIFF maps without a map-count limit. Record GPS tracks without a track-count limit, save field points and measure distance and area.
 
 #### Core
 
-Add offline basemap downloads and import Shapefile and GeoPackage data.
+Download additional offline basemap regions and import Shapefile and GeoPackage data.
 
 #### Pro
 
@@ -4032,7 +4032,7 @@ Get MapNero
 
 #### Is MapNero free?
 
-Yes. Free includes imports of your own supported GeoPDF and GeoTIFF maps with no map-count limit, plus GPS tracks, field points and basic measurements. Downloaded basemap regions have separate limits.
+Yes. Free includes imports of your own supported GeoPDF and GeoTIFF maps with no map-count limit, GPS track recording with no track-count limit, field points and basic measurements. Downloaded basemap regions have a separate Free limit of 1 offline region (up to zoom 14).
 
 #### Can I open my maps offline?
 
